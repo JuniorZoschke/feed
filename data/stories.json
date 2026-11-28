@@ -1,5 +1,1125 @@
 [
  {
+  "id": "new-research-suggests-allergies-begin-as-energy",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "allergies",
+   "mitochondria",
+   "skin"
+  ],
+  "title": "New research suggests allergies begin as energy failures in cells",
+  "snippet": "Allergies may stem from an energy failure in protective barrier cells rather than the immune system. Researchers examined vast datasets to uncover this new hypothesis about cellular mitochondria.",
+  "bullets": [
+   "Allergic diseases may start as a power failure in the mitochondria of epithelial cells [1].",
+   "Researchers examined a large collection of multi-omic allergy data encompassing 3,776 patients [1].",
+   "Current drugs act downstream, which may explain why allergies often return when treatment stops [1]."
+  ],
+  "report": [
+   {
+    "h": "Cellular Energy Crisis",
+    "t": "Scientists propose that allergies originate from mitochondrial dysfunction inside the cells forming the body's protective barriers [1]. These cells struggle to meet modern environmental stress and energy demands [1]."
+   },
+   {
+    "h": "New Evidence Found",
+    "t": "Researchers identified reduced activity in mitochondrial recycling in patients with eosinophilic esophagitis [1]. They also found skin barrier abnormalities in people with eczema even on uninflamed skin [1]."
+   },
+   {
+    "h": "A Logical Starting Point",
+    "t": "Professor Peter Smith notes this hypothesis provides a logical starting point for investigating allergy development [1]. The next step involves studying infants directly before allergies develop [1]."
+   }
+  ],
+  "why": "Understanding how cellular energy and barrier health relate to chronic conditions gives you fresh insight into modern health science.",
+  "tryit": "Talk to your GP or pharmacist if you want to discuss managing chronic skin or barrier sensitivities.",
+  "qa": [
+   [
+    "Who led the research?",
+    "Professor Peter Smith, a clinical immunologist at Griffith University, led the research [1]."
+   ],
+   [
+    "What proportion of children do allergies affect?",
+    "Allergic diseases now affect up to one in three children [1]."
+   ],
+   [
+    "What are mitochondria?",
+    "They are tiny structures inside cells that generate most of the energy needed for cellular functions [1]."
+   ],
+   [
+    "What is mitophagy?",
+    "It is a cellular recycling process responsible for removing damaged mitochondria [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+    "status": 200,
+    "title": "Scientists may have discovered the hidden root cause of allergies",
+    "domain": "sciencedaily.com"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T13:58:25Z",
+  "addedAt": "2026-11-28T17:20:14Z",
+  "audio": "audio/new-research-suggests-allergies-begin-as-energy.mp3",
+  "image": {
+   "src": "img/new-research-suggests-allergies-begin-as-energy.jpg",
+   "credit": "ScienceDaily",
+   "license": "© ScienceDaily, shown with credit",
+   "page": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+   "from_url": "https://www.sciencedaily.com/images/1920/woman-suffering-from-allergies.webp"
+  }
+ },
+ {
+  "id": "sakana-ai-builds-domestic-foundation-models-for",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "agents"
+  ],
+  "title": "Sakana AI builds domestic foundation models for industrial automation and security",
+  "snippet": "Japanese startup Sakana AI is developing a homegrown foundation model named Sawara to support local industry, manufacturing, and security needs. The company aims to train a smaller model in early 2027, followed by a larger version for on-premises enterprise solutions.",
+  "bullets": [
+   "Sakana AI announced plans to develop its own foundation model called Sawara to support Japan's industrial and manufacturing sectors [1].",
+   "The startup will begin working on Sawara to train a smaller-scale model in early 2027, followed by a larger version [1].",
+   "The small Sawara model should be particularly useful for on-premises solutions that require local deployment capabilities [1]."
+  ],
+  "report": [
+   {
+    "h": "Developing Sawara",
+    "t": "Sakana AI plans to build its own foundation model named Sawara to support industrial and manufacturing sectors [1]. The company aims to train and release a smaller-scale model in early 2027, followed by a larger version [1]."
+   },
+   {
+    "h": "On-Premises Needs",
+    "t": "CEO David Ha notes that the smaller model will be useful for on-premises solutions because sensitive applications require local deployment [1]. Government agencies and enterprises often require the ability to audit training data and run models locally [1]."
+   },
+   {
+    "h": "Ecosystem and Growth",
+    "t": "The startup previously launched Fugu for orchestrating various large language models and Namazu for Japanese-focused language tasks [1]. Sakana aims to help local companies use AI to become more competitive globally [1]."
+   }
+  ],
+  "why": "Understanding how regional AI startups build specialized, on-premises models offers practical insights into specialized agent deployment and enterprise architecture.",
+  "tryit": "Explore open-weight models and tools like local orchestration systems to see how specialized or smaller-scale models can run securely on local hardware.",
+  "qa": [
+   [
+    "What is the name of Sakana AI's upcoming foundation model?",
+    "It is called Sawara [1]."
+   ],
+   [
+    "When does Sakana AI plan to release the smaller-scale model?",
+    "The company aims to train and release a smaller-scale model in early 2027 [1]."
+   ],
+   [
+    "What previous systems has Sakana AI built?",
+    "They built Fugu, an AI orchestration system, and Namazu, a Japanese-focused language model [1]."
+   ],
+   [
+    "Why are on-premises models necessary for certain applications?",
+    "They meet strict requirements like local deployment, data auditing, and enhanced security for sensitive sectors [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "status": 200,
+    "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T14:00:00Z",
+  "addedAt": "2026-11-28T17:20:14Z",
+  "audio": "audio/sakana-ai-builds-domestic-foundation-models-for.mp3",
+  "image": {
+   "src": "img/sakana-ai-builds-domestic-foundation-models-for.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+  }
+ },
+ {
+  "id": "stop-copying-big-brands-why-early-stage-founders",
+  "cat": "money",
+  "tags": [
+   "business",
+   "money",
+   "negotiation",
+   "ai",
+   "economics"
+  ],
+  "title": "Stop Copying Big Brands: Why Early-Stage Founders Fail at Marketing",
+  "snippet": "Founders often copy the broad marketing of mature industry giants, forgetting those leaders started with a tiny, focused audience. Learn the four fundamentals of positioning, messaging, creative, and channel selection to build real traction.",
+  "bullets": [
+   "Founders studying category leaders often copy their current broad messaging instead of looking at how they started small [1].",
+   "Facebook originally launched as an invitation-only network for university students to create scarcity and an early foothold [1].",
+   "Positioning, messaging, creative, and channel selection form a strict sequence where skipping ahead sinks growth plans [1]."
+  ],
+  "report": [
+   {
+    "h": "Study Their Early Days",
+    "t": "Mature brands serve tens of millions of users with generic messaging, but they did not start that way [1]. Copying their current scale rather than their early narrow focus leads to wasted budgets [1]."
+   },
+   {
+    "h": "Nail Your Positioning",
+    "t": "Before writing copy, your team must state in one sentence why you exist and who you exist for [1]. Confused customers do not convert and simply scroll past your ads [1]."
+   },
+   {
+    "h": "Test Real Messaging",
+    "t": "Messaging must hold up against actual sales objections and customer support tickets rather than internal conference room theories [1]. Channel selection should then follow directly where your positioning already resonates [1]."
+   }
+  ],
+  "why": "This matters when you are building a business, evaluating small acquisitions, or scaling ventures, as it stops you from wasting capital on premature broad advertising.",
+  "tryit": "Review your current business or project pitch today and write down one sentence that clearly states why it exists and who it exists for [1].",
+  "qa": [
+   [
+    "Why do founders fail when copying big brands?",
+    "They study the leader today with its broad, generic messaging instead of looking at how that leader started small [1]."
+   ],
+   [
+    "What example is given of an early targeted launch?",
+    "Facebook launched as an invitation-only network open only to students with a university email address [1]."
+   ],
+   [
+    "What are the four fundamentals dominating categories?",
+    "Positioning, messaging, creative, and channel selection [1]."
+   ],
+   [
+    "How should channel selection be treated?",
+    "It should follow directly from where your positioning and messaging already resonate, rather than acting as the strategy itself [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.entrepreneur.com/building-a-business/i-run-a-marketing-agency-heres-where-founders-go-wrong-when-they-copy-big-brands",
+    "status": 200,
+    "title": "I Run a Marketing Agency. Here’s Where Founders Go Wrong When They Copy Big Brands.",
+    "domain": "entrepreneur.com"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T13:00:00Z",
+  "addedAt": "2026-11-28T17:20:14Z",
+  "audio": "audio/stop-copying-big-brands-why-early-stage-founders.mp3",
+  "image": {
+   "src": "img/stop-copying-big-brands-why-early-stage-founders.jpg",
+   "credit": "Entrepreneur",
+   "license": "© Entrepreneur, shown with credit",
+   "page": "https://www.entrepreneur.com/building-a-business/i-run-a-marketing-agency-heres-where-founders-go-wrong-when-they-copy-big-brands",
+   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/marketing-agency-1126-g-2283382624.jpg"
+  }
+ },
+ {
+  "id": "chef-lucho-mart-nez-reveals-the-hidden-culinary",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "mexico",
+   "food",
+   "culture",
+   "exploration"
+  ],
+  "title": "Chef Lucho Martínez Reveals the Hidden Culinary Magic of Veracruz",
+  "snippet": "Explore the lush state of Veracruz with Michelin-starred chef Lucho Martínez as he sources gourmet vanilla, visits ancient ruins, and enjoys authentic local cuisine.",
+  "bullets": [
+   "Chef Lucho Martínez visits his home state of Veracruz several times a year to source 90 percent of his ingredients for his Michelin-starred restaurant Em [1].",
+   "The region is home to the El Tajín archaeological site, a magnificent six-terraced structure featuring 365 carved niches [1].",
+   "Veracruz is historically significant as one of the original places where vanilla was first cultivated, rather than just Madagascar [1]."
+  ],
+  "report": [
+   {
+    "h": "Exploring El Tajín",
+    "t": "The journey begins at the El Tajín archaeological site in Veracruz, where pre-Columbian pyramids stand quietly amidst lush hills [1]. Built by the Totonac people, this massive six-terraced structure features 365 carved niches [1]."
+   },
+   {
+    "h": "Sourcing Gourmet Vanilla",
+    "t": "Chef Lucho Martínez visits Gaya, a vanilla farm run by an Italian-immigrant family since 1873, to source top-quality pods for his restaurant [1]. Good flexibility in a brown vanilla pod is a sign of gourmet quality [1]."
+   },
+   {
+    "h": "Local Culinary Delights",
+    "t": "The trip highlights local unpretentious eateries serving cheese empanadas, molotes, and crispy gorditas topped with cream and beans [1]. Chef Martínez even draws inspiration from these local dishes for his upscale menus [1]."
+   }
+  ],
+  "why": "It is an inspiring look at how a top chef steps away from an always-on city routine to reconnect with his roots and find creative culinary inspiration in quieter places.",
+  "tryit": "Plan a weekend escape to an off-the-beaten-path destination or a lesser-known local region to discover authentic food traditions and quiet historical sites.",
+  "qa": [
+   [
+    "Who is Lucho Martínez?",
+    "He is a chef and founder of Mexico City's Michelin-starred restaurant Em [1]."
+   ],
+   [
+    "What percentage of ingredients does Martínez source from Veracruz?",
+    "He sources 90 percent of his ingredients from Veracruz, including vanilla [1]."
+   ],
+   [
+    "Where is the Gaya vanilla farm located?",
+    "It is located in Veracruz and is still run by the family who arrived from Italy in 1873 [1]."
+   ],
+   [
+    "What ancient site did they visit?",
+    "They visited the El Tajín archaeological site featuring pre-Columbian pyramids [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cntraveler.com/story/a-flavor-filled-trip-around-veracruz-with-chef-lucho-martinez",
+    "status": 200,
+    "title": "A Flavor-Filled Trip Around Veracruz with Chef Lucho Martínez",
+    "domain": "cntraveler.com"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T12:00:00Z",
+  "addedAt": "2026-11-28T17:20:14Z",
+  "audio": "audio/chef-lucho-mart-nez-reveals-the-hidden-culinary.mp3",
+  "image": {
+   "src": "img/chef-lucho-mart-nez-reveals-the-hidden-culinary.jpg",
+   "credit": "Condé Nast Traveler",
+   "license": "© Condé Nast Traveler, shown with credit",
+   "page": "https://www.cntraveler.com/story/a-flavor-filled-trip-around-veracruz-with-chef-lucho-martinez",
+   "from_url": "https://media.cntraveler.com/photos/6aeccde621ff6d8d11ef34b1/16:9/w_1280,c_limit/Veracruz%20Agosto-AN-242.jpeg"
+  }
+ },
+ {
+  "id": "adam-smith-s-timeless-formula-explains-argentina",
+  "cat": "money",
+  "tags": [
+   "economics",
+   "money",
+   "business",
+   "negotiation"
+  ],
+  "title": "Adam Smith's Timeless Formula Explains Argentina's Remarkable Economic Comeback",
+  "snippet": "Economist Adam Smith taught that peace, easy taxes, and a tolerable administration of justice bring opulence. President Javier Milei used this exact formula to rescue Argentina from severe poverty and inflation.",
+  "bullets": [
+   "Adam Smith stated in 1755 that peace, easy taxes, and a tolerable administration of justice drive state opulence [1].",
+   "Argentina adopted a U.S. inspired constitution in 1853 and grew from a backwater to one of the world's richest countries [1].",
+   "President Javier Milei cut public spending, reduced bureaucracy, and lowered inflation from 211.4 percent to roughly 30 percent [1]."
+  ],
+  "report": [
+   {
+    "h": "The Adam Smith Formula",
+    "t": "Adam Smith argued that little else is needed to carry a state to opulence than peace, easy taxes, and a tolerable administration of justice [1]. These elements create a predictable, stable environment where capital accumulation and specialization can thrive without excessive state interference [1]."
+   },
+   {
+    "h": "Argentina's Historic Swings",
+    "t": "After adopting a constitution in 1853, Argentina enjoyed rapid growth before turning to redistribution, military coups, and chronic debt [1]. Decades of Peronism eventually pushed poverty to 45 percent and inflation toward 250 percent by 2023 [1]."
+   },
+   {
+    "h": "Recent Economic Recovery",
+    "t": "Since taking office in December 2023, President Javier Milei cut public spending, removed rent controls, and enforced property rights [1]. Annual inflation fell to roughly 30 percent and the economy grew by 4.4 percent in 2025 [1]."
+   }
+  ],
+  "why": "It shows how foundational economic principles like predictable rules and reasonable taxes create rapid turnaround opportunities from systemic chaos.",
+  "tryit": "Look at your own business or budgeting setup this week and identify one area where simplifying rules or reducing overhead can create immediate breathing room.",
+  "qa": [
+   [
+    "What are the three components of Adam Smith's formula for national opulence?",
+    "Peace, easy taxes, and a tolerable administration of justice [1]."
+   ],
+   [
+    "When did Argentina adopt its U.S. inspired constitution?",
+    "Argentina adopted its new constitution in 1853 [1]."
+   ],
+   [
+    "How much has annual inflation fallen to under President Milei?",
+    "Annual inflation has fallen from 211.4 percent to roughly 30 percent [1]."
+   ],
+   [
+    "What was Argentina's economic growth rate in 2025?",
+    "The Argentine economy grew by 4.4 percent in 2025 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+    "status": 200,
+    "title": "Adam Smith’s simple formula explains Argentina’s rise, fall, and comeback",
+    "domain": "reason.com"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T11:00:36Z",
+  "addedAt": "2026-11-28T17:20:14Z",
+  "audio": "audio/adam-smith-s-timeless-formula-explains-argentina.mp3",
+  "image": {
+   "src": "img/adam-smith-s-timeless-formula-explains-argentina.jpg",
+   "credit": "Reason",
+   "license": "© Reason, shown with credit",
+   "page": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+   "from_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/Gemini_Generated_Image_xttjusxttjusxttj.jpg"
+  }
+ },
+ {
+  "id": "turn-your-everyday-community-roles-into-powerful",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "business",
+   "negotiation",
+   "leadership"
+  ],
+  "title": "Turn your everyday community roles into powerful professional leadership training",
+  "snippet": "Stop leaving your best leadership training in a separate box from your career. Discover how volunteering, parenting and community groups build real professional skills and valuable opportunities.",
+  "bullets": [
+   "Community roles like coordinating volunteers or running school committees develop serious leadership skills that translate directly into your career [1].",
+   "Research shows that active community relationships can lead to professional opportunities before jobs ever reach a public posting [1].",
+   "Building real reciprocal relationships allows people who already know your character to understand the fuller range of your capabilities [1]."
+  ],
+  "report": [
+   {
+    "h": "Recognise hidden leadership skills",
+    "t": "Many people discount responsibilities like coaching youth sports or sitting on school committees because they happen outside an employer [1]. However, managing limited resources and coordinating volunteers teaches communication and agreement building without corporate titles [1]."
+   },
+   {
+    "h": "Draw your two columns",
+    "t": "You can change this perspective by drawing two columns on a piece of paper to translate your meaningful community roles into required professional value [1]. This simple exercise helps you recognise and describe skills you have been overlooking [1]."
+   },
+   {
+    "h": "Make direct requests",
+    "t": "Strong relationships can create opportunities, but you must still be direct about what you need instead of hoping people will guess [1]. Give the other person a graceful way to decline so the healthy relationship remains whole regardless of the answer [1]."
+   }
+  ],
+  "why": "Your community and volunteer work build real professional assets that you can translate directly into business and leadership opportunities.",
+  "tryit": "Draw two columns on a piece of paper to map your meaningful community roles on the left and translate what each role actually required on the right.",
+  "qa": [
+   [
+    "Why do people overlook community leadership?",
+    "People frequently discount these responsibilities because they happen outside an employer [1]."
+   ],
+   [
+    "What is the two columns exercise?",
+    "You write every meaningful community role you have held on the left and translate what each role actually required on the right [1]."
+   ],
+   [
+    "How should you ask for professional help from contacts?",
+    "Be direct about what you need and give the other person a graceful way to decline [1]."
+   ],
+   [
+    "Why are community relationships more powerful than simple contacts?",
+    "People in community settings have spent time watching how you handle responsibility and follow through over time [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.entrepreneur.com/business-news/your-career-is-probably-ignoring-your-strongest-leadership-training-community",
+    "status": 200,
+    "title": "Your Career Is Probably Ignoring Your Strongest Leadership Training: Community",
+    "domain": "entrepreneur.com"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T15:30:00Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/turn-your-everyday-community-roles-into-powerful.mp3",
+  "image": {
+   "src": "img/turn-your-everyday-community-roles-into-powerful.jpg",
+   "credit": "Entrepreneur",
+   "license": "© Entrepreneur, shown with credit",
+   "page": "https://www.entrepreneur.com/business-news/your-career-is-probably-ignoring-your-strongest-leadership-training-community",
+   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ignoring-leadership-training-community-1126-g-1478310223.jpg"
+  }
+ },
+ {
+  "id": "science-reveals-how-an-optimistic-mindset-can-ex",
+  "cat": "health",
+  "tags": [
+   "health",
+   "longevity",
+   "psychology"
+  ],
+  "title": "Science Reveals How an Optimistic Mindset Can Extend Your Lifespan",
+  "snippet": "Research shows that maintaining an optimistic outlook and positive attitude can correlate with longer lifespans and better health outcomes. Studies indicate that optimists may live up to fifteen percent longer on average.",
+  "bullets": [
+   "Actor Dick Van Dyke credited an upbeat attitude and published a book called 100 Rules for Living to 100 on his hundredth birthday [1].",
+   "A study from the United Kingdom found that optimism is related to a longer lifespan of up to 15 percent longer on average [1].",
+   "Scientists estimate that reaching age 90 can be explained by 30 percent genetics and 70 percent health behaviors [1]."
+  ],
+  "report": [
+   {
+    "h": "The Power of Optimism",
+    "t": "Emerging research suggests that optimists have a higher chance of living longer and maintaining lower stress levels [1]. A study on novice nuns showed that those expressing positive emotions lived an average of ten years longer [1]."
+   },
+   {
+    "h": "Social Connections Matter",
+    "t": "The world's longest study on happiness found that the best predictor of a meaningful life is how good our lives feel to us [1]. Participants satisfied with their community of friends and family in middle age were the healthiest at age 80 [1]."
+   },
+   {
+    "h": "Purpose and Health",
+    "t": "Adults over 50 with a strong sense of purpose tend to have better physical and mental health outcomes [1]. Research from centenarian families links this sense of purpose to lower rates of disease and disability [1]."
+   }
+  ],
+  "why": "This matters because cultivating a positive mindset and strong social connections offers a practical, science-backed way to support your long-term health and daily well-being.",
+  "tryit": "Reflect on your daily routine today and schedule a brief catch-up call with a friend or family member to strengthen your social buffering network.",
+  "qa": [
+   [
+    "What factor accounts for reaching age 90 according to some scientists?",
+    "Scientists estimate that reaching age 90 can be explained by 30 percent genetics and 70 percent health behaviors [1]."
+   ],
+   [
+    "How much longer might optimists live on average?",
+    "A 2019 study from the United Kingdom found that optimism is related to a lifespan up to 15 percent longer on average [1]."
+   ],
+   [
+    "What did the longest study on happiness find about good genes?",
+    "The study found that the best predictor of a happy and meaningful life is not good genes, but how good our lives feel to us [1]."
+   ],
+   [
+    "What did a study on novice nuns reveal about positive emotion?",
+    "Researchers found that nuns who expressed more positive emotion lived an average of ten years longer [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/at-100-dick-van-dyke-credits-his-longevity-to-one-habit-and-science-supports-it",
+    "status": 200,
+    "title": "At 100, Dick Van Dyke Credits His Longevity to One Habit, And Science Supports It",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T09:00:00Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/science-reveals-how-an-optimistic-mindset-can-ex.mp3",
+  "image": {
+   "src": "img/science-reveals-how-an-optimistic-mindset-can-ex.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/at-100-dick-van-dyke-credits-his-longevity-to-one-habit-and-science-supports-it",
+   "from_url": "https://www.sciencealert.com/images/2026/11/DickVanDykeIn2024LookingSuperPositive-1200x675.png"
+  }
+ },
+ {
+  "id": "new-sussex-project-to-provide-free-mental-health",
+  "cat": "mind",
+  "tags": [
+   "mind",
+   "psychology",
+   "health"
+  ],
+  "title": "New Sussex project to provide free mental health and recovery courses",
+  "snippet": "A new county-wide project launching in Sussex will offer free mental health and recovery courses to adults. Research shows participation is linked to a drop in hospital admissions.",
+  "bullets": [
+   "Adults across Sussex can access free mental health and recovery courses through a new county-wide project [1].",
+   "Research showed average hospital admissions fell by 34% in the 18 months after people registered to take part [1].",
+   "Courses cover mental health, wellbeing, recovery, personal growth and creativity, and are delivered both face-to-face and online [1]."
+  ],
+  "report": [
+   {
+    "h": "New county-wide project",
+    "t": "The Sussex Recovery College is launching a new project that brings together existing services across Brighton and Hove, East Sussex and West Sussex [1]. Courses cover mental health, wellbeing, recovery, personal growth and creativity [1]."
+   },
+   {
+    "h": "Positive health outcomes",
+    "t": "Research involving people using existing services showed that average hospital admissions fell by 34% in the 18 months after registering [1]. The number of days spent in hospital also fell by 55%, alongside a 50% reduction in admissions under the Mental Health Act [1]."
+   },
+   {
+    "h": "Co-produced learning",
+    "t": "Courses are co-produced and delivered by people with lived experience, NHS clinicians, peer trainers and specialists [1]. Students can attend face-to-face local courses or take part online [1]."
+   }
+  ],
+  "why": "This matters because community-backed recovery education and creative tools offer practical, proven ways to support mental health and personal growth.",
+  "tryit": "Search online for local NHS recovery college courses or wellbeing resources available in your area to see what educational support you can access.",
+  "qa": [
+   [
+    "When is the new project launching?",
+    "Adults across Sussex will be able to access free courses through the new project launching in 2027, with courses starting from January [1]."
+   ],
+   [
+    "What topics do the courses cover?",
+    "The courses cover mental health, wellbeing, recovery, personal growth and creativity [1]."
+   ],
+   [
+    "How are the courses delivered?",
+    "Students can attend face-to-face local courses or take part online [1]."
+   ],
+   [
+    "Who delivers the courses?",
+    "Courses are co-produced and delivered by people with lived experience, NHS clinicians, peer trainers and specialists [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c8vg2ndz0d1zo",
+    "status": 200,
+    "title": "New Sussex project to provide free mental health courses",
+    "domain": "bbc.co.uk"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T09:45:27Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/new-sussex-project-to-provide-free-mental-health.mp3",
+  "image": {
+   "src": "img/new-sussex-project-to-provide-free-mental-health.jpg",
+   "credit": "BBC News",
+   "license": "© BBC News, shown with credit",
+   "page": "https://www.bbc.co.uk/news/articles/c8vg2ndz0d1zo",
+   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/473f/live/878692a0-e9d7-11f1-a652-278841d9ecc5.jpg"
+  }
+ },
+ {
+  "id": "attitude-magazine-wins-two-major-prizes-at-the-b",
+  "cat": "news",
+  "tags": [
+   "media",
+   "lgbtq",
+   "culture",
+   "awards",
+   "uk"
+  ],
+  "title": "Attitude Magazine Wins Two Major Prizes at the BSME Awards",
+  "snippet": "Attitude took home two prizes at the British Society of Magazine Editors Awards, winning DEI Leadership and Best Launch for Attitude Uncut [1]. The team was celebrated for creating space for diverse voices and delivering in-depth long-read digital journalism [1].",
+  "bullets": [
+   "Attitude won two prizes at the annual British Society of Magazine Editors Awards held on 26 November at the Rosewood London [1].",
+   "Editor-in-Chief Cliff Joannou received the DEI Leadership Award for commitment to diverse and inclusive representation [1].",
+   "Attitude Uncut won the Best Launch Award for its digital-first publication on Apple News+ and the Attitude app [1]."
+  ],
+  "report": [
+   {
+    "h": "Double Win at Awards",
+    "t": "Attitude secured two prizes at the British Society of Magazine Editors Awards held on 26 November at the Rosewood London [1]. The publication was recognised for its impactful editorial work and dedication to uplifting a range of voices [1]."
+   },
+   {
+    "h": "DEI Leadership Honour",
+    "t": "Editor-in-Chief Cliff Joannou won the DEI Leadership Award for making space for diverse voices amid renewed hostility towards LGBTQ+ people [1]. The judges praised the team's commitment to challenging narrow ideas and avoiding reductive mainstream coverage [1]."
+   },
+   {
+    "h": "Best Launch for Uncut",
+    "t": "The digital-first title Attitude Uncut won the Best Launch Award one year after its launch on Apple News+ and the Attitude app [1]. Judges commended the lively take on a digital exclusive featuring beautifully crafted images and forward-looking features [1]."
+   }
+  ],
+  "why": "It highlights how creative teams successfully build distinct digital brands and champion diverse narratives in modern media [1].",
+  "tryit": "Explore the award-winning content by checking out Attitude Uncut on Apple News+ or the Attitude Magazine app [1].",
+  "qa": [
+   [
+    "When were the BSME Awards held?",
+    "They were held on 26 November at the Rosewood London [1]."
+   ],
+   [
+    "Who won the DEI Leadership Award?",
+    "Attitude Editor-in-Chief Cliff Joannou won the award [1]."
+   ],
+   [
+    "When did Attitude Uncut launch?",
+    "It launched a year ago on 27 November [1]."
+   ],
+   [
+    "Who edits Attitude Uncut?",
+    "Jamie Tabberer is the editor of Attitude Uncut [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.attitude.co.uk/news/attitude-takes-home-two-gongs-at-the-bsme-awards-540742/",
+    "status": 200,
+    "title": "Attitude takes home two gongs at the BSME Awards: DEI Leadership and Attitude Uncut celebrated",
+    "domain": "attitude.co.uk"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T14:30:20Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/attitude-magazine-wins-two-major-prizes-at-the-b.mp3",
+  "image": {
+   "src": "img/attitude-magazine-wins-two-major-prizes-at-the-b.jpg",
+   "credit": "Attitude",
+   "license": "© Attitude, shown with credit",
+   "page": "https://www.attitude.co.uk/news/attitude-takes-home-two-gongs-at-the-bsme-awards-540742/",
+   "from_url": "https://www.attitude.co.uk/wp-content/uploads/sites/5/2026/11/Untitled-27-November-2026-at-14.21.02.webp"
+  }
+ },
+ {
+  "id": "teen-inventor-builds-gps-tracker-for-children-wi",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "money",
+   "travel",
+   "science",
+   "psychology"
+  ],
+  "title": "Teen Inventor Builds GPS Tracker For Children With Autism After Getting Lost",
+  "snippet": "A seventeen-year-old entrepreneur who got lost as a child has launched StepSafe, a cellular GPS tracker designed to prevent children with autism from wandering off [1].",
+  "bullets": [
+   "The crowdfunding campaign reached its funding goal in just 14 hours on Kickstarter [1].",
+   "The clip-on cellular GPS tracker features live location tracking and geofenced safe zones [1].",
+   "The device avoids ongoing monthly subscription fees by using an LTE-M connection rate-free [1]."
+  ],
+  "report": [
+   {
+    "h": "Overcoming Manufacturing Challenges",
+    "t": "The seventeen-year-old creator started the project in high school with no prior experience in manufacturing or certification [1]. He worked alongside parents on Reddit to design features such as a secure locking band and a privacy-first approach with no active microphone [1]."
+   },
+   {
+    "h": "Rapid Crowdfunding Success",
+    "t": "The project met its initial fundraising goal of 20,000 Canadian dollars in just 14 hours with the help of 68 backers [1]. Subsequent orders pushed the total funding up to 350% [1]."
+   },
+   {
+    "h": "Addressing Cost And Privacy",
+    "t": "Unlike market alternatives that charge high annual subscription fees, this device uses a one-time payment model with a rate-free LTE-M connection [1]. The app stores no personal data beyond an optional nickname to maintain privacy [1]."
+   }
+  ],
+  "why": "This story highlights how personal problem-solving and community consultation can turn a gap in the market into a viable business product with a single-payment pricing model.",
+  "tryit": "Explore community-driven product design by posting an early business concept or prototype idea on a niche Reddit forum to gather direct feedback from potential users.",
+  "qa": [
+   [
+    "What is the name of the GPS tracking device?",
+    "It is called StepSafe [1]."
+   ],
+   [
+    "How long did it take to reach the Kickstarter goal?",
+    "It took 14 hours and 68 backers to meet 100% of the original goal [1]."
+   ],
+   [
+    "How does the device handle privacy?",
+    "The microphone is permanently disabled and the app stores no information about the child except an optional nickname [1]."
+   ],
+   [
+    "When are the first devices expected to ship?",
+    "The first batch of devices is expected to ship in February to early Kickstarter buyers [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.goodnewsnetwork.org/teen-who-got-lost-as-a-child-now-launchers-gps-tracker-for-autistic-children-who-wander/",
+    "status": 200,
+    "title": "Meet the Teen Whose Invention Will Prevent Kids with Autism from Getting Lost–Like He Did",
+    "domain": "goodnewsnetwork.org"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T16:30:13Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/teen-inventor-builds-gps-tracker-for-children-wi.mp3",
+  "image": {
+   "src": "img/teen-inventor-builds-gps-tracker-for-children-wi.jpg",
+   "credit": "Good News Network",
+   "license": "© Good News Network, shown with credit",
+   "page": "https://www.goodnewsnetwork.org/teen-who-got-lost-as-a-child-now-launchers-gps-tracker-for-autistic-children-who-wander/",
+   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Ashwin-Chunchu-holding-the-StepSafe-device-credit-supplied-to-GNN.jpg"
+  }
+ },
+ {
+  "id": "smart-oven-timings-and-food-prep-tips-for-a-stre",
+  "cat": "news",
+  "tags": [
+   "business",
+   "food",
+   "travel"
+  ],
+  "title": "Smart oven timings and food prep tips for a stress-free meal",
+  "snippet": "Learn how to manage your Christmas dinner prep with expert advice on turkey resting times, fridge storage, and make-ahead veg.",
+  "bullets": [
+   "Let your turkey rest for at least an hour to redistribute juices and free up oven space [1].",
+   "Keep your fridge between 0°C and 5°C and avoid overcrowding to stop food going off sooner [1].",
+   "You can parboil potatoes up to two days ahead and keep them in the fridge until you are ready [1]."
+  ],
+  "report": [
+   {
+    "h": "Rest the turkey",
+    "t": "Letting your turkey rest for at least an hour once it is out of the oven allows juices to redistribute [1]. This also frees up your oven so you can crisp up roast potatoes and cook trimmings without squeezing everything around the bird [1]."
+   },
+   {
+    "h": "Optimise fridge space",
+    "t": "Keep your fridge between 0°C and 5°C and store raw meat and fish in sealed containers on the bottom shelf [1]. Avoid overloading your fridge because it restricts cold air flow and increases energy use [1]."
+   },
+   {
+    "h": "Prepare in advance",
+    "t": "You can parboil potatoes up to two days ahead and keep them in the fridge or flash freeze them [1]. Homemade cranberry sauce can be refrigerated for up to two weeks, while gravy and bread sauce keep for up to two days [1]."
+   }
+  ],
+  "why": "Planning ahead helps you manage large tasks and multi-step projects without last-minute panic, keeping your focus sharp and stress low.",
+  "tryit": "Check your roasting tins and fridge shelves today to see what fits before you do your festive food shop.",
+  "qa": [
+   [
+    "How long should you rest a turkey?",
+    "You should let your turkey rest for at least an hour once it is out of the oven [1]."
+   ],
+   [
+    "What temperature should the fridge be?",
+    "Experts recommend keeping your fridge between 0°C and 5°C [1]."
+   ],
+   [
+    "How far in advance can you parboil potatoes?",
+    "You can parboil potatoes up to two days ahead and keep them in the fridge [1]."
+   ],
+   [
+    "How long does homemade cranberry sauce keep?",
+    "Homemade cranberry sauce can be refrigerated for up to two weeks [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/how-to-manage-your-oven-timings-for-a-stress-free-christmas-dinner-axdpO7w4hyUv",
+    "status": 200,
+    "title": "How to manage your oven timings for a stress-free Christmas dinner - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-11-26",
+  "publishedAt": "2026-11-26T16:01:00Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/smart-oven-timings-and-food-prep-tips-for-a-stre.mp3",
+  "image": {
+   "src": "img/smart-oven-timings-and-food-prep-tips-for-a-stre.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/how-to-manage-your-oven-timings-for-a-stress-free-christmas-dinner-axdpO7w4hyUv",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/37b77b2bba54-christmas-dinner-table.jpg"
+  }
+ },
+ {
+  "id": "explore-argentina-s-monetary-history-and-the-les",
+  "cat": "money",
+  "tags": [
+   "money",
+   "economics",
+   "travel"
+  ],
+  "title": "Explore Argentina's monetary history and the lessons of hyperinflation",
+  "snippet": "The Central Bank Museum in Buenos Aires displays Argentina's long history of currency changes and hyperinflation across six rooms.",
+  "bullets": [
+   "The Central Bank Museum is located a stone's throw from the Central Bank of Argentina in Buenos Aires [1].",
+   "The permanent exhibition features six rooms displaying Argentine currency throughout history across the first floor [1].",
+   "In 1992, the government replaced the austral with a new peso pegged one-to-one to the U.S. dollar for a decade [1]."
+  ],
+  "report": [
+   {
+    "h": "Museum Location",
+    "t": "The Museo Histórico y Numismático Héctor Carlos Janson is located near the Central Bank of Argentina in Buenos Aires [1]. It houses a permanent exhibition spread across six rooms on the first floor [1]."
+   },
+   {
+    "h": "Early Exchange",
+    "t": "The exhibit begins with pre-European native economies using cocoa beans, cowrie shells, and small metal pieces [1]. Colonial-era coins were minted in Bolivia and featured inscriptions like Both Are One [1]."
+   },
+   {
+    "h": "Currency Shifts",
+    "t": "Argentina repeatedly changed its currency names and denominations through the 20th century while expanding the money supply [1]. Government spending and foreign borrowing repeatedly drove major financial crises and rapid inflation [1]."
+   }
+  ],
+  "why": "This historical look at monetary policy and inflation offers a fascinating perspective on how national currencies and state spending interact over time [1].",
+  "tryit": "Read more about world economic history or plan a visit to a financial museum if you travel to Buenos Aires [1].",
+  "qa": [
+   [
+    "Where is the museum located?",
+    "It is located a stone's throw from the Central Bank of Argentina in Buenos Aires [1]."
+   ],
+   [
+    "What did early natives use as exchange?",
+    "They used cocoa beans, cowrie shells, and small pieces of metal [1]."
+   ],
+   [
+    "When was the austral replaced?",
+    "In 1992, it was replaced with a new peso pegged to the U.S. dollar [1]."
+   ],
+   [
+    "What did colonial coins feature?",
+    "One coin had VTRAQUE VNUM written on the front, meaning Both Are One [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://reason.com/2026/11/27/the-central-bank-museum/",
+    "status": 200,
+    "title": "Review: Argentina's monetary history on display in a museum",
+    "domain": "reason.com"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T11:00:19Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/explore-argentina-s-monetary-history-and-the-les.mp3",
+  "image": {
+   "src": "img/explore-argentina-s-monetary-history-and-the-les.jpg",
+   "credit": "Reason",
+   "license": "© Reason, shown with credit",
+   "page": "https://reason.com/2026/11/27/the-central-bank-museum/",
+   "from_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/10/miniscentralbankmuseum.jpg"
+  }
+ },
+ {
+  "id": "kodak-launches-slidetag-a-tiny-keychain-tracker",
+  "cat": "whoa",
+  "tags": [
+   "news",
+   "science",
+   "travel"
+  ],
+  "title": "Kodak Launches SlideTag: A Tiny Keychain Tracker With E-Ink Display",
+  "snippet": "Kodak has released the SlideTag, a tiny keychain tracker that doubles as a mini digital photo frame with a color E-Ink display [1].",
+  "bullets": [
+   "The SlideTag is a tiny digital photo frame that sits on a keychain and works as a tracker [1].",
+   "It is compatible with both Apple Find My and Google Find Hub networks [1].",
+   "The device costs thirty five dollars and uses a six-color E-Ink display [1]."
+  ],
+  "report": [
+   {
+    "h": "New Keychain Gadget",
+    "t": "The Kodak SlideTag is a tiny digital photo frame that doubles as a tracker for keys or bags [1]."
+   },
+   {
+    "h": "Display And Tracking",
+    "t": "It uses a six-color E-Ink screen to cycle through photos, to-do lists, or calendars while supporting Apple and Google tracking [1]."
+   },
+   {
+    "h": "Blind Box Risk",
+    "t": "The devices are sold in blind boxes featuring eight historic designs and one secret edition, meaning you cannot pick the exact outside look [1]."
+   }
+  ],
+  "why": "This neat gadget offers a fun, practical way to track keys or bags while showing personal photos or to-do lists.",
+  "tryit": "Check out the Kodak SlideTag online if you want a tiny tracker that doubles as a mini photo display.",
+  "qa": [
+   [
+    "How much does the SlideTag cost?",
+    "It has a price tag of thirty five dollars [1]."
+   ],
+   [
+    "Which tracking networks are supported?",
+    "It is compatible with Apple Find My and Google Find Hub [1]."
+   ],
+   [
+    "Can you choose the outer design?",
+    "No, they are only available as a blind box featuring eight designs and a secret edition [1]."
+   ],
+   [
+    "What can the screen display besides photos?",
+    "The app can generate a QR code, display a to-do list, count down to an event, or show a calendar display [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cnet.com/tech/kodak-slidetag-is-my-black-friday-splurge/",
+    "status": 200,
+    "title": "After 24 Hours With Kodak’s SlideTag, Buying One for the Whole Family Is My Big Black Friday Splurge - CNET",
+    "domain": "cnet.com"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T15:25:58Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/kodak-launches-slidetag-a-tiny-keychain-tracker.mp3",
+  "image": {
+   "src": "img/kodak-launches-slidetag-a-tiny-keychain-tracker.jpg",
+   "credit": "CNET",
+   "license": "© CNET, shown with credit",
+   "page": "https://www.cnet.com/tech/kodak-slidetag-is-my-black-friday-splurge/",
+   "from_url": "https://www.cnet.com/wp-content/uploads/sites/2/kodak-slidetag-hero.jpg"
+  }
+ },
+ {
+  "id": "the-real-banking-history-behind-george-bailey-s",
+  "cat": "money",
+  "tags": [
+   "money",
+   "business",
+   "economics",
+   "history"
+  ],
+  "title": "The Real Banking History Behind George Bailey’s Building and Loan",
+  "snippet": "The famous run on the bank in It’s a Wonderful Life actually reflects real financial history. Early building and loans made homeownership possible for factory workers by using share-based mortgages.",
+  "bullets": [
+   "The Oxford Provident Building Association opened in 1831 in Frankford, Pennsylvania, founded by two English-born factory owners [1].",
+   "National banks were not allowed to make real estate loans, so building and loans filled this gap for working-class families [1].",
+   "By 1927 there were 12,804 building and loan associations with 11.3 million members across the country [1]."
+  ],
+  "report": [
+   {
+    "h": "Early Roots",
+    "t": "The building and loan model was originally inspired by British building societies [1]. Members joined by paying a monthly fee for shares, then took turns borrowing from the shared pot [1]."
+   },
+   {
+    "h": "How Mortgages Worked",
+    "t": "Instead of traditional deposits, members were part-owners of the association [1]. Borrowers bought shares monthly until their value matched what was owed [1]."
+   },
+   {
+    "h": "Financial Evolution",
+    "t": "Following legislative changes and economic shifts in the 1930s, the industry evolved into savings and loan associations [1]. Today, hundreds of these historic institutions still remain operating in the U.S. [1]."
+   }
+  ],
+  "why": "Understanding past financial structures and community-funded business models offers a fresh perspective on how small businesses and alternative lending operate today.",
+  "tryit": "Search online for the Federal Reserve Bank of Richmond history papers to read original banking case studies.",
+  "qa": [
+   [
+    "When did the first American building and loan open?",
+    "It opened in 1831 in Frankford, Pennsylvania, as the Oxford Provident Building Association [1]."
+   ],
+   [
+    "Why were building and loans different from traditional banks?",
+    "Members were part-owners rather than traditional depositors, meaning their money was invested in local neighborhood mortgages [1]."
+   ],
+   [
+    "How long did building and loan mortgages typically take to pay off?",
+    "They typically took about 12 years, though the duration varied based on the dividend rate [1]."
+   ],
+   [
+    "How many building and loans were active by 1927?",
+    "There were 12,804 building and loan associations with 11.3 million members [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.mentalfloss.com/real-banking-history-george-bailey-its-a-wonderful-life",
+    "status": 200,
+    "title": "The Real Banking History Behind George Baileyâs Building and Loan in âItâs a Wonderful Lifeâ",
+    "domain": "mentalfloss.com"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T20:00:01Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/the-real-banking-history-behind-george-bailey-s.mp3",
+  "image": {
+   "src": "img/the-real-banking-history-behind-george-bailey-s.jpg",
+   "credit": "Mental Floss",
+   "license": "© Mental Floss, shown with credit",
+   "page": "https://www.mentalfloss.com/real-banking-history-george-bailey-its-a-wonderful-life",
+   "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_153,w_4925,h_2770/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m89wnk70h2bs1ddpxk.jpg"
+  }
+ },
+ {
+  "id": "disused-railway-viaduct-in-leamington-targeted-f",
+  "cat": "news",
+  "tags": [
+   "news",
+   "business",
+   "travel",
+   "science"
+  ],
+  "title": "Disused railway viaduct in Leamington targeted for five themed gardens",
+  "snippet": "A community project to turn a historic 500-metre railway viaduct into five themed gardens has taken a major step forward with top-of-structure access. The scheme aims to create green travel routes, allotments, and solar spaces over the town.",
+  "bullets": [
+   "A community interest company has raised enough money to fix a ladder and platform to the viaduct in Bath Place [1].",
+   "The proposed project aims to create five themed gardens connecting the railway station with the eastern part of the town [1].",
+   "The historic viaduct was built in 1844 and ran from Lower Avenue to the Victoria Business Centre [1]."
+  ],
+  "report": [
+   {
+    "h": "Gaining Access to Viaduct",
+    "t": "The Leamington High Line Community Interest Company has raised funds to install a permanent ladder and platform on the structure [1]. This milestone grants access to the former track bed so teams can begin assessing brickwork and local wildlife [1]."
+   },
+   {
+    "h": "Five Themed Gardens Planned",
+    "t": "Conceptual drawings outline five distinct spaces including a Faith Garden with a cafe, a History Garden, and a Hope Garden [1]. Further plans feature a Solar Garden with energy-generating panels and a long Sky Garden for community events [1]."
+   },
+   {
+    "h": "Timeline and Estimated Costs",
+    "t": "Directors estimate the full scheme could cost between 10 million pounds and 50 million pounds and take up to 10 years to complete [1]. Most of the project could open to the public in five years time subject to grant funding applications [1]."
+   }
+  ],
+  "why": "It shows how grassroots community projects can take neglected local assets and turn them into creative public spaces.",
+  "tryit": "Visit a local green space or community garden project near you this week to see how grassroots urban regeneration is shaping your area.",
+  "qa": [
+   [
+    "When was the viaduct built?",
+    "The viaduct was built in 1844 [1]."
+   ],
+   [
+    "How long is the viaduct structure?",
+    "It runs a distance of around 500 metres [1]."
+   ],
+   [
+    "Who created the initial design vision?",
+    "London-based landscape architects Greenwood-Hill were appointed to create the initial vision [1]."
+   ],
+   [
+    "What are some of the proposed garden themes?",
+    "The themes include Faith, History, Hope, Solar, and Sky Gardens [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko",
+    "status": 200,
+    "title": "Leamington High Line vision on show as group gets access",
+    "domain": "bbc.co.uk"
+   }
+  ],
+  "date": "2026-11-28",
+  "publishedAt": "2026-11-28T07:22:22Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/disused-railway-viaduct-in-leamington-targeted-f.mp3",
+  "image": {
+   "src": "img/disused-railway-viaduct-in-leamington-targeted-f.jpg",
+   "credit": "BBC News",
+   "license": "© BBC News, shown with credit",
+   "page": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko",
+   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0d65/live/4155f430-e8db-11f1-a3b9-79c60ec9ab33.jpg"
+  }
+ },
+ {
+  "id": "testing-the-reality-tv-love-island-effect-on-bod",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "health",
+   "skin",
+   "fitness"
+  ],
+  "title": "Testing the reality TV Love Island effect on body image and pressure",
+  "snippet": "New longitudinal research shows that sustained appearance pressure from watching reality TV like Love Island can predict later efforts to diet, exercise, or seek cosmetic procedures. Timing matters, as pressure felt during opening weeks did not show the same link.",
+  "bullets": [
+   "About 97% of study participants reported at least some body pressure while watching Love Island [1].",
+   "Heightened body pressure at the midpoint of the season predicted increased weight-loss and muscle-building strategies by the finale [1].",
+   "The study followed participants across an entire broadcast run using repeated surveys [1]."
+  ],
+  "report": [
+   {
+    "h": "Sustained Media Pressure",
+    "t": "Watching idealized bodies daily over several weeks keeps appearance pressure elevated long enough to motivate body-changing efforts later in a series [1]."
+   },
+   {
+    "h": "Timing Matters",
+    "t": "Pressure felt during the opening week did not predict later diet or exercise habits, showing that duration of exposure is a key factor [1]."
+   },
+   {
+    "h": "Future Research Aims",
+    "t": "Scientists hope to explore whether these body-pressure increases fade once a show leaves the air or if they create lasting effects [1]."
+   }
+  ],
+  "why": "Understanding how media triggers physical expectations helps you spot subtle pressures on your own focus, habits, and self-compassion.",
+  "tryit": "Notice how you feel when consuming image-heavy media today, and take a five-minute break if you feel unnecessary comparison creeping in.",
+  "qa": [
+   [
+    "What did the research investigate?",
+    "It looked at whether experiencing body pressure while watching Love Island predicts young people engaging in body change strategies [1]."
+   ],
+   [
+    "Did early season pressure predict later changes?",
+    "Pressure felt during the opening week was not statistically significant as a predictor of later weight-loss or muscle-building efforts [1]."
+   ],
+   [
+    "What role did cosmetics play?",
+    "Viewers reporting a heightened desire for cosmetic procedures during the first week tended to experience greater body pressure by the midpoint [1]."
+   ],
+   [
+    "Who made up the study sample?",
+    "About 93% of the participants were women and the average age was roughly 20 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/testing-the-love-island-effect-midseason-body-pressure-predicts-dieting-exercise-and-cosmetic-desires/",
+    "status": 200,
+    "title": "Testing the \"Love Island effect\": Midseason body pressure predicts dieting, exercise, and cosmetic desires",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T15:00:14Z",
+  "addedAt": "2026-11-28T10:38:52Z",
+  "audio": "audio/testing-the-reality-tv-love-island-effect-on-bod.mp3",
+  "image": {
+   "src": "img/testing-the-reality-tv-love-island-effect-on-bod.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/testing-the-love-island-effect-midseason-body-pressure-predicts-dieting-exercise-and-cosmetic-desires/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2022/10/skinny-teen-woman-looks-in-the-mirror.jpg"
+  }
+ },
+ {
   "id": "build-custom-android-home-screen-widgets-using-n",
   "cat": "ai",
   "tags": [
@@ -16995,214 +18115,6 @@
   }
  },
  {
-  "id": "an-adventurer-kayaked-500-miles-of-congolese-riv",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "business",
-   "mind",
-   "science"
-  ],
-  "title": "An Adventurer Kayaked 500 Miles of Congolese River to Spark Global Conversation",
-  "snippet": "Welsh adventurer Ash Dykes paddled nearly 500 miles down the Sangha River in the Congo Basin, sparking millions of views and viral discussions online. Working with local guide Obed Temba Tuyumvire, the team aimed to showcase the region and support local conservation efforts.",
-  "bullets": [
-   "Adventurer Ash Dykes paddled nearly 500 miles down the Sangha River in the Congo Basin [1].",
-   "Local guide Obed Temba Tuyumvire partnered on the trip to share meaningful stories and counter exaggerated narratives [1].",
-   "The journey was broadcast live on TikTok, drawing millions of views and sparking global conversations [1]."
-  ],
-  "report": [
-   {
-    "h": "The Sangha River Expedition",
-    "t": "Ash Dykes and guide Obed Temba Tuyumvire completed a kayaking trip spanning nearly 500 miles through the Congo Basin rainforest [1]. The journey formed the first part of Dykes's ambitious Project 6 venture [1]."
-   },
-   {
-    "h": "Storytelling and Conservation",
-    "t": "Tuyumvire joined the expedition to provide vital local context, highlighting the critical endangerment of forest elephants and deforestation threats [1]. He runs Kumbukumbu Tours and helps manage the Congo Rainforest Fund to support local communities [1]."
-   },
-   {
-    "h": "Navigating Digital Audiences",
-    "t": "While millions tuned in via TikTok, the team faced challenges ranging from physical exhaustion and parasite threats to online commenters treating the adventure like entertainment [1]. Tuyumvire reflected on the need for stronger calls to action to help turn online curiosity into direct regional impact [1]."
-   }
-  ],
-  "why": "This story offers a practical look at how digital reach can be harnessed for advocacy, and how local experts collaborate with travelers to shape authentic narratives.",
-  "tryit": "Visit the Congo Rainforest Fund website to learn about their grassroots educational and job opportunity initiatives.",
-  "qa": [
-   [
-    "What river did Ash Dykes kayak down?",
-    "He paddled down the Sangha River, a tributary of the Congo River [1]."
-   ],
-   [
-    "Who is Obed Temba Tuyumvire?",
-    "He is a conservation advocate, ecotourism founder, and local guide who joined the expedition to provide authentic context [1]."
-   ],
-   [
-    "How long was the kayaking journey?",
-    "The team travelled nearly 500 miles down the river [1]."
-   ],
-   [
-    "What is Project 6?",
-    "It is an ambitious undertaking by Ash Dykes to traverse extreme parts of the globe using intensive athletic feats [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.cntraveler.com/story/a-tiktoker-went-viral-for-kayaking-500-miles-of-congolese-river-and-started-an-even-bigger-conversation",
-    "status": 200,
-    "title": "A TikToker Went Viral for Kayaking 500 Miles of Congolese River—and Started an Even Bigger Conversation",
-    "domain": "cntraveler.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T11:00:00Z",
-  "addedAt": "2026-11-15T17:37:33Z",
-  "audio": "audio/an-adventurer-kayaked-500-miles-of-congolese-riv.mp3",
-  "image": {
-   "src": "img/an-adventurer-kayaked-500-miles-of-congolese-riv.jpg",
-   "credit": "Condé Nast Traveler",
-   "license": "© Condé Nast Traveler, shown with credit",
-   "page": "https://www.cntraveler.com/story/a-tiktoker-went-viral-for-kayaking-500-miles-of-congolese-river-and-started-an-even-bigger-conversation",
-   "from_url": "https://media.cntraveler.com/photos/6af771603ce154de6fa109a5/16:9/w_1280,c_limit/gettyimages-1314004701.jpg"
-  }
- },
- {
-  "id": "ai-tools-find-code-bugs-fast-but-human-reviewers",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "science"
-  ],
-  "title": "AI tools find code bugs fast, but human reviewers face a severe bottleneck",
-  "snippet": "AI systems are generating massive waves of bug reports and patches, leaving human maintainers overwhelmed. While finding bugs is now easy, reviewing and fixing them has created a massive human bottleneck.",
-  "bullets": [
-   "Microsoft’s FORGE Lab reported that its MDASH AI scanning system found 59 upstream Linux kernel bug reports [1].",
-   "For 2026, the Linux CVE team reported an average of 27 CVEs a day [1].",
-   "Kernel maintainer Lorenzo Stoakes stepped down from reviewing code due to the high volume of AI-generated series [1]."
-  ],
-  "report": [
-   {
-    "h": "AI finding bugs",
-    "t": "Microsoft's MDASH AI scanning system found 59 upstream Linux kernel bug reports, including a 21-year-old flaw [1]. In Windows Patch Tuesday, Microsoft reported 726 CVEs, mostly coming from AI programmers [1]."
-   },
-   {
-    "h": "The human bottleneck",
-    "t": "Finding bugs is no longer difficult, but reviewing and fixing them has created a major imbalance [1]. Human effort is now the primary bottleneck, leaving maintainers overworked and struggling to keep up [1]."
-   },
-   {
-    "h": "Mixed industry views",
-    "t": "Some maintainers note that AI fixes are starting to outpace reports in areas like bpf [1]. Other leaders remain cautious about when human-approved fixes will fully catch up with the incoming flood [1]."
-   }
-  ],
-  "why": "This matters because understanding the current AI coding landscape helps you navigate software bottlenecks and spot workflow opportunities.",
-  "tryit": "Review your own software projects or automation pipelines to ensure you have enough bandwidth for reviewing AI-generated code before integrating it.",
-  "qa": [
-   [
-    "How many CVEs did the Linux team report on average for 2026?",
-    "An average of 27 CVEs a day through November 2 [1]."
-   ],
-   [
-    "What system did Microsoft's FORGE Lab use to find Linux bugs?",
-    "An AI scanning system named MDASH [1]."
-   ],
-   [
-    "Why did kernel maintainer Lorenzo Stoakes stop reviewing code?",
-    "He lacked the general bandwidth to offer reviews due to the throughput of AI-generated series [1]."
-   ],
-   [
-    "What did Linux Torvalds say about AI fixes in the Linux 7.4 rc 2?",
-    "Much of the new code was driven by various AI fixes [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/innovation/ai-bug-reports-linux-windows/",
-    "status": 200,
-    "title": "'We need more reviewers': Finding Linux bugs is easy now - fixing them is another story - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T01:20:06Z",
-  "addedAt": "2026-11-15T10:36:50Z",
-  "audio": "audio/ai-tools-find-code-bugs-fast-but-human-reviewers.mp3",
-  "image": {
-   "src": "img/ai-tools-find-code-bugs-fast-but-human-reviewers.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/innovation/ai-bug-reports-linux-windows/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-10167204.jpg"
-  }
- },
- {
-  "id": "two-centuries-later-a-bog-recovered-bronze-leg-r",
-  "cat": "news",
-  "tags": [
-   "science",
-   "history",
-   "travel"
-  ],
-  "title": "Two Centuries Later, A Bog-Recovered Bronze Leg Reveals A Roman Secret",
-  "snippet": "A bronze leg pulled from a Scottish bog in 1820 was once part of a towering statue of Emperor Antoninus Pius. Researchers found it was carefully decommissioned rather than stolen as loot.",
-  "bullets": [
-   "A larger-than-life gilded bronze lower leg was pulled out of a bog in the Scottish Borders region in 1820 [1].",
-   "Researchers determined the Milsington leg formed part of a colossal equestrian statue of the Roman Emperor Antoninus Pius [1].",
-   "The artifact will be on view at the National Museum of Scotland in Edinburgh from November 14, 2026, through April 18, 2027 [1]."
-  ],
-  "report": [
-   {
-    "h": "A Surprising Discovery",
-    "t": "In 1820, a larger-than-life gilded bronze lower leg was pulled out of a bog in the Scottish Borders region [1]. Historians long assumed the artifact was hacked off a monument in England and hauled north by marauding tribes [1]."
-   },
-   {
-    "h": "Carefully Decommissioned",
-    "t": "Researchers have now determined the leg formed part of a colossal equestrian statue of the Roman Emperor Antoninus Pius [1]. Close inspection reveals the upper edge remains intact as cast by Roman metalworkers, indicating the statue was carefully decommissioned rather than stolen [1]."
-   },
-   {
-    "h": "Exhibition Details",
-    "t": "The Milsington leg is mounted onto a full-scale silhouette reconstruction of a horse and rider for an upcoming museum exhibition [1]. The exhibition runs at the National Museum of Scotland in Edinburgh from November 14, 2026, through April 18, 2027 [1]."
-   }
-  ],
-  "why": "It is a fascinating historical discovery that highlights how ancient artifacts can completely change our understanding of past civilizations.",
-  "tryit": "Plan a visit to the National Museum of Scotland in Edinburgh to see the exhibition when it opens.",
-  "qa": [
-   [
-    "When was the bronze leg found?",
-    "It was pulled out of a bog in 1820 [1]."
-   ],
-   [
-    "Who was the statue believed to represent?",
-    "It is believed to have belonged to a towering statue of the Roman Emperor Antoninus Pius [1]."
-   ],
-   [
-    "Where will the artifact be exhibited?",
-    "It is featured in an exhibition at the National Museum of Scotland in Edinburgh [1]."
-   ],
-   [
-    "When does the exhibition run?",
-    "It runs from November 14, 2026, through April 18, 2027 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/two-centuries-after-this-bronze-leg-emerged-from-a-scottish-bog-archaeologists-believe-it-may-have-once-belonged-to-a-towering-statue-of-a-roman-emperor-on-horseback-180989872/",
-    "status": 200,
-    "title": "Two Centuries After This Bronze Leg Emerged From a Scottish Bog, Archaeologists Believe It May Have Belonged to a Towering Statue of a Roman Emperor on Horseback",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T21:34:59Z",
-  "addedAt": "2026-11-15T10:36:50Z",
-  "audio": "audio/two-centuries-later-a-bog-recovered-bronze-leg-r.mp3",
-  "image": {
-   "src": "img/two-centuries-later-a-bog-recovered-bronze-leg-r.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/two-centuries-after-this-bronze-leg-emerged-from-a-scottish-bog-archaeologists-believe-it-may-have-once-belonged-to-a-towering-statue-of-a-roman-emperor-on-horseback-180989872/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/9BkR8cPZme3FaNEyVwvDr571Ydw=/fit-in/1600x0/filters:focal(2701x1801:2702x1802)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/bc/81/bc8175f9-ab3c-445f-bcf8-f1950d18ced1/dr_fraser_hunter_with_the_bronze_milsington_leg_photo__duncan_mcglynn_2_1.jpg"
-  }
- },
- {
   "id": "six-surprising-rights-women-won-only-decades-ago",
   "cat": "news",
   "tags": [
@@ -17697,144 +18609,6 @@
   }
  },
  {
-  "id": "new-study-tests-a-better-way-to-diagnose-obesity",
-  "cat": "health",
-  "tags": [
-   "health",
-   "fitness",
-   "longevity"
-  ],
-  "title": "New Study Tests a Better Way to Diagnose Obesity Beyond BMI",
-  "snippet": "A landmark study tests a new framework that separates clinical obesity from preclinical obesity. This approach looks at organ function rather than just body mass index [1].",
-  "bullets": [
-   "A landmark study published in Nature tests an alternative vision to body mass index for diagnosing obesity [1].",
-   "Researchers analyzed health data from more than 844,000 adults across four countries [1].",
-   "Just 22.7 to 31.3 percent of people who met the body mass index criteria for obesity had clinical obesity [1]."
-  ],
-  "report": [
-   {
-    "h": "The Limits of Body Mass Index",
-    "t": "Body mass index relies on weight and height, but it reveals little about body composition or whether excess fat affects health [1]. It also cannot distinguish fat from muscle or account for differences in fat distribution [1]."
-   },
-   {
-    "h": "A New Framework",
-    "t": "Researchers tested a framework distinguishing clinical obesity from preclinical obesity [1]. Clinical obesity means excess body fat impairs organ function or everyday activities, while preclinical obesity means function remains intact [1]."
-   },
-   {
-    "h": "Different Health Risks",
-    "t": "Most people with preclinical obesity did not go on to develop clinical obesity over a decade [1]. Those with clinical obesity faced a substantially higher risk of death [1]."
-   }
-  ],
-  "why": "Understanding how modern science evaluates body composition and metabolic health helps you stay informed on better diagnostic tools for long-term vitality [1].",
-  "tryit": "Talk to a GP or healthcare professional about comprehensive health markers like waist circumference rather than relying on body mass index alone [1].",
-  "qa": [
-   [
-    "What is body mass index?",
-    "It is a calculation of a person's weight divided by their squared height [1]."
-   ],
-   [
-    "What is clinical obesity?",
-    "It is when excess body fat impairs organ function or everyday activities [1]."
-   ],
-   [
-    "How many adults were included in the study?",
-    "The study analyzed health data from more than 844,000 adults across four countries [1]."
-   ],
-   [
-    "What percentage of people meeting body mass index criteria had clinical obesity?",
-    "Researchers estimated that just 22.7 to 31.3 percent of people who met the criteria had clinical obesity [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.scientificamerican.com/article/is-there-a-better-way-of-diagnosing-obesity-than-bmi/",
-    "status": 200,
-    "title": "We could be on the cusp of a better way of diagnosing obesity than BMI",
-    "domain": "scientificamerican.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T13:00:00Z",
-  "addedAt": "2026-11-15T10:36:50Z",
-  "audio": "audio/new-study-tests-a-better-way-to-diagnose-obesity.mp3",
-  "image": {
-   "src": "img/new-study-tests-a-better-way-to-diagnose-obesity.jpg",
-   "credit": "Scientific American",
-   "license": "© Scientific American, shown with credit",
-   "page": "https://www.scientificamerican.com/article/is-there-a-better-way-of-diagnosing-obesity-than-bmi/",
-   "from_url": "https://static.scientificamerican.com/dam/asset/48fa4880-2328-4d0f-afdd-000ab317b513/BMI-alternative.jpg?m=1794510268.295&w=1200"
-  }
- },
- {
-  "id": "spot-a-rare-diagonal-parade-of-four-planets-in-n",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "space",
-   "travel"
-  ],
-  "title": "Spot a rare diagonal parade of four planets in November's pre-dawn sky",
-  "snippet": "Stargazers can see a diagonal line of four planets in the morning sky throughout November. Mars and Jupiter will appear exceptionally close together on Monday 16 November.",
-  "bullets": [
-   "Mercury, Venus, Mars and Jupiter are visible to the naked eye in the south-eastern to eastern sky during November [1].",
-   "Mars and Jupiter will appear separated by just 1.2 degrees on Monday 16 November [1].",
-   "A full Moon will join the planets in the morning sky from 24 November [1]."
-  ],
-  "report": [
-   {
-    "h": "Planetary line up",
-    "t": "Mercury, Venus, Mars and Jupiter are visible to the naked eye in the south-eastern to eastern sky this November [1]. Mercury is the hardest to spot because it is locked in solar glare and close to the horizon [1]."
-   },
-   {
-    "h": "Close encounters",
-    "t": "Mars and Jupiter will appear exceptionally close together on Monday 16 November [1]. They will be separated by just 1.2 degrees, which is roughly the width of a finger held at arm's length [1]."
-   },
-   {
-    "h": "Viewing tips",
-    "t": "The best time to view the lineup is approximately 45-60 minutes before sunrise [1]. Find a spot away from light pollution and let your eyes adjust to the dark for around twenty minutes [1]."
-   }
-  ],
-  "why": "It is a wonderful, grounding excuse to step outside early, catch some fresh air, and witness a striking piece of natural astronomy.",
-  "tryit": "Step outside about 45 minutes before sunrise with a clear view of the eastern horizon, let your eyes adjust for twenty minutes, and look for Venus and the planet pair.",
-  "qa": [
-   [
-    "Which planets are visible to the naked eye?",
-    "Mercury, Venus, Mars and Jupiter are visible to the naked eye [1]."
-   ],
-   [
-    "When will Mars and Jupiter appear closest?",
-    "They will appear close together on 15 and 16 November [1]."
-   ],
-   [
-    "How do you tell Venus apart from the star Spica?",
-    "Stars twinkle while planets glow steadily [1]."
-   ],
-   [
-    "What is the best time to view the planetary lineup?",
-    "The best time is approximately 45-60 minutes before sunrise [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.bbc.co.uk/weather/articles/cke8rr37lrryo",
-    "status": 200,
-    "title": "November planetary parade: How and when to spot it in the pre-dawn sky",
-    "domain": "bbc.co.uk"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T11:07:51Z",
-  "addedAt": "2026-11-15T10:36:50Z",
-  "audio": "audio/spot-a-rare-diagonal-parade-of-four-planets-in-n.mp3",
-  "image": {
-   "src": "img/spot-a-rare-diagonal-parade-of-four-planets-in-n.jpg",
-   "credit": "BBC News",
-   "license": "© BBC News, shown with credit",
-   "page": "https://www.bbc.co.uk/weather/articles/cke8rr37lrryo",
-   "from_url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/a1a4/live/8fa21860-daa5-11f1-9da2-b11e4d68c08e.jpg"
-  }
- },
- {
   "id": "returning-to-the-past-a-father-and-daughter-jour",
   "cat": "mind",
   "tags": [
@@ -17976,147 +18750,6 @@
   }
  },
  {
-  "id": "new-fiber-supplement-boosts-gut-health-without-w",
-  "cat": "health",
-  "tags": [
-   "health",
-   "gut",
-   "nutrition",
-   "science"
-  ],
-  "title": "New Fiber Supplement Boosts Gut Health Without Worsening IBS Symptoms",
-  "snippet": "Researchers developed a new fiber blend called ur gut that improves gut health and reduces anxiety in people with IBS without causing pain or bloating [1].",
-  "bullets": [
-   "Researchers at Edith Cowan University developed a supplement called ur gut that combines resistant starch and psyllium husk [1].",
-   "The clinical trial showed improved gut microbiota and reduced gut-related anxiety without increasing symptoms like bloating or pain [1].",
-   "The supplement helps counter the reduction of beneficial bacteria often caused by restricting fermentable carbohydrates [1]."
-  ],
-  "report": [
-   {
-    "h": "Targeting Gut Health",
-    "t": "Researchers developed a special fiber supplement to improve gut health for people with irritable bowel syndrome without causing common digestive flare-ups [1]."
-   },
-   {
-    "h": "Resistant Starch Blend",
-    "t": "The supplement combines resistant starch and psyllium husk, which slows fermentation down so it reaches deeper sections of the colon smoothly [1]."
-   },
-   {
-    "h": "Positive Microbiome Shifts",
-    "t": "Participants in the trial experienced meaningful shifts in their gut bacteria composition and reported reductions in gut-related anxiety [1]."
-   }
-  ],
-  "why": "This matters if you want to support your microbiome and gut health without aggravating digestive comfort or risking negative dietary restrictions [1].",
-  "tryit": "Ask a registered dietitian or healthcare professional about how targeted fiber supplements like resistant starch and psyllium fit into your personal nutrition plan [1].",
-  "qa": [
-   [
-    "What are the key ingredients in the supplement?",
-    "The supplement combines resistant starch and psyllium husk [1]."
-   ],
-   [
-    "Did the supplement cause more bloating or pain?",
-    "No, participants maintained stable symptoms without increased pain, bloating, diarrhea, or constipation [1]."
-   ],
-   [
-    "What additional benefit was observed alongside gut changes?",
-    "Participants also experienced reductions in gut-related anxiety [1]."
-   ],
-   [
-    "Where was the study published?",
-    "The study was published online in the European Journal of Nutrition [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/11/261112230450.htm",
-    "status": 200,
-    "title": "A new fiber supplement could help millions suffering from irritable bowel syndrome",
-    "domain": "sciencedaily.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T12:35:36Z",
-  "addedAt": "2026-11-14T23:37:41Z",
-  "audio": "audio/new-fiber-supplement-boosts-gut-health-without-w.mp3",
-  "image": {
-   "src": "img/new-fiber-supplement-boosts-gut-health-without-w.jpg",
-   "credit": "ScienceDaily",
-   "license": "© ScienceDaily, shown with credit",
-   "page": "https://www.sciencedaily.com/releases/2026/11/261112230450.htm",
-   "from_url": "https://www.sciencedaily.com/images/1920/woman-holding-stomach-digestive-heart-health.webp"
-  }
- },
- {
-  "id": "protect-your-digital-comms-with-simple-end-to-en",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "adhd",
-   "travel"
-  ],
-  "title": "Protect your digital comms with simple end-to-end email encryption",
-  "snippet": "Standard email providers can read and log your messages. End-to-end encryption keeps your sensitive information completely private by ensuring only the recipient can read it.",
-  "bullets": [
-   "Most emails are encrypted in transit using TLS, but server providers can still read messages when they are processed [1].",
-   "End-to-end encryption ensures emails are readable only on the sender and recipient devices using private keys [1].",
-   "You can add third-party tools to existing accounts or switch to dedicated secure providers like Proton Mail [1]."
-  ],
-  "report": [
-   {
-    "h": "How standard email works",
-    "t": "Standard email providers like Gmail encrypt messages in transit, but content is temporarily stripped and processed in plaintext at each server [1]. This means server providers can log, read, and distribute your stored data [1]."
-   },
-   {
-    "h": "The power of E2EE",
-    "t": "End-to-end encryption ensures emails stay locked until they reach the recipient's device [1]. No third-party server, hacker, or law enforcement agency can view the content [1]."
-   },
-   {
-    "h": "Two ways to setup",
-    "t": "You can add third-party tools like PreVeil or Virtru to your current email provider [1]. Alternatively, you can switch to a dedicated privacy-focused provider like Proton Mail or Tuta [1]."
-   }
-  ],
-  "why": "Keeping your digital communications secure is essential when running a business, negotiating deals, or handling sensitive personal data.",
-  "tryit": "Explore adding a browser add-on like Mailvelope or a tool like SecureMyEmail to your current browser to test third-party encryption.",
-  "qa": [
-   [
-    "What is end-to-end encryption?",
-    "It is a method where emails are readable only on the sender and recipient devices, meaning no server provider can view the content [1]."
-   ],
-   [
-    "Can I use E2EE with Gmail?",
-    "Yes, you can add third-party tools like PreVeil, Virtru, or FlowCrypt to layer encryption onto your existing account [1]."
-   ],
-   [
-    "Are Gmail Confidential mode and Outlook Encrypt true E2EE?",
-    "No, because Google and Microsoft still manage the encryption keys for those features [1]."
-   ],
-   [
-    "Does E2EE protect everything in an email?",
-    "Metadata like subject lines and email addresses may still remain in plaintext [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://lifehacker.com/tech/these-are-the-best-ways-to-encrypt-your-email",
-    "status": 200,
-    "title": "These Are the Best Ways to Encrypt Your Email",
-    "domain": "lifehacker.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T19:00:06Z",
-  "addedAt": "2026-11-14T23:37:41Z",
-  "audio": "audio/protect-your-digital-comms-with-simple-end-to-en.mp3",
-  "image": {
-   "src": "img/protect-your-digital-comms-with-simple-end-to-en.jpg",
-   "credit": "Lifehacker",
-   "license": "© Lifehacker, shown with credit",
-   "page": "https://lifehacker.com/tech/these-are-the-best-ways-to-encrypt-your-email",
-   "from_url": "https://lifehacker.com/imagery/articles/01M6YH851H0ZH9V0PSGH8527MH/hero-image.fill.size_1200x675.jpg"
-  }
- },
- {
   "id": "five-business-models-to-avoid-and-what-to-build",
   "cat": "money",
   "tags": [
@@ -18188,146 +18821,6 @@
   }
  },
  {
-  "id": "finding-total-presence-and-self-compassion-in-th",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "travel",
-   "mindfulness",
-   "health",
-   "self-compassion"
-  ],
-  "title": "Finding Total Presence and Self-Compassion in the Austrian Alps",
-  "snippet": "Visiting an alpine wellness retreat in Austria reveals how stepping away from screens and embracing physical presence can reset a scattered mind.",
-  "bullets": [
-   "Austrians practice Lebensgefühl, a mindset of deep mind-body awareness and the pleasure of simply existing [1].",
-   "Hotel Nesslerhof in the Großarltal valley features clothing-optional saunas and natural swimming pools designed to encourage total presence [1].",
-   "Traditional meals begin with a ceremonial first-course soup called Vorspeisensuppe to ground you in the moment [1]."
-  ],
-  "report": [
-   {
-    "h": "Embracing The Present",
-    "t": "Stepping into nature without external schedules allows your body to return to its natural circadian rhythm [1]. Letting go of constant scrolling helps quiet a scattered, screen-fatigued attention span [1]."
-   },
-   {
-    "h": "The Art of Nudity",
-    "t": "Clothing-optional saunas and ice infusions teach visitors that physical form is nothing to fear or overthink [1]. Shedding inhibitions helps replace self-consciousness with genuine self-assurance and shared laughter [1]."
-   },
-   {
-    "h": "Ritual and Nutrition",
-    "t": "Meals function as meditative practices rather than rushed functions, starting with traditional nourishing vegetable soups [1]. Local ingredients sourced directly from nearby national parks ground every dining experience in genuine care [1]."
-   }
-  ],
-  "why": "This story offers a gentle reminder to step away from constant screens, quiet your inner critic, and practice physical self-compassion.",
-  "tryit": "Pause right now, put your phone down for two minutes, and focus entirely on the physical sensation of breathing without any distractions.",
-  "qa": [
-   [
-    "What is Lebensgefühl?",
-    "It is a German and Austrian concept meaning a deep mind-body awareness and the joyful, vibrant experience of simply existing [1]."
-   ],
-   [
-    "Where is Hotel Nesslerhof located?",
-    "It is nestled in Austria's Großarl Valley, about an hour outside of Salzburg [1]."
-   ],
-   [
-    "What role does soup play in Austrian dining?",
-    "Traditional Vorspeisensuppe is served before almost every meal as a ceremonial anchor of hospitality and warmth [1]."
-   ],
-   [
-    "Who owns Hotel Nesslerhof?",
-    "It was built from the ground up by Tina Neudegger, her husband Hermann, and their three daughters [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.cntraveler.com/story/whats-my-lebensphilosophie-i-went-to-the-austrian-alps-to-find-out",
-    "status": 200,
-    "title": "What’s My Lebensphilosophie? I Went to the Austrian Alps to Find Out",
-    "domain": "cntraveler.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T13:00:00Z",
-  "addedAt": "2026-11-14T23:37:41Z",
-  "audio": "audio/finding-total-presence-and-self-compassion-in-th.mp3",
-  "image": {
-   "src": "img/finding-total-presence-and-self-compassion-in-th.jpg",
-   "credit": "Condé Nast Traveler",
-   "license": "© Condé Nast Traveler, shown with credit",
-   "page": "https://www.cntraveler.com/story/whats-my-lebensphilosophie-i-went-to-the-austrian-alps-to-find-out",
-   "from_url": "https://media.cntraveler.com/photos/6ada820aa69dc38b1168573d/16:9/w_1280,c_limit/Copy%20of%20Copy%20of%20L1000698-2.jpg"
-  }
- },
- {
-  "id": "life-insurance-versus-savings-which-financial-sa",
-  "cat": "money",
-  "tags": [
-   "money",
-   "tax",
-   "economics"
-  ],
-  "title": "Life Insurance Versus Savings: Which Financial Safety Net Suits You Best?",
-  "snippet": "Weigh up the choice between building a savings pot or paying for life insurance to protect your loved ones. Compare the costs, risks, and benefits to find the right financial balance for your current life stage.",
-  "bullets": [
-   "Savings rates are at a two-year high, and the twenty thousand pound annual cash Isa allowance is staying [1].",
-   "For a thirty-year-old, the average monthly premium for a hundred and fifty thousand pounds of level-term cover was seven pounds twenty-four pence [1].",
-   "Savings accounts let you access your money during your lifetime if circumstances change [1]."
-  ],
-  "report": [
-   {
-    "h": "Life Insurance Basics",
-    "t": "Life insurance pays your loved ones a lump sum if you die while the policy is active [1]. Payouts are tax-free, but you get no money back if you outlive a term policy [1]."
-   },
-   {
-    "h": "Savings Account Perks",
-    "t": "Savings accounts help build a nest egg that you can pass on or use during your lifetime [1]. You can currently find deals paying more than five percent AER [1]."
-   },
-   {
-    "h": "Matching Your Stage",
-    "t": "Younger people with debts benefit from cheap life insurance, while older people with paid-off mortgages may prefer building savings [1]. Experts suggest that having both products can make sense [1]."
-   }
-  ],
-  "why": "Understanding how to balance cash savings with insurance protects your financial planning and gives you clear options for your family's security.",
-  "tryit": "Review your current financial commitments and check your existing savings pot to see if you need immediate protection or if savings cover your needs.",
-  "qa": [
-   [
-    "What are the two main types of cover?",
-    "The article discusses level-term life insurance policies that pay a lump sum if you die within a set term [1]."
-   ],
-   [
-    "What was the average monthly premium for a thirty-year-old?",
-    "The average monthly premium for a twenty-year policy with one hundred and fifty thousand pounds of cover was seven pounds twenty-four pence [1]."
-   ],
-   [
-    "Can you access money in a savings account?",
-    "Yes, savings accounts let you access your money during your lifetime if circumstances change [1]."
-   ],
-   [
-    "What did Nick Rixon recommend?",
-    "He says that using both products is sensible and it shouldn't be a choice between one and the other [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/life-insurance-vs-savings-are-you-better-off-building-your-own-pot-a7ql73b9cdGM",
-    "status": 200,
-    "title": "Life insurance vs savings: are you better off building your own pot? - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T09:00:00Z",
-  "addedAt": "2026-11-14T17:37:52Z",
-  "audio": "audio/life-insurance-versus-savings-which-financial-sa.mp3",
-  "image": {
-   "src": "img/life-insurance-versus-savings-which-financial-sa.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/life-insurance-vs-savings-are-you-better-off-building-your-own-pot-a7ql73b9cdGM",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/5691013c7a2e-life-insurance-v-savings.jpg"
-  }
- },
- {
   "id": "why-ai-startups-fail-and-what-builders-can-learn",
   "cat": "ai",
   "tags": [
@@ -18395,1266 +18888,6 @@
    "license": "© TechCrunch, shown with credit",
    "page": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
    "from_url": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
-  }
- },
- {
-  "id": "nvidia-faces-a-new-era-as-visionary-ceo-jensen-h",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "money",
-   "economics"
-  ],
-  "title": "Nvidia faces a new era as visionary CEO Jensen Huang steps down",
-  "snippet": "Nvidia CEO Jensen Huang has left the company after 33 years. Analysts say the business roadmap is safe through 2027, but finding a successor will be tough.",
-  "bullets": [
-   "Jensen Huang has left Nvidia after cofounding the company 33 years ago [1].",
-   "Analysts note that Nvidia's product roadmap and manufacturing are locked in through 2027 [1].",
-   "Around 60 employees previously reported directly to Huang with no named successor in place [1]."
-  ],
-  "report": [
-   {
-    "h": "The End of an Era",
-    "t": "Nvidia CEO Jensen Huang has stepped down after 33 years at the helm [1]. He was widely known as Big Tech's last true visionary showman founder CEO [1]."
-   },
-   {
-    "h": "Solid Tech Roadmap",
-    "t": "Industry analysts agree that Nvidia is not in immediate business trouble [1]. The company's technology roadmap and manufacturing are locked in through 2027 [1]."
-   },
-   {
-    "h": "The Search for Successor",
-    "t": "Because Huang built the company around himself with around 60 employees reporting directly to him, finding a replacement will be difficult [1]. Experts suggest an outsider will likely need to be found to fill the leadership gap [1]."
-   }
-  ],
-  "why": "Understanding major shifts in foundational AI hardware companies helps you anticipate tech market changes and compute availability.",
-  "tryit": "Review your AI infrastructure dependencies or software roadmaps to account for potential leadership transitions in key supplier ecosystems.",
-  "qa": [
-   [
-    "When did Jensen Huang leave Nvidia?",
-    "He left Nvidia after cofounding the company 33 years ago [1]."
-   ],
-   [
-    "Is Nvidia in immediate danger?",
-    "Analysts view this as a stock shock rather than a business shock, with the roadmap locked in through 2027 [1]."
-   ],
-   [
-    "Who reported directly to Jensen Huang?",
-    "Around 60 employees reported directly to the CEO [1]."
-   ],
-   [
-    "What do analysts say about finding a new CEO?",
-    "Experts believe an outsider will have to be found since no one inside the company really wants to step into his shoes [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
-    "status": 200,
-    "title": "Jensen Huang and the decline of the visionary showman founder CEO",
-    "domain": "theverge.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T12:00:00Z",
-  "addedAt": "2026-11-14T17:37:52Z",
-  "audio": "audio/nvidia-faces-a-new-era-as-visionary-ceo-jensen-h.mp3",
-  "image": {
-   "src": "img/nvidia-faces-a-new-era-as-visionary-ceo-jensen-h.jpg",
-   "credit": "The Verge",
-   "license": "© The Verge, shown with credit",
-   "page": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
-   "from_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2194622930.jpg?quality=90&strip=all&crop=0%2C13.348952787954%2C100%2C73.302094424093&w=1200"
-  }
- },
- {
-  "id": "why-ice-baths-might-slow-down-your-post-workout",
-  "cat": "health",
-  "tags": [
-   "health",
-   "fitness",
-   "science"
-  ],
-  "title": "Why ice baths might slow down your post workout muscle recovery",
-  "snippet": "A new study reveals that ice baths may be less effective for biological muscle recovery than heat methods or doing nothing, even if they reduce soreness.",
-  "bullets": [
-   "Researchers recruited 40 healthy, physically active adults including 31 men and nine women for the study [1].",
-   "Cold water immersion used water that was 10 C, while hot water immersion used water at 42 C [1].",
-   "Strength returned to around 82% in the cold water group after 72 hours, compared to 88-89 percent in the other groups [1]."
-  ],
-  "report": [
-   {
-    "h": "The Muscle Study",
-    "t": "Scientists tested 40 adults to see how different temperatures affect muscle repair after strenuous exercise [1]. Participants were assigned to cold water, hot water, hot air, or passive recovery [1]."
-   },
-   {
-    "h": "Heat Versus Cold",
-    "t": "Hot water immersion increased levels of a protective substance called heat shock protein 72 [1]. Cold water immersion showed the slowest strength recovery after 72 hours [1]."
-   },
-   {
-    "h": "Feelings Versus Facts",
-    "t": "Cold water was effective at reducing perceived muscle soreness [1]. This proves that feeling recovered is not always the same as being physiologically recovered [1]."
-   }
-  ],
-  "why": "This matters if you use cold plunges or ice baths after workouts and want to know whether they genuinely help your muscles adapt and grow.",
-  "tryit": "Reconsider your post workout routine by comparing how your body responds to a warm shower or sauna instead of an immediate ice bath.",
-  "qa": [
-   [
-    "How many people took part in the study?",
-    "The study involved 40 healthy, physically active adults consisting of 31 men and nine women [1]."
-   ],
-   [
-    "What temperature was the cold water immersion?",
-    "The cold water immersion was carried out in water that was 10 C [1]."
-   ],
-   [
-    "What did hot water immersion do?",
-    "Hot water immersion increased levels of heat shock protein 72, which supports cellular repair and protection [1]."
-   ],
-   [
-    "Did ice baths help with soreness?",
-    "Cold water immersion appeared more effective at reducing perceptions of muscle soreness [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.scientificamerican.com/article/do-ice-baths-help-muscles-recover-after-a-workout-a-new-study-suggests-not/",
-    "status": 200,
-    "title": "Why an ice bath may be worse than doing nothing to recover after a workout",
-    "domain": "scientificamerican.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T16:00:00Z",
-  "addedAt": "2026-11-14T17:37:52Z",
-  "audio": "audio/why-ice-baths-might-slow-down-your-post-workout.mp3",
-  "image": {
-   "src": "img/why-ice-baths-might-slow-down-your-post-workout.jpg",
-   "credit": "Scientific American",
-   "license": "© Scientific American, shown with credit",
-   "page": "https://www.scientificamerican.com/article/do-ice-baths-help-muscles-recover-after-a-workout-a-new-study-suggests-not/",
-   "from_url": "https://static.scientificamerican.com/dam/asset/7bc8f53c-a880-48f3-b78b-96e62867d3f4/ice-baths.jpg?m=1794598845.294&w=1200"
-  }
- },
- {
-  "id": "stanford-scientists-use-brain-scans-to-predict-a",
-  "cat": "ai",
-  "tags": [
-   "science",
-   "health",
-   "brain",
-   "longevity"
-  ],
-  "title": "Stanford Scientists Use Brain Scans to Predict Alzheimer's Risk Years Early",
-  "snippet": "Stanford researchers developed a new scoring method using resting brain scans to predict future memory decline and Alzheimer's risk years before symptoms appear [1].",
-  "bullets": [
-   "Researchers studied brain scans from 110 people with Alzheimer's and 180 older adults with exceptional memory called SuperAgers [1].",
-   "The team created the Alzheimer's Resilience-Vulnerability Connectome, or ARC, to summarize brain connectivity patterns [1].",
-   "Adults with more Alzheimer's-like scans declined faster on memory tests and developed impairment more often over time [1]."
-  ],
-  "report": [
-   {
-    "h": "Brain Connectivity Clues",
-    "t": "Stanford researchers examined functional MRI scans to see how brain regions work together at rest [1]. They found distinct connectivity patterns in the front of the brain for SuperAgers and deep inside the brain for people with Alzheimer's [1]."
-   },
-   {
-    "h": "The ARC Score",
-    "t": "The team combined these patterns into a tool called the Alzheimer's Resilience-Vulnerability Connectome, or ARC [1]. Lower scores resemble SuperAgers, while higher scores resemble individuals with Alzheimer's disease [1]."
-   },
-   {
-    "h": "Predicting Future Decline",
-    "t": "When applied to 1,315 adults with no initial impairment, higher ARC scores predicted faster decline in memory and daily functioning over several years [1]."
-   }
-  ],
-  "why": "Understanding cutting-edge health analytics and early brain biomarkers helps you stay informed on longevity and proactive wellness science.",
-  "tryit": "Read the full study published in Science Advances to learn more about how computational neuroscience evaluates resting brain networks [1].",
-  "qa": [
-   [
-    "What is a SuperAger?",
-    "SuperAgers are adults aged at least 75 who score better on memory tests than is typical for middle-aged adults [1]."
-   ],
-   [
-    "What does the ARC score measure?",
-    "The ARC score summarizes whether an individual's brain connectivity resembles that of SuperAgers or individuals with Alzheimer's disease [1]."
-   ],
-   [
-    "How was brain activity tracked?",
-    "Researchers used functional MRI scans to track changes in blood oxygen as an indirect measure of brain activity [1]."
-   ],
-   [
-    "Did protein buildup differ between groups?",
-    "Amyloid beta accumulated faster in people with more Alzheimer's-like scans, but researchers found no clear difference in the buildup of tau [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/stanford-scientists-discover-resting-brain-activity-may-predict-alzheimers-years-before-memory-decline",
-    "status": 200,
-    "title": "Stanford Scientists Discover Resting Brain Activity May Predict Alzheimer's Years Before Memory Decline",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T10:00:00Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/stanford-scientists-use-brain-scans-to-predict-a.mp3",
-  "image": {
-   "src": "img/stanford-scientists-use-brain-scans-to-predict-a.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/stanford-scientists-discover-resting-brain-activity-may-predict-alzheimers-years-before-memory-decline",
-   "from_url": "https://www.sciencealert.com/images/2026/11/MRIscanner-1200x675.png"
-  }
- },
- {
-  "id": "export-banned-nvidia-chips-fuel-china-s-leading",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "economics"
-  ],
-  "title": "Export-Banned Nvidia Chips Fuel China's Leading AI Models Amid Scandal",
-  "snippet": "New research shows that China's top open-weight AI models bear the fingerprints of training on Nvidia chips restricted by the U.S. government. Meanwhile, Nvidia CEO Jensen Huang has left the company following an affair with an executive of a firm implicated in smuggling chips.",
-  "bullets": [
-   "Leading open-weight models from Chinese companies like DeepSeek and Moonshot were trained on restricted Nvidia chips [1].",
-   "Nvidia CEO Jensen Huang left the company after admitting to an affair with Alice Huang, executive of chip-smuggling firm Megaspeed [1].",
-   "Epoch AI estimates that about two million advanced chips entered China in 2024 and 2025 through schemes hiding their destination [1]."
-  ],
-  "report": [
-   {
-    "h": "Restricted Chips Found",
-    "t": "Research analyzing the unique structures of large language models from Chinese labs found evidence of training on Blackwell GPUs [1]. U.S. export controls are designed to protect American leadership in AI capabilities by restricting these chips [1]."
-   },
-   {
-    "h": "Executive Departure",
-    "t": "Nvidia CEO Jensen Huang left the company after admitting to his affair with Alice Huang, an executive of Megaspeed [1]. Megaspeed has been implicated in smuggling Nvidia chips into China and is linked to Chinese intelligence [1]."
-   },
-   {
-    "h": "Global Supply Routes",
-    "t": "Data estimates that hundreds of thousands of AI accelerators were imported to Malaysia or stockpiled in Hong Kong [1]. Offshore data centers have served as a popular method for Chinese firms to access compute power [1]."
-   }
-  ],
-  "why": "Understanding how global tech hardware and AI capabilities shift across borders helps you spot emerging trends in computing power and market opportunities.",
-  "tryit": "Review your AI infrastructure strategy today to see how open-weight models might fit into your current business or automation workflows.",
-  "qa": [
-   [
-    "Which chips were used to train Chinese AI models?",
-    "Research found evidence of training on restricted Nvidia Blackwell chips [1]."
-   ],
-   [
-    "Why did Jensen Huang leave Nvidia?",
-    "He left the company after admitting to an affair with Alice Huang, an executive of a firm implicated in chip smuggling [1]."
-   ],
-   [
-    "How many advanced chips entered China in 2024 and 2025?",
-    "Epoch AI estimates that about two million advanced chips entered China during those years [1]."
-   ],
-   [
-    "What role does Malaysia play in the supply chain?",
-    "Epoch data estimates that 275,000 Nvidia AI accelerators were imported to Malaysia in 2024 and 2025 to access compute power [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-    "status": 200,
-    "title": "Export-banned Nvidia chips are behind China's most powerful AI models — uh-oh, Jensen! | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T18:40:30Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/export-banned-nvidia-chips-fuel-china-s-leading.mp3",
-  "image": {
-   "src": "img/export-banned-nvidia-chips-fuel-china-s-leading.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2301327883.jpg?resize=1200,795"
-  }
- },
- {
-  "id": "scientists-discover-a-98-million-year-old-leaf-m",
-  "cat": "news",
-  "tags": [
-   "science",
-   "evolution",
-   "animals",
-   "history"
-  ],
-  "title": "Scientists Discover A 98-Million-Year-Old Leaf-Mimicking Mantis In Amber",
-  "snippet": "A prehistoric praying mantis trapped in amber reveals the earliest clear fossil evidence of an insect mimicking plant leaves. Named Folimantis hyalinala, the ancient creature mirrors the extinct plant Selaginella grimaldii.",
-  "bullets": [
-   "A tropical rainforest in what is now Myanmar entombed a praying mantis in tree resin 98 million years ago [1].",
-   "Scientists named the new insect species Folimantis hyalinala in a paper published in the journal New Phytologist [1].",
-   "The prehistoric specimen shows leaves only on its abdomen, suggesting plant mimicry began first at the rear [1]."
-  ],
-  "report": [
-   {
-    "h": "Ancient Leaf Mimicry",
-    "t": "A rare praying mantis fossil trapped in amber provides the earliest clear evidence of insects mimicking plant leaves [1]. The specimen dates back 98 million years to the mid-Cretaceous period in what is now Myanmar [1]."
-   },
-   {
-    "h": "Unique Body Design",
-    "t": "Researchers named the insect Folimantis hyalinala, with the species name referring to its glass-like transparent wings [1]. Its abdomen bears an uncanny resemblance to an extinct plant known as Selaginella grimaldii [1]."
-   },
-   {
-    "h": "Evolutionary Toolkit",
-    "t": "Modern plant-mimicking mantises often display foliar features across their entire bodies, but this ancient insect features leaves only on its abdomen [1]. This points to plant mimicry starting at the rear, with other modifications developing later [1]."
-   }
-  ],
-  "why": "Fascinating natural history discoveries offer a brilliant, grounding mental break to spark curiosity and wonder during a busy day.",
-  "tryit": "Search online for high-resolution images of the orchid mantis or Folimantis hyalinala to explore how prehistoric and modern insects evolved complex camouflage.",
-  "qa": [
-   [
-    "How old is the fossil mantis?",
-    "The fossil mantis is 98 million years old [1]."
-   ],
-   [
-    "What is the name of the newly discovered mantis?",
-    "It is named Folimantis hyalinala [1]."
-   ],
-   [
-    "What plant does the ancient mantis resemble?",
-    "Its abdomen resembles the extinct plant Selaginella grimaldii [1]."
-   ],
-   [
-    "Where was the amber specimen acquired?",
-    "It was acquired in 2015 by a collector named Fangyuan Xia [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/scientists-discover-a-98-million-year-old-mantis-with-leaves-on-its-abdomen-trapped-in-amber",
-    "status": 200,
-    "title": "Scientists Discover a 98-Million-Year-Old Mantis With 'Leaves' on Its Abdomen, Trapped in Amber",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T02:00:00Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/scientists-discover-a-98-million-year-old-leaf-m.mp3",
-  "image": {
-   "src": "img/scientists-discover-a-98-million-year-old-leaf-m.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/scientists-discover-a-98-million-year-old-mantis-with-leaves-on-its-abdomen-trapped-in-amber",
-   "from_url": "https://www.sciencealert.com/images/2026/11/Copy-of-Template-for-CMS-Cover-Image-2560-x-1440-2560x1440-1.jpg"
-  }
- },
- {
-  "id": "build-and-market-an-app-solo-using-ai-tools-and",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "money",
-   "marketing",
-   "agents"
-  ],
-  "title": "Build and market an app solo using AI tools and chatbots",
-  "snippet": "A former growth director shares how he replaced a large developer team with AI tools to launch a new product. He used a chatbot to run analysis, generate ad ideas, and scale his startup efficiently.",
-  "bullets": [
-   "The creator spent about $1,700 on Meta ads in the first month for his app RunInk [1].",
-   "An ad set needs about 50 optimization events a week to exit its learning phase [1].",
-   "Out of 16 survey respondents, 11 stated that the free digital file was sufficient for them [1]."
-  ],
-  "report": [
-   {
-    "h": "AI replaces large teams",
-    "t": "Tasks that once required dozens of developers and a large marketing team can now be managed solo using AI chatbots [1]. Complex data analyses and SQL queries are replaced by simple chatbot prompts [1]."
-   },
-   {
-    "h": "Breaking down funnels",
-    "t": "Starting from zero means ad platforms lack the data needed for machine learning [1]. Breaking the sales funnel into smaller steps like account creation or exports helps assign monetary values and tune the ad spend [1]."
-   },
-   {
-    "h": "Listening to early users",
-    "t": "Getting the first 100 users allows founders to survey customers and discover what they actually want to buy [1]. Customer feedback revealed that a digital product offering quickly became the top seller [1]."
-   }
-  ],
-  "why": "Why it matters to you: You can leverage AI agents and tools to handle heavy technical marketing and business tasks solo, saving you money and scaling your reach.",
-  "tryit": "Try this today: Use an AI chatbot to generate multiple visual variants and ad creative ideas for a project you are testing, treating the AI like an intern by double-checking its logic.",
-  "qa": [
-   [
-    "What is RunInk?",
-    "RunInk is an app that turns your running routes into posters [1]."
-   ],
-   [
-    "How much was spent on Meta ads in the first month?",
-    "About $1,700 was spent on Meta ads in the first month [1]."
-   ],
-   [
-    "How many optimization events does an ad set need a week?",
-    "An ad set needs about 50 optimization events a week to get out of its learning phase [1]."
-   ],
-   [
-    "What product change boosted sales?",
-    "Offering a digital product became the best seller after surveying customers [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.entrepreneur.com/building-a-business/what-i-learned-spending-thousands-on-meta-ads-to-launch-a-new-product",
-    "status": 200,
-    "title": "What I Learned Spending Thousands on Meta Ads to Launch a New Product",
-    "domain": "entrepreneur.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T18:00:00Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/build-and-market-an-app-solo-using-ai-tools-and.mp3",
-  "image": {
-   "src": "img/build-and-market-an-app-solo-using-ai-tools-and.jpg",
-   "credit": "Entrepreneur",
-   "license": "© Entrepreneur, shown with credit",
-   "page": "https://www.entrepreneur.com/building-a-business/what-i-learned-spending-thousands-on-meta-ads-to-launch-a-new-product",
-   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/meta-ads-ai-1126_g2288601122.jpg"
-  }
- },
- {
-  "id": "lost-handwritten-draft-of-dr-king-s-famous-speec",
-  "cat": "news",
-  "tags": [
-   "history",
-   "news"
-  ],
-  "title": "Lost Handwritten Draft of Dr. King's Famous Speech Resurfaces After Decades",
-  "snippet": "A handwritten draft of the famous speech by Martin Luther King Jr. has resurfaced in a desk drawer after six decades. The historic manuscript features heavy revisions and will go on public display before being auctioned for charity.",
-  "bullets": [
-   "A handwritten draft of the famous speech by Martin Luther King Jr. was found in a desk drawer [1].",
-   "Xernona Clayton discovered the seven yellow pages in her husband's desk drawer in the 1990s [1].",
-   "The manuscript will be put up for auction at Christie's for the benefit of several charities [1]."
-  ],
-  "report": [
-   {
-    "h": "Lost Manuscript Found",
-    "t": "A handwritten draft of the famous speech by Martin Luther King Jr. has resurfaced after six decades [1]. Xernona Clayton found the document in her deceased husband's desk drawer in the 1990s inside an envelope marked Speech [1]."
-   },
-   {
-    "h": "Heavy Revisions",
-    "t": "The relic consists of seven yellow pages covered in blue ink with frequent crossings out and replacements [1]. This rare look into his writing process captures the immense pressure he faced while preparing the address [1]."
-   },
-   {
-    "h": "Public Display and Sale",
-    "t": "Christie's will handle the sale of the document on January 22nd, 2027 [1]. Before the auction, the manuscript will go on public view in Atlanta, Chicago, and New York City [1]."
-   }
-  ],
-  "why": "It is a fascinating historical discovery that offers a rare glimpse into the creative process behind one of the most important speeches in modern history.",
-  "tryit": "Visit the National Center for Civil and Human Rights in Atlanta on Monday to see the historic draft on public display.",
-  "qa": [
-   [
-    "Where was the draft found?",
-    "It was found in a desk drawer by Xernona Clayton in the 1990s [1]."
-   ],
-   [
-    "How many pages is the manuscript?",
-    "The relic consists of seven yellow pages covered in blue ink [1]."
-   ],
-   [
-    "When is the auction scheduled?",
-    "Christie's will handle the sale of the document on January 22nd, 2027 [1]."
-   ],
-   [
-    "Which charities benefit from the sale?",
-    "Proceeds will benefit several charities, including the King Center in Atlanta [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.goodnewsnetwork.org/dr-kings-lost-draft-of-i-have-a-dream-emerges-from-a-desk-drawer/",
-    "status": 200,
-    "title": "Dr. King’s Lost Draft of ‘I Have a Dream’ Emerges from a Desk Drawer",
-    "domain": "goodnewsnetwork.org"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T19:30:02Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/lost-handwritten-draft-of-dr-king-s-famous-speec.mp3",
-  "image": {
-   "src": "img/lost-handwritten-draft-of-dr-king-s-famous-speec.jpg",
-   "credit": "Good News Network",
-   "license": "© Good News Network, shown with credit",
-   "page": "https://www.goodnewsnetwork.org/dr-kings-lost-draft-of-i-have-a-dream-emerges-from-a-desk-drawer/",
-   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Christies-released-1.jpg"
-  }
- },
- {
-  "id": "new-documentary-highlights-global-efforts-to-pro",
-  "cat": "news",
-  "tags": [
-   "science",
-   "animals",
-   "news"
-  ],
-  "title": "New Documentary Highlights Global Efforts to Protect Our Oceans",
-  "snippet": "A new National Geographic documentary explores how scientists and local communities are racing to document and protect marine habitats around the globe [1].",
-  "bullets": [
-   "The documentary Expedition: Saving Our Seas premieres November 13 on the National Geographic Channel and streams on Disney+ and Hulu [1].",
-   "Researchers discovered the world's southernmost hydrothermal vent in the Southern Ocean, surrounded by swarms of pregnant female krill [1].",
-   "Organizations like the Ocean Discovery League are developing inexpensive technologies like the DORIS camera system to democratize deep sea access [1]."
-  ],
-  "report": [
-   {
-    "h": "Global Ocean Systems",
-    "t": "The film explores five oceans linked by a global system of currents known as the Great Ocean Conveyor Belt [1]. This giant connected ocean ignores political boundaries and names [1]."
-   },
-   {
-    "h": "Southern Ocean Vent",
-    "t": "Using a remotely-operated vehicle called SuBastian, researchers found a large black smoker hydrothermal vent [1]. This discovery helps support the case for creating a marine protected area [1]."
-   },
-   {
-    "h": "Local Communities Lead",
-    "t": "Projects highlight how local communities are defining research questions and taking ownership of studies in their own waters [1]. Groups like the GREAT Institute recruit young local scientists to help conduct research [1]."
-   }
-  ],
-  "why": "It shows how innovative, low-cost tools and community-led science are creating practical solutions for global challenges.",
-  "tryit": "Watch Expedition: Saving Our Seas when it premieres on November 13 on the National Geographic Channel or stream it on Disney+ and Hulu.",
-  "qa": [
-   [
-    "When does Expedition: Saving Our Seas premiere?",
-    "It premieres November 13 on the National Geographic Channel at 9pm EST and streams the next day on Disney+ and Hulu [1]."
-   ],
-   [
-    "What did Andrew Thurber and his colleagues discover?",
-    "They discovered a large black smoker, which is the southernmost hydrothermal vent ever found [1]."
-   ],
-   [
-    "What is DORIS?",
-    "DORIS is a hardy little camera and sensor system developed by the Ocean Discovery League that can descend to 6,000 meters and costs less than $10,000 [1]."
-   ],
-   [
-    "Who founded the GREAT Institute?",
-    "Marine ecologist Maiyai Taal Hocheimy founded the GREAT Institute in 2017 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencenews.org/article/nat-geo-saving-our-seas-documentary",
-    "status": 200,
-    "title": "In National Geographic’s Expedition: Saving Our Seas, it’s all hands on deck",
-    "domain": "sciencenews.org"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T19:00:00Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/new-documentary-highlights-global-efforts-to-pro.mp3",
-  "image": {
-   "src": "img/new-documentary-highlights-global-efforts-to-pro.jpg",
-   "credit": "Science News",
-   "license": "© Science News, shown with credit",
-   "page": "https://www.sciencenews.org/article/nat-geo-saving-our-seas-documentary",
-   "from_url": "https://www.sciencenews.org/wp-content/uploads/sites/2/2026/11/ExpeditionSavingOurSeas_MM10514_260216_01298.jpg"
-  }
- },
- {
-  "id": "author-barbara-kingsolver-on-self-reliance-readi",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "mind",
-   "reading",
-   "habits"
-  ],
-  "title": "Author Barbara Kingsolver on self-reliance, reading early, and coping with long meetings",
-  "snippet": "Award-winning author Barbara Kingsolver shares insights on her early reading habits, dealing with tedious meetings through knitting, and her perspective on love.",
-  "bullets": [
-   "Barbara Kingsolver taught herself to read at age three by sounding out letters from her father's newspaper [1].",
-   "She uses knitting during long-winded meetings as a practical way to manage grumbling impatience and waste of time [1].",
-   "She founded the Higher Ground Women's Recovery Residence in Lee County, Virginia [1]."
-  ],
-  "report": [
-   {
-    "h": "Early Self-Reliance",
-    "t": "Barbara Kingsolver taught herself to read at age three by staring with fierce intention at her father's newspaper until the first word broke into her brain [1]. Her earliest memory highlights a lifelong drive for curiosity and independent learning [1]."
-   },
-   {
-    "h": "Managing Impatience",
-    "t": "To cope with grumbling impatience during long-winded meetings, she holds her tongue and knits furiously to produce a pair of socks [1]. This transforms a frustrating use of time into a productive, tangible activity [1]."
-   },
-   {
-    "h": "Creative Journey",
-    "t": "Born in Maryland, she won a music scholarship and worked as a journalist before publishing her first novel in 1988 [1]. Her acclaimed work includes Demon Copperhead, which won the Pulitzer prize [1]."
-   }
-  ],
-  "why": "It is a fascinating look into the mind of a celebrated writer who channels her impatience into creative craft and values personal accountability.",
-  "tryit": "Pick up a hands-on craft like knitting or sketching to keep your hands busy during long calls or meetings where your attention tends to wander.",
-  "qa": [
-   [
-    "When did Barbara Kingsolver teach herself to read?",
-    "She taught herself to read at age three by sounding out letters from her father's newspaper [1]."
-   ],
-   [
-    "What does she do during long meetings?",
-    "She knits furiously so she can leave the meeting with a pair of socks [1]."
-   ],
-   [
-    "Which of her novels won the Pulitzer?",
-    "Demon Copperhead won the Pulitzer, the James Tait Black prize and the Women's prize for fiction [1]."
-   ],
-   [
-    "Where was the Higher Ground Women's Recovery Residence founded?",
-    "It was founded in Lee County, Virginia [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theguardian.com/lifeandstyle/2026/nov/14/barbara-kingsolver-author-demon-copperhead-partita",
-    "status": 200,
-    "title": "Barbara Kingsolver: ‘What does love feel like? At 16, breaking the speed limit. Years later, a warm bath’",
-    "domain": "theguardian.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T10:00:42Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/author-barbara-kingsolver-on-self-reliance-readi.mp3",
-  "image": {
-   "src": "img/author-barbara-kingsolver-on-self-reliance-readi.jpg",
-   "credit": "The Guardian",
-   "license": "© The Guardian, shown with credit",
-   "page": "https://www.theguardian.com/lifeandstyle/2026/nov/14/barbara-kingsolver-author-demon-copperhead-partita",
-   "from_url": "https://i.guim.co.uk/img/media/81cb6b56d0a1bf88c0b115336080e55c589e5210/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=99ee69df8128caeb60ebd5963e87384b"
-  }
- },
- {
-  "id": "how-to-track-flight-statuses-fast-after-nationwi",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "ai",
-   "business"
-  ],
-  "title": "How to Track Flight Statuses Fast After Nationwide Ground Stops",
-  "snippet": "Discover the best tools to track flight statuses after the Federal Aviation Administration ended a nationwide ground stop for all airports.",
-  "bullets": [
-   "The Federal Aviation Administration announced it has ended the nationwide ground stop for all U.S. airports [1].",
-   "If you have the flight number, searching on Google or using your iPhone Spotlight search provides a live tracker [1].",
-   "You can also use dedicated sites like FlightAware to search flights if you know the origin and the destination [1]."
-  ],
-  "report": [
-   {
-    "h": "Ending the Ground Stop",
-    "t": "The Federal Aviation Administration announced it has ended the ground stop for all airports [1]. The nationwide ground stop was ordered following communication issues impacting multiple Air Route Traffic Control Centers [1]."
-   },
-   {
-    "h": "Tracking With Flight Numbers",
-    "t": "If you have the flight number, the fastest method is to Google it for a live tracker [1]. You can also enter your flight number into iPhone Spotlight search or text it to a contact to view a tracker [1]."
-   },
-   {
-    "h": "Using Airline and Third-Party Sites",
-    "t": "You can head to the airline's official website to use their flight tracker tool [1]. Alternatively, you can use FlightAware to search flights if you know the origin and the destination [1]."
-   }
-  ],
-  "why": "This matters if you are tracking international travel connections or planning US trips for business or leisure.",
-  "tryit": "Search your flight number directly in Google or use iPhone Spotlight search to check live status updates today.",
-  "qa": [
-   [
-    "What did the FAA announce?",
-    "The Federal Aviation Administration announced it has ended the ground stop [1]."
-   ],
-   [
-    "What is the fastest way to track a flight with a number?",
-    "The fastest method is to Google it, which displays a live tracker of your flight at the top of the results page [1]."
-   ],
-   [
-    "How can you use an iPhone to track a flight?",
-    "You can enter your flight number into Spotlight search or text a contact your flight number and tap the link [1]."
-   ],
-   [
-    "What third-party site can you use?",
-    "FlightAware has a flight tracker that lets you search flights if you know the origin and the destination [1]."
-   ],
-   [
-    "Why was the ground stop ordered?",
-    "The FAA issued it following communication issues impacting multiple Air Route Traffic Control Centers [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://lifehacker.com/tech/how-to-check-your-flight-status-faa-ground-stop",
-    "status": 200,
-    "title": "How to Check Your Flight Status After the FAA Canceled the Ground Stop for All Airports",
-    "domain": "lifehacker.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T01:41:52Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/how-to-track-flight-statuses-fast-after-nationwi.mp3",
-  "image": {
-   "src": "img/how-to-track-flight-statuses-fast-after-nationwi.jpg",
-   "credit": "Lifehacker",
-   "license": "© Lifehacker, shown with credit",
-   "page": "https://lifehacker.com/tech/how-to-check-your-flight-status-faa-ground-stop",
-   "from_url": "https://lifehacker.com/imagery/articles/01M7BE8Q8NVPPMAYDSMTTXET1T/hero-image.fill.size_1200x675.jpg"
-  }
- },
- {
-  "id": "new-psychology-study-reveals-how-social-media-sh",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "relationships",
-   "self-compassion",
-   "mind"
-  ],
-  "title": "New psychology study reveals how social media shapes our romantic expectations",
-  "snippet": "A recent study of young women explores how traditional and social media shape romantic beliefs like soulmates and ideal partners. Participants noted that curated online portrayals can trigger self-doubt, even when recognized as unrealistic [1].",
-  "bullets": [
-   "A qualitative study examined romantic beliefs among twenty undergraduate women in Turkey [1].",
-   "The belief in a single destined soulmate received the strongest endorsement among participants [1].",
-   "Participants reported that seeing curated couple posts online often led to self-comparison and questioning [1]."
-  ],
-  "report": [
-   {
-    "h": "Exploring romantic beliefs",
-    "t": "Researchers conducted in-depth interviews with twenty female university students to understand their views on romance [1]. The study focused on four common beliefs including soulmates, idealization, love conquering all, and love at first sight [1]."
-   },
-   {
-    "h": "Media influence and doubt",
-    "t": "Participants viewed social media and television as constant sources of idealized romantic narratives [1]. Even when individuals recognized these online portrayals as artificial, many still experienced moments of self-doubt [1]."
-   },
-   {
-    "h": "Study limitations",
-    "t": "The author noted that the small sample size means results cannot be generalized to everyone [1]. Future research with larger and more diverse groups is needed to better understand these patterns [1]."
-   }
-  ],
-  "why": "Understanding how media subtly influences our relationship expectations helps us practice self-compassion when comparing our lives to curated online feeds [1].",
-  "tryit": "Notice when social media content triggers thoughts of inadequacy and take a mindful pause to separate your real-life relationships from online highlights [1].",
-  "qa": [
-   [
-    "How many participants were in the study?",
-    "The qualitative study involved 20 undergraduate women at a university in Turkey [1]."
-   ],
-   [
-    "Which romantic belief was most endorsed?",
-    "The \"one and only\" belief regarding a destined soulmate received the strongest endorsement [1]."
-   ],
-   [
-    "Did participants think social media was realistic?",
-    "Most participants viewed relationships portrayed on social media as artificial and unrealistic [1]."
-   ],
-   [
-    "Who authored the study?",
-    "The paper was authored by Gökçe Sancak Aydın of Yozgat Bozok University [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/young-women-widely-believe-that-each-person-has-a-single-ideal-romantic-partner-destined-for-them-turkish-study-finds/",
-    "status": 200,
-    "title": "Young women widely believe that each person has a single ideal romantic partner destined for them, Turkish study finds",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T01:00:27Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/new-psychology-study-reveals-how-social-media-sh.mp3",
-  "image": {
-   "src": "img/new-psychology-study-reveals-how-social-media-sh.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/young-women-widely-believe-that-each-person-has-a-single-ideal-romantic-partner-destined-for-them-turkish-study-finds/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2026/09/young-woman-brunette.jpg"
-  }
- },
- {
-  "id": "discover-which-us-states-rank-as-the-most-and-le",
-  "cat": "news",
-  "tags": [
-   "science",
-   "travel"
-  ],
-  "title": "Discover which US states rank as the most and least superstitious",
-  "snippet": "Duel.com analysed online searches to rank US states by how superstitious they are, revealing surprising regional trends from New England to the West.",
-  "bullets": [
-   "Rhode Island topped the list as the most superstitious state with over 9,000 superstitious searches per 100,000 residents [1].",
-   "New York secured second place by leading the country in searches for psychics [1].",
-   "Idaho ranked as the least superstitious state in the country with the fewest horoscope searches [1]."
-  ],
-  "report": [
-   {
-    "h": "New England Leads",
-    "t": "New England takes up four of the top six most superstitious states in the ranking [1]. Rhode Island took first place, driven largely by high volumes of horoscope searches [1]."
-   },
-   {
-    "h": "Astrology and Psychics",
-    "t": "Rhode Island residents look up horoscopes at a rate of about 1 in every 14 people [1]. Meanwhile, New York recorded almost 600 searches per 100,000 residents for psychics [1]."
-   },
-   {
-    "h": "Western States Rank Low",
-    "t": "Idaho ranked as the least superstitious state, featuring fewer than 3,000 searches per 100,000 residents [1]. North Dakota and Arkansas followed closely behind as some of the least superstitious areas [1]."
-   }
-  ],
-  "why": "It is a fascinating look at regional cultural habits and digital curiosity across different parts of the United States.",
-  "tryit": "Search online for Duel.com to read the full methodology and explore where other states landed on the superstitious index.",
-  "qa": [
-   [
-    "Which state is the most superstitious?",
-    "Rhode Island is ranked as the most superstitious state [1]."
-   ],
-   [
-    "Which state is the least superstitious?",
-    "Idaho is ranked as the least superstitious state [1]."
-   ],
-   [
-    "How many horoscope searches did Rhode Island have?",
-    "Rhode Island had more than 7,200 residents looking up their horoscopes [1]."
-   ],
-   [
-    "Which state searched for psychics the most?",
-    "New York looked up psychics more than any other state with almost 600 searches per 100,000 residents [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.mentalfloss.com/geography/states/most-least-superstitious-states-ranked",
-    "status": 200,
-    "title": "The MostâAnd LeastâSuperstitious States in America, Ranked",
-    "domain": "mentalfloss.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T21:00:00Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/discover-which-us-states-rank-as-the-most-and-le.mp3",
-  "image": {
-   "src": "img/discover-which-us-states-rank-as-the-most-and-le.jpg",
-   "credit": "Mental Floss",
-   "license": "© Mental Floss, shown with credit",
-   "page": "https://www.mentalfloss.com/geography/states/most-least-superstitious-states-ranked",
-   "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_217,w_4288,h_2412/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m78n0zg7f33xj03yvb.jpg"
-  }
- },
- {
-  "id": "why-forced-smiling-makes-you-miserable-and-how-c",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "mind",
-   "negotiation",
-   "self-compassion"
-  ],
-  "title": "Why Forced Smiling Makes You Miserable And How Contentment Helps",
-  "snippet": "New research shows that forcing yourself to smile repeatedly under pressure or financial stakes can actually decrease happiness and cause irritation. Instead of manufacturing positivity, simply accepting contentment might offer better emotional well-being.",
-  "bullets": [
-   "A brief, intentional smile can provide a small emotional lift, but repeatedly putting on a smile under pressure can undermine happiness [1].",
-   "Researchers found that when participants had to smile repeatedly or felt financial pressure, their happiness ratings fell below normal levels [1].",
-   "Forced smiling under pressure was also associated with increased irritation and anger during tasks [1]."
-  ],
-  "report": [
-   {
-    "h": "The Smiling Experiment",
-    "t": "Researchers studied 1,174 people who were asked to smile while viewing images under different conditions [1]. Some participants faced financial penalties if they failed to follow smiling instructions [1]."
-   },
-   {
-    "h": "When Smiles Backfire",
-    "t": "A single deliberate smile gave moods a modest boost, but repeating the action 10 times under pressure erased the positive effect [1]. When viewing pleasant pictures, forced repeated smiling actually lowered happiness and increased irritation [1]."
-   },
-   {
-    "h": "The Value of Contentment",
-    "t": "Psychologist Nicholas Coles suggests that society places too much emphasis on manufacturing happiness [1]. He notes people might be better off placing greater value on simply being content [1]."
-   }
-  ],
-  "why": "Understanding how emotional labour and pressure impact your mood helps you practice self-compassion when work or negotiations drain your energy.",
-  "tryit": "Notice when you are masking or forcing positivity at work today, and allow yourself a quiet moment of neutral contentment instead.",
-  "qa": [
-   [
-    "Does smiling ever make you happier?",
-    "Yes, a brief and intentional smile can provide a small emotional lift [1]."
-   ],
-   [
-    "What happens when you smile repeatedly under pressure?",
-    "Repeated smiling combined with pressure or financial penalties can undermine happiness and increase irritation and anger [1]."
-   ],
-   [
-    "Who led the study?",
-    "The research was led by psychologist Nicholas Coles along with colleagues Annabel Dang and Joao Francisco Goes Braga Takayanagi [1]."
-   ],
-   [
-    "Where was the study published?",
-    "The findings were published on October 1 in the Journal of Experimental Social Psychology [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/11/261112025536.htm",
-    "status": 200,
-    "title": "Forcing yourself to smile can actually make you miserable",
-    "domain": "sciencedaily.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T01:50:58Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/why-forced-smiling-makes-you-miserable-and-how-c.mp3",
-  "image": {
-   "src": "img/why-forced-smiling-makes-you-miserable-and-how-c.jpg",
-   "credit": "ScienceDaily",
-   "license": "© ScienceDaily, shown with credit",
-   "page": "https://www.sciencedaily.com/releases/2026/11/261112025536.htm",
-   "from_url": "https://www.sciencedaily.com/images/1920/woman-with-fake-forced-smile.webp"
-  }
- },
- {
-  "id": "ticket-tout-lists-1m-of-u2-seats-on-stubhub-expo",
-  "cat": "money",
-  "tags": [
-   "money",
-   "business",
-   "negotiation",
-   "economics"
-  ],
-  "title": "Ticket tout lists £1m of U2 seats on StubHub, exposing loopholes",
-  "snippet": "A single trader has listed over 1,800 tickets for U2's upcoming London tour on StubHub, sparking industry calls to outlaw resale for profit. The massive mark-ups highlight ongoing debates over software bots and enforcement in the secondary ticket market.",
-  "bullets": [
-   "A single tout advertised more than 1,800 tickets for one U2 night alone on StubHub [1].",
-   "The listings could yield more than £1m if sold at the current marked-up prices [1].",
-   "Artists and industry groups are pushing the culture secretary to outlaw resale for profit [1]."
-  ],
-  "report": [
-   {
-    "h": "Massive Resale Volume",
-    "t": "Listings on StubHub show thousands of U2 tickets offered by professional traders rather than everyday fans [1]. Only 562 tickets came from private sellers who could no longer attend [1]."
-   },
-   {
-    "h": "Calls for New Laws",
-    "t": "Music industry figures and campaigns are urging the culture secretary to advance plans to shut down ticket touting [1]. A ticket tout ban bill is scheduled during the current parliamentary session [1]."
-   },
-   {
-    "h": "The Bot Debate",
-    "t": "Industry experts highlight that such high volumes point towards potential illegal bot use or speculative selling [1]. Resale platforms and primary ticket sellers disagree on who bears responsibility for policing automated software [1]."
-   }
-  ],
-  "why": "Understanding market dynamics and platform rules helps when evaluating digital marketplaces and online business models.",
-  "tryit": "Review secondary market platform terms if you ever buy or sell event tickets to ensure compliance with current rules.",
-  "qa": [
-   [
-    "How many U2 tickets were listed by Vladyslav Skrypka for a single night?",
-    "He advertised more than 1,800 tickets for one of the nights alone [1]."
-   ],
-   [
-    "What is speculative selling?",
-    "It is an illegal practice where touts agree a sale first and then hope to procure tickets later [1]."
-   ],
-   [
-    "What did Ticketmaster say about bot prevention?",
-    "Ticketmaster stated that it blocked 20bn bots a month and spent millions on doing so [1]."
-   ],
-   [
-    "Who owns StubHub International?",
-    "StubHub International is owned by the US investment group Digital Fuel Capital [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theguardian.com/money/2026/nov/14/u2-tickets-stubhub-bot-culture-secretary-resale",
-    "status": 200,
-    "title": "Tout offers £1m of U2 tickets on StubHub, raising questions about ‘bot’ clampdown",
-    "domain": "theguardian.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T08:00:39Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/ticket-tout-lists-1m-of-u2-seats-on-stubhub-expo.mp3",
-  "image": {
-   "src": "img/ticket-tout-lists-1m-of-u2-seats-on-stubhub-expo.jpg",
-   "credit": "The Guardian",
-   "license": "© The Guardian, shown with credit",
-   "page": "https://www.theguardian.com/money/2026/nov/14/u2-tickets-stubhub-bot-culture-secretary-resale",
-   "from_url": "https://i.guim.co.uk/img/media/a182e02a61d36d2f4b7a9077a8ddba0bf09d9fe6/1291_0_6678_5341/master/6678.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46068e73d6645f64b355eae9fd4e24fe"
-  }
- },
- {
-  "id": "top-international-dining-destinations-that-leadi",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "food",
-   "culture",
-   "heritage",
-   "restaurants"
-  ],
-  "title": "Top International Dining Destinations That Leading Chefs Are Planning to Visit",
-  "snippet": "Renowned chefs share the specific global dining experiences, dishes, and culinary regions they are most eager to visit and taste.",
-  "bullets": [
-   "Katie Button wants to visit Arrea! in Kanpezu to experience inland Basque cooking built on foraged mountain ingredients [1].",
-   "Mary Attea is planning a trip to Beirut to taste authentic manakish, shawarma, and msabbaha at El Soussi [1].",
-   "Clara Lee highlights Song-yi Sikdang in Inje for its traditional hwangtae jungsik set featuring dried pollock soup [1]."
-  ],
-  "report": [
-   {
-    "h": "Global Culinary Inspiration",
-    "t": "Top international chefs share the specific restaurants, markets, and regional dishes they are traveling to experience firsthand [1]. These journeys serve to spark creative menu development, learn new techniques, and connect with culinary heritage [1]."
-   },
-   {
-    "h": "Diverse Regional Flavors",
-    "t": "Destinations range from mountain foraging in the Basque Country and temple food in South Korea to traditional Lebanese breakfasts in Beirut [1]. Chefs also highlight spots like a six-seat sushi counter in Tokyo and regional specialties in Puglia and Assam [1]."
-   },
-   {
-    "h": "Connecting Through Food",
-    "t": "Many of these planned travels are deeply personal, offering ways for chefs to explore shared cultural histories and pass down traditions to their children [1]. Exploring local markets and indigenous cooking methods reveals the core of a community [1]."
-   }
-  ],
-  "why": "Explorations of world cultures and regional cuisines offer inspiring ideas for future travel itineraries and food discovery.",
-  "tryit": "Research one regional dish mentioned by the chefs online and look up a local specialty grocery store or restaurant near you to try authentic ingredients.",
-  "qa": [
-   [
-    "Where does Katie Button want to eat in the Basque Country?",
-    "She wants to visit Arrea! in Kanpezu for its inland mountain cooking [1]."
-   ],
-   [
-    "What dish is Mary Attea eager to try at El Soussi in Beirut?",
-    "She wants to try msabbaha, warm mashed chickpeas with lemon and tahini, alongside beid ghanam [1]."
-   ],
-   [
-    "What makes Inje in South Korea famous?",
-    "Inje is most famous for hwangtae guk, which is dried pollock soup [1]."
-   ],
-   [
-    "Who is the chef behind Sushi Meino in Tokyo?",
-    "It is run by Chef Mei Kougo, one of only a few female sushi masters in Japan [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.cntraveler.com/story/women-chefs-on-the-meals-theyre-traveling-for-in-2027",
-    "status": 200,
-    "title": "9 Chefs on the Meals They're Traveling For in 2027—From Korean Soups to Peruvian Ceviche",
-    "domain": "cntraveler.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T22:13:09Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/top-international-dining-destinations-that-leadi.mp3",
-  "image": {
-   "src": "img/top-international-dining-destinations-that-leadi.jpg",
-   "credit": "Condé Nast Traveler",
-   "license": "© Condé Nast Traveler, shown with credit",
-   "page": "https://www.cntraveler.com/story/women-chefs-on-the-meals-theyre-traveling-for-in-2027",
-   "from_url": "https://media.cntraveler.com/photos/6af61ab64c27d2ab6b4ddb27/16:9/w_1280,c_limit/WWT%20SPONSORED%20EDIT%20Women%20Chefs.png"
-  }
- },
- {
-  "id": "new-data-reveals-hundreds-of-uk-children-prescri",
-  "cat": "health",
-  "tags": [
-   "health",
-   "peptides",
-   "weight",
-   "longevity",
-   "science"
-  ],
-  "title": "New Data Reveals Hundreds of UK Children Prescribed GLP-1 Weight-Loss Jabs",
-  "snippet": "An exclusive investigation shows hundreds of children in England received GLP-1 prescriptions. Experts highlight the need for specialist care and long-term monitoring as obesity rates rise globally.",
-  "bullets": [
-   "In the financial year 2025-26, there were 419 prescriptions issued to children under the age of 18, including 10 for those under 12 [1].",
-   "From April to July this year, 341 prescriptions for GLP-1s were issued to children, with 15 under the age of 12 [1].",
-   "Experts note that these medications are typically used as an adjunct after standard lifestyle therapies have not helped children with high excess weight [1]."
-  ],
-  "report": [
-   {
-    "h": "Rising Prescriptions",
-    "t": "Data obtained via freedom of information requests shows hundreds of young people in England receiving GLP-1 medications [1]. These totals exclude private clinics, prisons, and hospitals, indicating the true figures are higher [1]."
-   },
-   {
-    "h": "Expert Guidance",
-    "t": "Specialists stress that children starting these treatments require comprehensive support for diet, growth, mental health, and side effects [1]. Regular monitoring is essential because weight often returns after stopping the drugs and long-term data on growing bodies remains limited [1]."
-   },
-   {
-    "h": "Clinical Context",
-    "t": "Clinicians note that young patients receiving these treatments often face severe secondary conditions like type 2 diabetes or liver disease [1]. For these individuals, successful treatment can restore a sense of agency and transform their daily lives [1]."
-   }
-  ],
-  "why": "This tracks the broader medical landscape of GLP-1 peptides, metabolic health, and weight management trends relevant to adults and children alike [1].",
-  "tryit": "Speak with a qualified healthcare professional or GP if you want to understand more about metabolic health and the latest clinical guidelines for GLP-1 medications.",
-  "qa": [
-   [
-    "How many prescriptions were issued to children under 18 in 2025-26?",
-    "There were 419 prescriptions issued to children under the age of 18 in the financial year 2025-26 [1]."
-   ],
-   [
-    "What do experts say is necessary when children start GLP-1s?",
-    "Experts say children must start them within specialist services with support for diet, growth, wellbeing, and long-term monitoring [1]."
-   ],
-   [
-    "Do these figures include private clinic prescriptions?",
-    "No, the figures do not cover those prescribed and dispensed via private prescriptions, in prisons, and in hospitals [1]."
-   ],
-   [
-    "What did the WHO guidelines state regarding age limits?",
-    "New global guidelines from the WHO stated obesity medications should not be given to children under the age of 10 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theguardian.com/science/2026/nov/14/children-iengland-prescribed-weight-loss-jabs",
-    "status": 200,
-    "title": "Hundreds of children in England prescribed weight-loss jabs, figures show",
-    "domain": "theguardian.com"
-   }
-  ],
-  "date": "2026-11-14",
-  "publishedAt": "2026-11-14T08:00:39Z",
-  "addedAt": "2026-11-14T11:02:26Z",
-  "audio": "audio/new-data-reveals-hundreds-of-uk-children-prescri.mp3",
-  "image": {
-   "src": "img/new-data-reveals-hundreds-of-uk-children-prescri.jpg",
-   "credit": "The Guardian",
-   "license": "© The Guardian, shown with credit",
-   "page": "https://www.theguardian.com/science/2026/nov/14/children-iengland-prescribed-weight-loss-jabs",
-   "from_url": "https://i.guim.co.uk/img/media/a32b508dc2e54f89a324872b8b025ede44510b55/0_0_4374_3499/master/4374.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b1be5198f609be7c79d2d70ae9271900"
-  }
- },
- {
-  "id": "nvidia-startup-funding-shifts-as-interim-ceo-tak",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "negotiation"
-  ],
-  "title": "Nvidia startup funding shifts as interim CEO takes over dealmaking",
-  "snippet": "Jensen Huang's departure from Nvidia leaves a major funding gap for AI startups. Interim CEO Colette Kress is expected to take a more conservative approach to early-stage investments.",
-  "bullets": [
-   "Nvidia participated in 105 rounds this year alone, often acting as the largest investor [1].",
-   "Interim CEO Colette Kress is expected to be much more conservative with startup funding [1].",
-   "Google announced two new chips amid the Nvidia fallout to compete in the market [1]."
-  ],
-  "report": [
-   {
-    "h": "Funding Landscape Shifts",
-    "t": "Nvidia's active role in backing early-stage AI startups and neoclouds faces uncertainty following leadership changes [1]. Investors note that interim CEO Colette Kress is likely to scale back massive pre-revenue infrastructure checks [1]."
-   },
-   {
-    "h": "Open Source Impact",
-    "t": "Jensen Huang was a major champion for open source and global AI development, particularly in Europe [1]. A slowdown in funding could leave regional and open source ecosystems searching for new backers [1]."
-   },
-   {
-    "h": "Rivals Step Up",
-    "t": "Competitors like Google are launching new chips and alternative cloud providers may attempt to fill the void [1]. Traditional venture capitalists are expected to evaluate startup valuations more cautiously without Nvidia on the cap table [1]."
-   }
-  ],
-  "why": "Changes in major tech funding rounds affect how AI agents and infrastructure startups secure early capital and negotiate valuations.",
-  "tryit": "Review your AI startup funding strategy and identify alternative cloud or chip providers beyond Nvidia for your tech stack.",
-  "qa": [
-   [
-    "Who replaced Jensen Huang as interim CEO?",
-    "Colette Kress is the interim CEO of Nvidia [1]."
-   ],
-   [
-    "How many rounds did Nvidia participate in this year?",
-    "Nvidia participated in 105 rounds this year alone [1]."
-   ],
-   [
-    "What acquisition did Nvidia make for approximately $7 billion?",
-    "Nvidia acquired Mellanox Technologies for approximately $7 billion in 2020 [1]."
-   ],
-   [
-    "Which company bought Hugging Face for $13 billion?",
-    "Nvidia bought Hugging Face this year for $13 billion [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-    "status": 200,
-    "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T22:43:00Z",
-  "addedAt": "2026-11-13T23:36:09Z",
-  "audio": "audio/nvidia-startup-funding-shifts-as-interim-ceo-tak.mp3",
-  "image": {
-   "src": "img/nvidia-startup-funding-shifts-as-interim-ceo-tak.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-Huang-nvidia.jpg?w=1024"
-  }
- },
- {
-  "id": "why-flashy-courtship-traits-evolve-twice-as-fast",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "animals",
-   "evolution",
-   "nature"
-  ],
-  "title": "Why flashy courtship traits evolve twice as fast as combat weapons",
-  "snippet": "New research shows that decorative traits used to attract mates evolve roughly twice as fast as physical weapons used to fight rivals. Shifting mating preferences across generations create a moving evolutionary target for ornaments, while physical combat keeps weapons steadier.",
-  "bullets": [
-   "Decorative mating ornaments evolve faster overall than physical combat weapons across animal species [1].",
-   "A new mathematical model and data from 531 species in 10 animal groups show ornaments evolve at roughly twice the pace of weapons [1].",
-   "Shifting mating preferences across generations create a moving evolutionary target that accelerates ornament evolution [1]."
-  ],
-  "report": [
-   {
-    "h": "Two paths of evolution",
-    "t": "Sexual selection operates through direct competition and mate choice, favoring physical weapons or flashy ornaments [1]. Researchers combined a mathematical model with data from 531 species to compare how fast these traits evolve [1]."
-   },
-   {
-    "h": "The moving target",
-    "t": "The mathematical model showed that ornaments fluctuate widely because mating preferences in the opposite sex drift unpredictably across generations [1]. This shifting preference acts as a moving evolutionary target that pushes ornaments to change faster [1]."
-   },
-   {
-    "h": "Weapons stay steadier",
-    "t": "Combat weapons face physical demands and rival competitions that keep them anchored to a steadier evolutionary pace [1]. When adjusted for body size, ornaments evolved at a standardized rate of 0.129 compared with 0.064 for weapons [1]."
-   }
-  ],
-  "why": "It is a fascinating look at how nature solves the problem of attraction versus combat, reminding us how unpredictable preferences drive rapid change.",
-  "tryit": "Read the full study published in Proceedings of the Royal Society B to explore how researchers built their mathematical models.",
-  "qa": [
-   [
-    "What evolves faster, ornaments or weapons?",
-    "Ornaments evolve faster overall, changing at roughly twice the pace of weapons when adjusted for body size [1]."
-   ],
-   [
-    "Why do ornaments evolve more quickly?",
-    "Random genetic changes drift female mating preferences across generations, creating a moving evolutionary target for male ornaments [1]."
-   ],
-   [
-    "How many species were included in the study?",
-    "The final sample spanned 531 unique species across 10 datasets [1]."
-   ],
-   [
-    "Who led the research team?",
-    "The study was conducted by Mohammadali Dashtbali, Jonathan M. Henshaw, William L. Allen, and their colleagues [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/flashy-courtship-traits-tend-to-evolve-faster-than-combat-weapons-study-finds/",
-    "status": 200,
-    "title": "Flashy courtship traits tend to evolve faster than combat weapons, study finds",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-11-13",
-  "publishedAt": "2026-11-13T23:00:26Z",
-  "addedAt": "2026-11-13T23:36:09Z",
-  "audio": "audio/why-flashy-courtship-traits-evolve-twice-as-fast.mp3",
-  "image": {
-   "src": "img/why-flashy-courtship-traits-evolve-twice-as-fast.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/flashy-courtship-traits-tend-to-evolve-faster-than-combat-weapons-study-finds/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2026/11/peacokc.jpg"
   }
  },
  {
