@@ -1,5 +1,706 @@
 [
  {
+  "id": "boost-focus-and-cut-burnout-by-removing-one-drai",
+  "cat": "adhd",
+  "tags": [
+   "adhd",
+   "focus",
+   "business",
+   "productivity",
+   "psychology"
+  ],
+  "title": "Boost Focus and Cut Burnout by Removing One Draining Task Today",
+  "snippet": "Discover why subtraction beats addition for focus. A simple fix to reduce cognitive overload and reclaim mental energy.",
+  "bullets": [
+   "A 2021 study published in Nature found that people systematically overlook changes that involve subtraction [1].",
+   "Sophie Leroy's research shows that task switching leaves attention residue that drains mental capacity [1].",
+   "Gloria Mark found that people compensate for interruptions by working faster but experience much higher stress [1]."
+  ],
+  "report": [
+   {
+    "h": "The Power of Subtraction",
+    "t": "When trying to improve something, people tend to add new steps instead of removing old ones [1]. This human bias makes organizations complex and drains mental energy [1]."
+   },
+   {
+    "h": "Recognizing Attention Residue",
+    "t": "Switching between unnecessary tasks leaves mental residue that affects your ability to focus on what comes next [1]. The true cost of a bad task is the mental bandwidth it consumes [1]."
+   },
+   {
+    "h": "Signals of Friction",
+    "t": "Watch out for routine work feeling heavier or people spending more time communicating about work than doing it [1]. Unnecessary workflows often survive simply because they have become habits [1]."
+   }
+  ],
+  "why": "This matters because protecting your attention and reducing unnecessary friction directly helps manage ADHD overload and prevents burnout in your work.",
+  "tryit": "Ask your team or yourself today: If we stopped doing this recurring task tomorrow, what would actually break? [1]",
+  "qa": [
+   [
+    "What did the 2021 study in Nature discover?",
+    "It found that when people try to improve something, they systematically overlook changes that involve subtraction [1]."
+   ],
+   [
+    "What is attention residue?",
+    "It is when part of your attention remains focused on a previous task after switching, affecting your performance on the next one [1]."
+   ],
+   [
+    "What question can you ask to find tasks to eliminate?",
+    "You can ask what would actually break if you stopped doing a task tomorrow [1]."
+   ],
+   [
+    "Why do draining workflows usually survive?",
+    "They survive simply because they have become familiar habits [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.entrepreneur.com/leadership/v2-the-power-of-removing-one-task/505621",
+    "status": 200,
+    "title": "V2: The Power of Removing One Task",
+    "domain": "entrepreneur.com"
+   }
+  ],
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/boost-focus-and-cut-burnout-by-removing-one-drai.mp3",
+  "image": {
+   "src": "img/boost-focus-and-cut-burnout-by-removing-one-drai.jpg",
+   "credit": "Entrepreneur",
+   "license": "© Entrepreneur, shown with credit",
+   "page": "https://www.entrepreneur.com/leadership/v2-the-power-of-removing-one-task/505621",
+   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/leaders-who-eliminate-process-1126_g1487035695.jpg"
+  }
+ },
+ {
+  "id": "england-becomes-first-to-launch-national-liquid",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "cancer",
+   "nhs",
+   "uk",
+   "medicine"
+  ],
+  "title": "England Becomes First to Launch National Liquid Biopsies",
+  "snippet": "NHS England has introduced a world-first national genomic blood test program to help identify mystery cancers of unknown primary. These less invasive liquid biopsies analyze tumor DNA fragments in the bloodstream to guide targeted treatments more quickly.",
+  "bullets": [
+   "NHS England is the first health care system to introduce these genomic blood tests nationally for cancers of unknown primary [1].",
+   "The liquid biopsy works by analyzing tiny fragments of tumor DNA circulating in the bloodstream [1].",
+   "A recent study found that liquid biopsies successfully diagnosed primary cancers 93 percent of the time [1]."
+  ],
+  "report": [
+   {
+    "h": "New National Blood Tests",
+    "t": "NHS England is rolling out a genomic blood test to identify mystery cancers known as cancers of unknown primary [1]. This world-first program gives clinicians a way to pinpoint where a disease started when traditional tissue biopsies fall short [1]."
+   },
+   {
+    "h": "How Liquid Biopsies Work",
+    "t": "Instead of removing a physical tissue sample, the test analyzes tiny fragments of tumor DNA called ctDNA circulating in the bloodstream [1]. Mutation patterns in these genetic bits help doctors match patients to more effective targeted therapies [1]."
+   },
+   {
+    "h": "Proven Accuracy Rates",
+    "t": "A study published in the journal Nature found that liquid biopsies diagnosed primary cancers 93 percent of the time, compared to 61 percent for tissue-based profiling [1]. Blood-based testing also improved patient survival compared to traditional methods [1]."
+   }
+  ],
+  "why": "Understanding advancements in NHS health diagnostics helps you stay informed on modern medical breakthroughs available in the UK.",
+  "tryit": "Talk to a GP or healthcare professional if you have questions about cancer screenings or NHS diagnostic services available to you.",
+  "qa": [
+   [
+    "What are cancers of unknown primary?",
+    "They are cancers that have metastasized, but doctors cannot identify where the disease originally started [1]."
+   ],
+   [
+    "How does the liquid biopsy work?",
+    "It analyzes tiny fragments of tumor DNA circulating in the bloodstream called ctDNA [1]."
+   ],
+   [
+    "How often did the liquid biopsy successfully diagnose primary cancers in the study?",
+    "It successfully diagnosed primary cancers 93 percent of the time [1]."
+   ],
+   [
+    "When did NHS England add ctDNA tests for these cancers to its directory?",
+    "NHS England added them to its genomic test directory in July [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
+    "status": 200,
+    "title": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T19:34:56Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/england-becomes-first-to-launch-national-liquid.mp3",
+  "image": {
+   "src": "img/england-becomes-first-to-launch-national-liquid.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/TGRiRsjJyUSyTuzjJNLYCVBaA-0=/fit-in/1600x0/filters:focal(2750x2069:2751x2070)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d3/09/d309238e-e774-42d1-bc87-749e0aef2c29/liquid-biopsy.jpg"
+  }
+ },
+ {
+  "id": "surprising-real-meanings-behind-twenty-famous-so",
+  "cat": "news",
+  "tags": [
+   "music",
+   "history",
+   "science"
+  ],
+  "title": "Surprising Real Meanings Behind Twenty Famous Songs You Thought You Knew",
+  "snippet": "Many beloved pop and rock hits hide deeply personal or dark backstories beneath their catchy rhythms. From stalker inspirations to grief, these tracks carry meanings listeners rarely notice.",
+  "bullets": [
+   "The Police hit Every Breath You Take is about stalking and surveillance rather than romance [1].",
+   "Metallica wrote Master of Puppets as a warning about how drugs take control of a user's life [1].",
+   "Bonnie Tyler's epic Total Eclipse of the Heart was originally written about vampires for a musical [1]."
+  ],
+  "report": [
+   {
+    "h": "Hidden Dark Origins",
+    "t": "Songs that sound like romantic ballads or upbeat pop tunes often mask stark real-world inspirations. Sting wrote Every Breath You Take during his separation, describing it as nasty and focused on ownership [1]."
+   },
+   {
+    "h": "Personal Grief and Struggle",
+    "t": "Artists frequently channel intense personal trauma into their biggest hits. AC/DC recorded Back in Black following the death of their frontman Bon Scott, while Eric Clapton wrote Tears in Heaven after a family tragedy [1]."
+   },
+   {
+    "h": "Unusual Historical Inspirations",
+    "t": "Some tracks draw from specific historical events or strange cultural artifacts. The Boomtown Rats penned I Don't Like Mondays after hearing about a school shooting in San Diego [1]."
+   }
+  ],
+  "why": "Understanding the true stories behind famous creative works offers a fascinating look into how artists process complex human experiences.",
+  "tryit": "Listen to one of these classic tracks today while reading its lyric sheet to spot the hidden references you might have missed.",
+  "qa": [
+   [
+    "What inspired the song Every Breath You Take?",
+    "It was inspired by Sting's separation from his first wife and deals with jealousy and surveillance [1]."
+   ],
+   [
+    "Why did AC/DC record Back in Black?",
+    "They recorded it in the aftermath of the death of their original frontman Bon Scott [1]."
+   ],
+   [
+    "What was Total Eclipse of the Heart originally about?",
+    "The writer Jim Steinman originally wrote the song about vampires for a musical adaptation of Nosferatu [1]."
+   ],
+   [
+    "What event inspired American Pie?",
+    "It refers to the plane crash on February 3, 1959, that killed Buddy Holly, Ritchie Valens, and the Big Bopper [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.mentalfloss.com/entertainment/music/famous-songs-disturbing-meanings",
+    "status": 200,
+    "title": "20 Famous Songs With Disturbing Meanings Youâve Never Noticed",
+    "domain": "mentalfloss.com"
+   }
+  ],
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T01:00:00Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/surprising-real-meanings-behind-twenty-famous-so.mp3",
+  "image": {
+   "src": "img/surprising-real-meanings-behind-twenty-famous-so.jpg",
+   "credit": "Mental Floss",
+   "license": "© Mental Floss, shown with credit",
+   "page": "https://www.mentalfloss.com/entertainment/music/famous-songs-disturbing-meanings",
+   "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_55,w_3000,h_1687/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m8sv6vvk8s4855xrvp.jpg"
+  }
+ },
+ {
+  "id": "why-the-person-who-built-your-business-job-might",
+  "cat": "money",
+  "tags": [
+   "business",
+   "negotiation",
+   "money",
+   "adhd",
+   "focus"
+  ],
+  "title": "Why the person who built your business job might not scale it",
+  "snippet": "As a company grows, early employees often struggle with complex new roles. Before making changes, evaluate if the position has outgrown its original design [1].",
+  "bullets": [
+   "Small businesses often build jobs around people instead of what the business actually needs [1].",
+   "The author sorts staff into Architects, Builders, and Contributors to help businesses scale [1].",
+   "Before replacing an employee, leaders must check if they provided proper training, coaching, and tools [1]."
+  ],
+  "report": [
+   {
+    "h": "Evaluate the Position First",
+    "t": "Informal processes that worked with five employees become confusing when a company grows [1]. Before evaluating the person, ask what outcomes the business needs from the role today [1]."
+   },
+   {
+    "h": "Three Types of Contributors",
+    "t": "Instead of A, B, and C players, the author uses Architects, Builders, and Contributors [1]. Architects set direction, Builders create systems, and Contributors provide detail-oriented work [1]."
+   },
+   {
+    "h": "Develop Before You Replace",
+    "t": "Promoting someone without leadership training is irresponsible, so leaders must first offer coaching and resources [1]. You must separate a skills gap from a willingness gap before making staffing decisions [1]."
+   }
+  ],
+  "why": "This helps when you are planning to buy or scale a small business and need to manage team transitions with clarity and self-compassion.",
+  "tryit": "Ask yourself what exact outcomes your current business or project needs today, separate from who is currently doing the work [1].",
+  "qa": [
+   [
+    "What are Architects, Builders, and Contributors?",
+    "They are categories describing how people contribute to a company rather than what they are worth [1]."
+   ],
+   [
+    "What should you check before deciding an employee cannot grow?",
+    "Ask whether you gave them the resources, training, coaching, and tools they need to succeed [1]."
+   ],
+   [
+    "Why do informal processes fail as a company grows?",
+    "They become confusing when a person who once managed everything independently now needs to coordinate people across departments [1]."
+   ],
+   [
+    "What three things should you examine before your next staffing decision?",
+    "Examine the role, the person, and yourself [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.entrepreneur.com/building-a-business/the-person-who-built-the-job-may-not-be-the-one-who-can-scale-it-ask-these-3-questions-first",
+    "status": 200,
+    "title": "The Person Who Built the Job May Not Be the One Who Can Scale It. Ask These 3 Questions First.",
+    "domain": "entrepreneur.com"
+   }
+  ],
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T03:00:00Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/why-the-person-who-built-your-business-job-might.mp3",
+  "image": {
+   "src": "img/why-the-person-who-built-your-business-job-might.jpg",
+   "credit": "Entrepreneur",
+   "license": "© Entrepreneur, shown with credit",
+   "page": "https://www.entrepreneur.com/building-a-business/the-person-who-built-the-job-may-not-be-the-one-who-can-scale-it-ask-these-3-questions-first",
+   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/person-who-built-job-not-one-who-scales-it-1226-g-2163496861.jpg"
+  }
+ },
+ {
+  "id": "mit-lecture-explores-the-ethics-and-future-of-ai",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "science",
+   "psychology"
+  ],
+  "title": "MIT Lecture Explores the Ethics and Future of AI Toys",
+  "snippet": "Experts gathered at MIT to discuss the rise of AI-enabled toys, examining how interactive technology shapes childhood, connection, and human development [1].",
+  "bullets": [
+   "The Arthur Miller Lecture on Science and Ethics focused on artificial intelligence capabilities in children's toys [1].",
+   "Physical AI and humanoid robotics investment rose from under $4 billion between 2010 and 2020 to $4.9 billion in 2020 alone [1].",
+   "Panelists debated the need for guardrails, incentives, and thoughtful boundaries around AI companions for young people [1]."
+  ],
+  "report": [
+   {
+    "h": "AI in Children's Toys",
+    "t": "Recent advances allow new toys to respond to a child's voice, touch, and gestures while learning through interactions over time [1]. Panelists at the MIT Welcome Center discussed how these capabilities go far beyond older devices like Furbies [1]."
+   },
+   {
+    "h": "Investment and Misalignment",
+    "t": "An AI optimist noted that physical AI investments jumped to $4.9 billion in 2020 following a slower decade [1]. However, speakers warned that builder incentives and capital are often misaligned with true human needs [1]."
+   },
+   {
+    "h": "Guardrails and Debate",
+    "t": "Researchers debated the use of first-person language in chatbots and whether devices should say expressions like I love you [1]. Others highlighted how digital tools can support neurodivergent youth and foster community connection [1]."
+   }
+  ],
+  "why": "Understanding how interactive AI is built helps you navigate agent design, consumer trends, and human-computer boundaries.",
+  "tryit": "Review your family or household tech boundaries today and decide intentionally which tools serve your focus and values.",
+  "qa": [
+   [
+    "Where was the lecture held?",
+    "It was held in the MIT Welcome Center [1]."
+   ],
+   [
+    "What financial figure was cited for physical AI in 2020?",
+    "Investment reached $4.9 billion in 2020 [1]."
+   ],
+   [
+    "Who moderated the panel discussion?",
+    "Eden Medina, professor and head of MIT's Program in Science, Technology, and Society, moderated the event [1]."
+   ],
+   [
+    "What did Ito note about age-based total bans?",
+    "She noted they are problematic because kids do not magically become good internet citizens at 13 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+    "status": 200,
+    "title": "Children, AI, and chatbots",
+    "domain": "news.mit.edu"
+   }
+  ],
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T22:00:00Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/mit-lecture-explores-the-ethics-and-future-of-ai.mp3",
+  "image": {
+   "src": "img/mit-lecture-explores-the-ethics-and-future-of-ai.jpg",
+   "credit": "MIT News",
+   "license": "© MIT News, shown with credit",
+   "page": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+   "from_url": "https://news.mit.edu/sites/default/files/images/202611/mit-shass-ArthurMillerPanel.jpg"
+  }
+ },
+ {
+  "id": "use-anthropic-s-new-claude-app-directly-on-your",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business"
+  ],
+  "title": "Use Anthropic's new Claude app directly on your Apple Watch",
+  "snippet": "Anthropic has released a dedicated Claude app for Apple Watch, letting you talk to the chatbot directly from your wrist.",
+  "bullets": [
+   "Anthropic launched a new dedicated Claude app for Apple Watch that lets users talk to the chatbot [1].",
+   "The app is available for all plans, including the free tier [1].",
+   "Users can adjust settings such as model speed, model make, language, and voice [1]."
+  ],
+  "report": [
+   {
+    "h": "New Watch App",
+    "t": "Anthropic has launched a new dedicated Claude app for Apple Watch [1]. It allows users to communicate with the chatbot by simply talking to their device [1]."
+   },
+   {
+    "h": "Settings And Access",
+    "t": "Users can adjust settings including the speed and make of the model, language, and voice [1]. The watch screen shows whether Claude is listening, thinking, or talking, and can access reminders, location, and calendar data [1]."
+   },
+   {
+    "h": "Requirements",
+    "t": "You need a watch running watchOS 26 and a paired iPhone with the latest version of Claude [1]. Anthropic notes the app is available for all plans, including the free tier [1]."
+   }
+  ],
+  "why": "This tool lets you capture ideas and run tasks hands-free using voice prompts on your wrist.",
+  "tryit": "Check your watch settings to install the latest Claude app update and test a simple voice prompt today.",
+  "qa": [
+   [
+    "What device is the new Claude app for?",
+    "It is a new dedicated app for the Apple Watch [1]."
+   ],
+   [
+    "Is the app free to use?",
+    "Yes, Claude for Apple Watch is available for all plans, including the free tier [1]."
+   ],
+   [
+    "What software version does the watch need?",
+    "Users will need a watch that runs watchOS 26 [1]."
+   ],
+   [
+    "What data can the app access?",
+    "The chatbot is given access to the user's reminders, location, and calendar [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "status": 200,
+    "title": "You can now use Claude by talking to your Apple Watch | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T23:25:16Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/use-anthropic-s-new-claude-app-directly-on-your.mp3",
+  "image": {
+   "src": "img/use-anthropic-s-new-claude-app-directly-on-your.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+  }
+ },
+ {
+  "id": "teenager-s-1885-maritime-diary-reveals-dramatic",
+  "cat": "news",
+  "tags": [
+   "history",
+   "travel",
+   "books",
+   "science"
+  ],
+  "title": "Teenager's 1885 Maritime Diary Reveals Dramatic Indian Ocean Rescue Story",
+  "snippet": "A newly transcribed 19th-century diary by an English sailor details the dramatic rescue of three pearl divers stranded in the Indian Ocean. The handwritten volume captures life at sea, maritime calculations, and a fascinating piece of maritime history.",
+  "bullets": [
+   "An English sailor named Colin Nicholson kept a detailed diary of his maritime travels between 1880 and 1885 [1].",
+   "The manuscript records the 1885 rescue of three pearl divers who had fled an exploitative employer and spent 40 days running before the wind [1].",
+   "The leatherbound volume is on offer from Arch Books in London for 1,750 pounds [1]."
+  ],
+  "report": [
+   {
+    "h": "Teenage Sailor's Diary",
+    "t": "Between 1880 and 1885, a young English apprentice named Colin Nicholson recorded his voyages across the globe [1]. His handwritten leatherbound journal captures routine days, gales, wildlife, and navigation calculations [1]."
+   },
+   {
+    "h": "The Indian Ocean Rescue",
+    "t": "The most striking entry details the 1885 rescue of three men who escaped an abusive pearling employer [1]. After fleeing North West Cape, the trio spent 40 days at sea without food before being picked up by the crew [1]."
+   },
+   {
+    "h": "Historical Artifact For Sale",
+    "t": "The manuscript was recently transcribed in full for the first time [1]. It is currently on offer from a London-based antiquarian bookseller for 1,750 pounds [1]."
+   }
+  ],
+  "why": "It is a fascinating glimpse into forgotten maritime histories and the tangible paper trails left by ordinary people in past centuries.",
+  "tryit": "Visit Arch Books online or search museum archives to explore historical primary sources and handwritten journals from the 19th century.",
+  "qa": [
+   [
+    "Who wrote the diary?",
+    "An English sailor named Colin Nicholson wrote the diary starting when he was a teenager [1]."
+   ],
+   [
+    "How much does the diary cost?",
+    "The leatherbound volume is on offer for 1,750 pounds [1]."
+   ],
+   [
+    "Where did the rescued men come from?",
+    "The men had escaped a pearling employer off the coast of Australia's North West Cape [1]."
+   ],
+   [
+    "What did the rescued men eat while stranded?",
+    "To stave off hunger during their ordeal, the trio chewed on boot leather [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/",
+    "status": 200,
+    "title": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T19:09:18Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/teenager-s-1885-maritime-diary-reveals-dramatic.mp3",
+  "image": {
+   "src": "img/teenager-s-1885-maritime-diary-reveals-dramatic.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/NuExjiZUWd8nM6Snw2nO5a0kK8c=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e3/3c/e33cf9de-a7fd-4209-9815-beddc1d2fc24/sailor-diary.png"
+  }
+ },
+ {
+  "id": "uk-prime-minister-andy-burnham-confident-on-endi",
+  "cat": "health",
+  "tags": [
+   "health",
+   "uk",
+   "hiv",
+   "aids",
+   "politics"
+  ],
+  "title": "UK Prime Minister Andy Burnham Confident on Ending HIV Transmission by 2030",
+  "snippet": "Prime Minister Andy Burnham shares absolute confidence that new UK HIV transmissions can be stopped by 2030, backed by millions in funding and expanded A&E testing.",
+  "bullets": [
+   "Prime Minister Andy Burnham has shared absolute confidence that new HIV transmissions in the UK can be stopped by 2030 [1].",
+   "Data from 2024 to 2025 showed new HIV diagnoses in England fell by 25% [1].",
+   "The government has committed £170million to expand testing and bring people back into treatment [1]."
+  ],
+  "report": [
+   {
+    "h": "National HIV Goal",
+    "t": "Prime Minister Andy Burnham is confident that new HIV transmissions in the UK can be ended by 2030 [1]. This follows successful regional efforts in Greater Manchester where routine A&E testing was introduced [1]."
+   },
+   {
+    "h": "Funding and Testing",
+    "t": "The government has committed £170million to expand testing, bring people back into care, and fight discrimination [1]. The NHS has already delivered 20million blood-borne virus tests [1]."
+   },
+   {
+    "h": "Conversion Practices Ban",
+    "t": "Burnham also pledged to deliver a robust, trans-inclusive ban on conversion practices that stands the test of time [1]."
+   }
+  ],
+  "why": "This matters as part of men's health and sexual wellbeing provision across the UK, tracking major public health targets and NHS testing availability.",
+  "tryit": "Speak to a local sexual health clinic or GP to ensure your routine HIV screening and preventative care are up to date.",
+  "qa": [
+   [
+    "When is the goal to end new UK HIV transmissions?",
+    "The goal is set for 2030 [1]."
+   ],
+   [
+    "How much funding has been committed for testing and care?",
+    "The government has committed £170million [1]."
+   ],
+   [
+    "How many blood-borne virus tests has the NHS delivered?",
+    "The NHS has delivered 20million tests [1]."
+   ],
+   [
+    "What was the drop in new diagnoses in England from 2024 to 2025?",
+    "New diagnoses fell by 25% [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.thepinknews.com/2026/12/01/andy-burnham-end-hiv-transmission-uk-2030/",
+    "status": 200,
+    "title": "Andy Burnham 'confident we can end HIV transmission in UK' by 2030",
+    "domain": "thepinknews.com"
+   }
+  ],
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T15:24:40Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/uk-prime-minister-andy-burnham-confident-on-endi.mp3",
+  "image": {
+   "src": "img/uk-prime-minister-andy-burnham-confident-on-endi.jpg",
+   "credit": "PinkNews",
+   "license": "© PinkNews, shown with credit",
+   "page": "https://www.thepinknews.com/2026/12/01/andy-burnham-end-hiv-transmission-uk-2030/",
+   "from_url": "https://www.thepinknews.com/wp-content/uploads/2026/12/andy-burnham.jpg"
+  }
+ },
+ {
+  "id": "scientists-hook-rare-yellow-fish-with-one-in-a-m",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "animals",
+   "news"
+  ],
+  "title": "Scientists Hook Rare Yellow Fish with One-in-a-Million Pigmentation Mutation",
+  "snippet": "US Fish and Wildlife Service biologists on Lake Ontario caught a native burbot with vibrant yellow pigmentation caused by xanthochromism.",
+  "bullets": [
+   "Biologists on Lake Ontario hooked a native burbot with a vibrant yellow pigmentation [1].",
+   "This coloration is caused by xanthochromism, which is one of the rarest skin pigment mutations in the animal kingdom [1].",
+   "A genetic mutation suppresses normal melanin pigmentation, allowing the yellow-orange color to dominate [1]."
+  ],
+  "report": [
+   {
+    "h": "Rare Yellow Catch",
+    "t": "Scientists working on Lake Ontario hooked a native burbot that displayed a vibrant yellow pigmentation. US Fish and Wildlife Service biologists described the catch as one-in-a-million [1]."
+   },
+   {
+    "h": "The Pigment Mutation",
+    "t": "The fish had xanthochromism, which is one of the rarest skin pigment mutations in the animal kingdom. A genetic mutation suppresses melanin and allows yellow-orange coloration to dominate [1]."
+   },
+   {
+    "h": "Health and Research",
+    "t": "The burbot was caught during a routine invasive species check off New York's Oswego Harbor. The rare fish may provide valuable insight into the health of the species populations throughout the basin [1]."
+   }
+  ],
+  "why": "It is a fascinating look at rare natural mutations and how unexpected wildlife discoveries help scientists better understand aquatic ecosystems.",
+  "tryit": "Read the Smithsonian Magazine coverage or check the US Fish and Wildlife Service announcement online to learn more about rare animal pigmentation mutations.",
+  "qa": [
+   [
+    "What kind of fish was caught?",
+    "It was a burbot, which is a North American fish that lives in the Great Lakes [1]."
+   ],
+   [
+    "What mutation did the fish have?",
+    "It had xanthochromism, which is one of the rarest skin pigment mutations in the animal kingdom [1]."
+   ],
+   [
+    "Where was the fish caught?",
+    "It was caught during a routine invasive species check off New York's Oswego Harbor, on Lake Ontario [1]."
+   ],
+   [
+    "What is an even rarer color mutation mentioned?",
+    "A ghost lobster named Caspar has a blue/white coloration believed to occur in one out of every 100 million lobsters [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+    "status": 200,
+    "title": "'One in a Million' Yellow Fish with Mutated Pigmentation Caught by Scientists",
+    "domain": "goodnewsnetwork.org"
+   }
+  ],
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T12:30:43Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/scientists-hook-rare-yellow-fish-with-one-in-a-m.mp3",
+  "image": {
+   "src": "img/scientists-hook-rare-yellow-fish-with-one-in-a-m.jpg",
+   "credit": "Good News Network",
+   "license": "© Good News Network, shown with credit",
+   "page": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-FWS.jpg"
+  }
+ },
+ {
+  "id": "nhs-policy-change-will-prioritise-children-for-h",
+  "cat": "health",
+  "tags": [
+   "health",
+   "nhs",
+   "transplant",
+   "heart"
+  ],
+  "title": "NHS Policy Change Will Prioritise Children for Heart Transplants",
+  "snippet": "A new NHS policy update means young heart patients will often be placed at the top of the waiting list, increasing child heart transplants by a third. The shift addresses a previous system where children were placed behind adults in the queue.",
+  "bullets": [
+   "Children will now often be at the top of the waiting list under the new NHS Blood and Transplant policy [1].",
+   "The change is expected to increase child heart transplants by a third, leading to around nine extra children receiving a transplant annually [1].",
+   "Under the old system, urgent children waited on average 210 days for a new heart, which was five times longer than an urgent adult [1]."
+  ],
+  "report": [
+   {
+    "h": "NHS Policy Shift",
+    "t": "NHS Blood and Transplant announced a change that places young heart patients at the top of the waiting list [1]. Under the old system, children were placed behind adults when an organ became available from a deceased donor aged 16 or older [1]."
+   },
+   {
+    "h": "Addressing Past Delays",
+    "t": "Urgent children previously waited on average 210 days for a new heart, which was five times longer than an urgent adult [1]. The updated rules mean super-urgent children and adults are placed on an equal footing, and urgent children are prioritised over urgent adults [1]."
+   },
+   {
+    "h": "Impact on Families",
+    "t": "Experts believe the policy adjustment will increase child heart transplants by a third and lead to around nine extra children receiving a transplant each year [1]. Families of children waiting for operations express renewed hope following the long-awaited reform [1]."
+   }
+  ],
+  "why": "It is important to understand how healthcare policies change over time and impact waiting lists for critical treatments.",
+  "tryit": "Check the NHS Blood and Transplant website to learn more about organ donation rules and register your own donor preferences.",
+  "qa": [
+   [
+    "How many extra children will receive a transplant annually?",
+    "Around nine extra children will receive a transplant each year under the new policy [1]."
+   ],
+   [
+    "How long did urgent children wait on average previously?",
+    "Urgent children waited on average 210 days for a new heart [1]."
+   ],
+   [
+    "What proportion of children waiting for a heart died before receiving one?",
+    "Nearly a third of children waiting for a heart died before receiving one [1]."
+   ],
+   [
+    "How many child heart transplants used an organ from an overseas donor last year?",
+    "Eight of the 27 child heart transplants that took place in the UK last year used an organ from an overseas donor [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
+    "status": 200,
+    "title": "Children prioritised for new hearts after NHS transplant policy criticised",
+    "domain": "bbc.co.uk"
+   }
+  ],
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T06:02:03Z",
+  "addedAt": "2026-12-02T10:38:56Z",
+  "audio": "audio/nhs-policy-change-will-prioritise-children-for-h.mp3",
+  "image": {
+   "src": "img/nhs-policy-change-will-prioritise-children-for-h.jpg",
+   "credit": "BBC News",
+   "license": "© BBC News, shown with credit",
+   "page": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
+   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cbb/live/b8bc5070-eda2-11f1-b42b-bf3e2a1d8570.jpg"
+  }
+ },
+ {
   "id": "how-one-man-reversed-prediabetes-through-diet-wa",
   "cat": "health",
   "tags": [
@@ -6094,7 +6795,27 @@
    "license": "© TechCrunch, shown with credit",
    "page": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
    "from_url": "https://techcrunch.com/wp-content/uploads/2025/08/GettyImages-2227140868.jpg?w=1024"
-  }
+  },
+  "sides": [
+   {
+    "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
+    "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
+    "outlet": "DW",
+    "domain": "dw.com",
+    "lean": "C",
+    "leanLabel": "Centre",
+    "publishedAt": "2026-12-02T04:14:00Z"
+   },
+   {
+    "title": "Nvidia's Jensen Huang says he made \"serious mistakes\" in personal life",
+    "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+    "outlet": "CBS News",
+    "domain": "cbsnews.com",
+    "lean": "C",
+    "leanLabel": "Centre",
+    "publishedAt": "2026-12-02T02:04:03Z"
+   }
+  ]
  },
  {
   "id": "how-a-screen-free-retreat-in-south-africa-rewire",
@@ -11760,76 +12481,6 @@
   }
  },
  {
-  "id": "google-updates-gemini-to-let-you-opt-out-of-ai-t",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "privacy",
-   "business",
-   "agents"
-  ],
-  "title": "Google updates Gemini to let you opt out of AI training without losing chat history",
-  "snippet": "Google is splitting its Keep Activity setting into two options, letting you keep past chats while opting out of AI model training.",
-  "bullets": [
-   "Google is overhauling its privacy settings so you can stop AI model training without deleting your chat history [1].",
-   "The new update replaces Keep Activity with separate controls for saving history and training the AI [1].",
-   "Other platforms like ChatGPT, Microsoft Copilot, and Claude already let you keep history while opting out of training [1]."
-  ],
-  "report": [
-   {
-    "h": "New Privacy Controls",
-    "t": "Google is introducing two separate settings to replace the old Keep Activity option [1]. You will be able to choose how long to save your history independently of whether your chats are used for training [1]."
-   },
-   {
-    "h": "How Default Settings Work",
-    "t": "If your Keep Activity setting is currently off, both new settings will default to off [1]. If it is on, both will default to on, requiring you to manually update your preferences [1]."
-   },
-   {
-    "h": "Industry Standard Alignment",
-    "t": "Google was previously the only major AI player forcing users to delete chat history to avoid training [1]. Other tools like ChatGPT, Microsoft Copilot, and Claude already allow users to retain history while opting out [1]."
-   }
-  ],
-  "why": "Protecting your data and privacy when using AI tools is essential when running a business or handling client information.",
-  "tryit": "Check your Gemini settings once the rollout reaches your account to separate your chat history retention from model training preferences.",
-  "qa": [
-   [
-    "What was the previous limitation with Gemini privacy?",
-    "Previously, the only way to opt out of model training was to delete your entire chat history [1]."
-   ],
-   [
-    "What will replace the Keep Activity setting?",
-    "Google is replacing it with two new settings to independently control history saving and model training [1]."
-   ],
-   [
-    "How do other AIs handle this?",
-    "ChatGPT, Microsoft Copilot, and Claude all allow users to opt out of training while keeping their conversation history [1]."
-   ],
-   [
-    "What happens if your Keep Activity setting is currently off?",
-    "Both new settings will be off when the change is made [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/innovation/google-gemini-ai-model-training-opt-out-how/",
-    "status": 200,
-    "title": "Google is making it easier to opt out of Gemini AI model training - here's how - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T18:01:38Z",
-  "addedAt": "2026-11-22T10:44:13Z",
-  "audio": "audio/google-updates-gemini-to-let-you-opt-out-of-ai-t.mp3",
-  "image": {
-   "src": "img/google-updates-gemini-to-let-you-opt-out-of-ai-t.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/innovation/google-gemini-ai-model-training-opt-out-how/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Gemini-Keep-Activity-setting.jpg"
-  }
- },
- {
   "id": "how-an-ai-supertelescope-could-combine-data-from",
   "cat": "ai",
   "tags": [
@@ -13433,76 +14084,6 @@
    "license": "© PsyPost, shown with credit",
    "page": "https://www.psypost.org/what-two-decades-of-psychology-and-neuroscience-research-say-about-playing-grand-theft-auto/",
    "from_url": "https://www.psypost.org/wp-content/uploads/2026/11/grand-theft-auto-gta6.jpg"
-  }
- },
- {
-  "id": "new-study-shows-phone-bans-in-schools-improve-te",
-  "cat": "news",
-  "tags": [
-   "science",
-   "animals",
-   "travel",
-   "news"
-  ],
-  "title": "New Study Shows Phone Bans in Schools Improve Test Scores",
-  "snippet": "A new Harvard study reveals that school phone bans lead to modest improvements in math and reading test scores for millions of students [1].",
-  "bullets": [
-   "A Harvard study included 3.3 million students in third through tenth grade to compare test scores [1].",
-   "The study compared math and reading test scores of students at schools with and without strict phone bans [1].",
-   "Schools with phone bans showed modest improvements in student performance [1]."
-  ],
-  "report": [
-   {
-    "h": "Phone Bans Improve Scores",
-    "t": "A new study published by the Center for Education Policy Research at Harvard shows that banning phones in schools leads to modest improvements in test scores [1]."
-   },
-   {
-    "h": "Large Scale Study",
-    "t": "The research included 3.3 million students spanning third through tenth grade across schools with and without strict phone bans [1]."
-   },
-   {
-    "h": "Gradual Progress",
-    "t": "Researchers examined both math and reading scores, finding that gradual improvement is underway when devices are kept out of classrooms [1]."
-   }
-  ],
-  "why": "This research offers a clear data point on how removing digital distractions can improve focus and educational outcomes [1].",
-  "tryit": "Read the full study details from the Center for Education Policy Research at Harvard to explore the impact of digital boundaries on focus [1].",
-  "qa": [
-   [
-    "Who published the study?",
-    "The Center for Education Policy Research at Harvard published the study [1]."
-   ],
-   [
-    "How many students were included?",
-    "The study included 3.3 million students [1]."
-   ],
-   [
-    "Which grades were studied?",
-    "The study looked at students in third through tenth grade [1]."
-   ],
-   [
-    "What subjects were measured?",
-    "The study compared math and reading test scores [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/",
-    "status": 200,
-    "title": "What We’re Reading: Phone Bans Are Improving Kids’ Test Scores",
-    "domain": "reasonstobecheerful.world"
-   }
-  ],
-  "date": "2026-11-18",
-  "publishedAt": "2026-11-18T08:00:04Z",
-  "addedAt": "2026-11-21T10:44:58Z",
-  "audio": "audio/new-study-shows-phone-bans-in-schools-improve-te.mp3",
-  "image": {
-   "src": "img/new-study-shows-phone-bans-in-schools-improve-te.jpg",
-   "credit": "Reasons to be Cheerful",
-   "license": "© Reasons to be Cheerful, shown with credit",
-   "page": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/",
-   "from_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_2752621691-scaled-e1794939205289.jpg"
   }
  },
  {
@@ -18398,778 +18979,6 @@
    "license": "© Reason, shown with credit",
    "page": "https://reason.com/2026/11/18/ai-orgy-gossip-gets-packaged-as-metoo/",
    "from_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/11/11.18.26-v3.jpg"
-  }
- },
- {
-  "id": "microsoft-reveals-cheap-new-ai-coding-models-to",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "agents"
-  ],
-  "title": "Microsoft reveals cheap new AI coding models to cut outside costs",
-  "snippet": "Microsoft introduced new AI models at its Ignite keynote, claiming high performance at a fraction of the cost. These home-grown tools aim to handle everyday tasks and reduce reliance on outside providers.",
-  "bullets": [
-   "Microsoft claims its MAI Code 2 model shows 96% of Claude Opus 5.5 performance at 5% of Opus 5.5's price [1].",
-   "The new models are integrated as optional choices for GitHub Copilot, Microsoft 365, and Fabric [1].",
-   "Microsoft also announced MAI Work Flash to help generate Excel formulas, work with Word documents, and track Teams decisions [1]."
-  ],
-  "report": [
-   {
-    "h": "New AI models introduced",
-    "t": "Microsoft introduced two new frontier AI models built for everyday coding tasks at its keynote [1]. The MAI Code 2 model reportedly achieves 96% of Claude Opus 5.5 performance at only 5% of its price [1]."
-   },
-   {
-    "h": "Reducing outside reliance",
-    "t": "By using home-grown AI models, Microsoft can reduce its financial reliance on outside providers like OpenAI and Anthropic [1]. These internally built models handle routine requests across the company's vast product line [1]."
-   },
-   {
-    "h": "Office workflow integration",
-    "t": "Microsoft turned its coding model into an AI worker for Office called MAI Work Flash [1]. This tool helps generate formulas in Excel, handle Word instructions, and extract information from Teams [1]."
-   }
-  ],
-  "why": "This matters because lower AI inference costs and efficient agentic tools create practical opportunities to run automated business workflows much more affordably.",
-  "tryit": "Explore how automated AI agents can handle routine administrative tasks or formula generation in your current software setup to save time.",
-  "qa": [
-   [
-    "What performance does Microsoft claim for MAI Code 2?",
-    "Microsoft claims MAI Code 2 shows 96% of Claude Opus 5.5 performance at 5% of its price [1]."
-   ],
-   [
-    "What is MAI Work Flash used for?",
-    "It can help generate formulas in Excel, work with documents in Word, and extract useful information from Teams [1]."
-   ],
-   [
-    "Are these models meant for complex research?",
-    "No, the company described clearly that these new models are not designed to handle the most challenging agentic and research workloads [1]."
-   ],
-   [
-    "Where are these new models being integrated?",
-    "Microsoft is integrating them as optional choices for GitHub Copilot, Microsoft 365, and Fabric [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite/",
-    "status": 200,
-    "title": "Microsoft says its new AI coding model rivals Claude Opus 5.5 at 5% of the cost - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T22:42:44Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/microsoft-reveals-cheap-new-ai-coding-models-to.mp3",
-  "image": {
-   "src": "img/microsoft-reveals-cheap-new-ai-coding-models-to.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/ignite.jpg"
-  }
- },
- {
-  "id": "microsoft-ceo-satya-nadella-discusses-agi-and-ec",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "economy",
-   "business",
-   "technology"
-  ],
-  "title": "Microsoft CEO Satya Nadella discusses AGI and economic disruption",
-  "snippet": "Microsoft CEO Satya Nadella shares his perspective on how artificial general intelligence could transform the global economy, politics, and the future of firms.",
-  "bullets": [
-   "Microsoft CEO Satya Nadella stated that he is AGI-pilled regarding how AI might change the structure of the economy [1].",
-   "Nadella does not believe that frontier models like Claude are conscious [1].",
-   "He emphasized that the most important socio-technical issue is ensuring the economy can diffuse this technology broadly [1]."
-  ],
-  "report": [
-   {
-    "h": "Economy and AGI",
-    "t": "Satya Nadella discussed how AGI could bring startling changes to the structure of the economy and political organization [1]. He highlighted the risk of a single AI model achieving monopoly status [1]."
-   },
-   {
-    "h": "Consciousness and Rights",
-    "t": "Nadella stated he does not think models like Claude are conscious and supports the view that companies should not give rights to models [1]. He noted that Microsoft AI CEO Mustafa Suleyman finds the approach of treating models with moral status to be dangerous [1]."
-   },
-   {
-    "h": "Disruption of Firms",
-    "t": "Nadella questioned the future role of firms and human capital if intelligence develops network effects [1]. He stressed that the market will demand many different models to keep control from centralizing [1]."
-   }
-  ],
-  "why": "Understanding how tech leaders view AI market structure helps you anticipate broader economic shifts and business opportunities in the AI agent space.",
-  "tryit": "Explore enterprise tools that let you pick cost-effective models for specific tasks rather than relying on a single centralized system [1].",
-  "qa": [
-   [
-    "Does Satya Nadella think Claude is conscious?",
-    "No, Nadella stated that he does not think frontier models like Claude are conscious [1]."
-   ],
-   [
-    "What is Nadella's main concern regarding a single AI monopoly?",
-    "He warned of the potential collapse of the economy and the end of democracy if one AI model achieves monopoly status [1]."
-   ],
-   [
-    "What did Nadella say about the future of firms?",
-    "He questioned the future role of a firm and human capital if intelligence has network effects and models can learn anything [1]."
-   ],
-   [
-    "What solution did Microsoft promote at Ignite to prevent centralization?",
-    "Microsoft promoted AI tools that let enterprise clients pick cost-effective models, run their own models, and control their own data [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-    "status": 200,
-    "title": "Satya Nadella says he’s AGI-pilled now",
-    "domain": "theverge.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T23:41:18Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/microsoft-ceo-satya-nadella-discusses-agi-and-ec.mp3",
-  "image": {
-   "src": "img/microsoft-ceo-satya-nadella-discusses-agi-and-ec.jpg",
-   "credit": "The Verge",
-   "license": "© The Verge, shown with credit",
-   "page": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-   "from_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-17-at-3.00.15-PM.png?quality=90&strip=all&crop=0%2C5.5575251492495%2C100%2C88.884949701501&w=1200"
-  }
- },
- {
-  "id": "microsoft-introduces-accounting-software-to-calc",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "economics"
-  ],
-  "title": "Microsoft introduces accounting software to calculate the economic value of AI agents",
-  "snippet": "Microsoft has launched Agent 365 Business Analytics to measure AI labor costs and compare them against human wages. The system aims to give businesses a clearer picture of their overall AI return on investment.",
-  "bullets": [
-   "Microsoft introduced Agent 365 Business Analytics to build an accounting system for AI labor [1].",
-   "The system uses data from the US Bureau of Labor Statistics and LinkedIn Occupational Graph to price tasks [1].",
-   "Microsoft notes the generated figures are directional estimates rather than guaranteed financial returns [1]."
-  ],
-  "report": [
-   {
-    "h": "AI Labor Accounting",
-    "t": "Microsoft introduced Agent 365 Business Analytics to help companies calculate the economic value of work performed by AI agents [1]. It attempts to track agents the way an HR department tracks human employees [1]."
-   },
-   {
-    "h": "Cost and Wage Data",
-    "t": "The software maps labor-market economics by using information from the US Bureau of Labor Statistics, the O*NET database, and the LinkedIn Occupational Graph [1]. It compares AI processing expenses against prevailing human labor rates [1]."
-   },
-   {
-    "h": "Directional Estimates",
-    "t": "Microsoft explicitly warns that the resulting metrics are directional estimates of work helped complete, rather than measured time saved [1]. Businesses must remain disciplined when interpreting these dashboards for real decision-making [1]."
-   }
-  ],
-  "why": "Understanding how to quantify AI productivity and costs helps you evaluate emerging tools effectively for business automation.",
-  "tryit": "Review your current software subscriptions and list every task where AI tools currently assist your daily workflow.",
-  "qa": [
-   [
-    "What is Agent 365 Business Analytics?",
-    "It is a new Microsoft tool that attempts to calculate the economic value and return on investment of AI agent labor [1]."
-   ],
-   [
-    "What data sources does the system use?",
-    "It incorporates data from the US Bureau of Labor Statistics, the O*NET database, and the LinkedIn Occupational Graph [1]."
-   ],
-   [
-    "Do the calculated metrics guarantee real financial savings?",
-    "No, Microsoft states the outputs are directional estimates of work completed rather than measured financial returns [1]."
-   ],
-   [
-    "What warning does Microsoft give about the tool's metrics?",
-    "Microsoft notes that assisted hours are directional estimates of work AI helped complete, not measured time saved or financial return [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/innovation/microsoft-agent-365-business-analytics-ignite/",
-    "status": 200,
-    "title": "Microsoft wants to put a dollar value on AI's work - but can you trust the math? - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T23:05:48Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/microsoft-introduces-accounting-software-to-calc.mp3",
-  "image": {
-   "src": "img/microsoft-introduces-accounting-software-to-calc.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/innovation/microsoft-agent-365-business-analytics-ignite/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Satya.png"
-  }
- },
- {
-  "id": "smart-travel-predictions-and-expert-tips-for-pla",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "vacation",
-   "europe",
-   "tips",
-   "planning"
-  ],
-  "title": "Smart Travel Predictions And Expert Tips For Planning Your Next Big Trip",
-  "snippet": "Travel experts share top strategies for beating crowds, designing multigenerational getaways, and finding authentic cultural experiences.",
-  "bullets": [
-   "Travel specialists recommend swapping busy hotspots like the Dolomites for Switzerland to enjoy beautiful scenery with fewer crowds [1].",
-   "Multigenerational family trips work best when itineraries include options for separating during the day and reuniting for meals [1].",
-   "To dodge peak crowds in Europe, experts suggest visiting popular destinations as early as May instead of August [1]."
-  ],
-  "report": [
-   {
-    "h": "Beating The Crowds",
-    "t": "Experts suggest replacing crowded regions with cooler, quieter alternatives like Switzerland or Slovenia for a more relaxed trip [1]. Traveling as early as May instead of August also helps dodge peak summer rushes [1]."
-   },
-   {
-    "h": "Multigenerational Dynamics",
-    "t": "With travelers in their 80s and 90s joining trips, successful family itineraries need layered options for different exertion levels [1]. Experts recommend planning three daily choices so younger folks can explore while families reunite for meals [1]."
-   },
-   {
-    "h": "Authentic Culinary Travel",
-    "t": "Travelers increasingly crave real food stories provided by local chefs rather than standard cooking classes [1]. Context, such as the history behind traditional local ingredients, gives a meal its true soul [1]."
-   }
-  ],
-  "why": "Why it matters to you: Getting clever insider tips helps you design smoother, less stressful trips that offer genuine relaxation and cultural connection.",
-  "tryit": "Try this today: Research an alternative European destination like Switzerland, Belgium, or Slovenia for your next getaway to avoid peak summer crowds [1].",
-  "qa": [
-   [
-    "Where should I go to avoid crowds in the Dolomites?",
-    "Experts suggest considering Switzerland instead for history and scenery with fewer crowds [1]."
-   ],
-   [
-    "What is a good alternative to Italy for families?",
-    "Specialists recommend Umbria, Austria, Ireland, or Croatia [1]."
-   ],
-   [
-    "How can I avoid peak summer crowds in Europe?",
-    "Consider going as early as possible, such as in May instead of August [1]."
-   ],
-   [
-    "What makes a family trip successful?",
-    "The most successful family trips provide opportunities for separating during the day and coming back together for mealtimes [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.cntraveler.com/story/2026-points-of-view-summit-expert-travel-predictions",
-    "status": 200,
-    "title": "At Our Annual Points of View Summit, Experts Make Their 2027 Travel Predictions",
-    "domain": "cntraveler.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T22:45:11Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/smart-travel-predictions-and-expert-tips-for-pla.mp3",
-  "image": {
-   "src": "img/smart-travel-predictions-and-expert-tips-for-pla.jpg",
-   "credit": "Condé Nast Traveler",
-   "license": "© Condé Nast Traveler, shown with credit",
-   "page": "https://www.cntraveler.com/story/2026-points-of-view-summit-expert-travel-predictions",
-   "from_url": "https://media.cntraveler.com/photos/6af7663284b1639c2408e0a3/16:9/w_1280,c_limit/261112%C2%A9Sean%20Sime-8913.jpg"
-  }
- },
- {
-  "id": "west-coast-s-first-ever-olive-ridley-sea-turtle",
-  "cat": "whoa",
-  "tags": [
-   "animals",
-   "science"
-  ],
-  "title": "West Coast's first ever olive ridley sea turtle hatchlings released into the Pacific",
-  "snippet": "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild over the weekend following historic nesting events.",
-  "bullets": [
-   "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild [1].",
-   "This marked the first-ever recorded instance of sea turtles nesting on America’s Pacific coast [1].",
-   "Experts suggest the unique nesting event may be linked to the Super El Nino weather phenomenon and decades of successful conservation efforts [1]."
-  ],
-  "report": [
-   {
-    "h": "Historic Coastal Nesting",
-    "t": "A female turtle climbed out of the sea and deposited her clutch on a beach, creating the first ever recorded sea turtle nests on the West Coast [1]. State and federal authorities later evacuated the nests due to storm forecasts [1]."
-   },
-   {
-    "h": "Careful Aquarium Hatching",
-    "t": "The eggs were taken to the Aquarium of the Pacific in Long Beach where the hatchlings emerged successfully [1]. Handlers measured each hatchling before letting them scurry down to the water on their own with minimal human disturbance [1]."
-   },
-   {
-    "h": "Conservation Success",
-    "t": "Populations of olive ridley sea turtles have increased substantially throughout portions of their range due to decades of dedicated conservation efforts [1]. Experts note this allowed turtles to take advantage of unique environmental conditions like the Super El Nino [1]."
-   }
-  ],
-  "why": "This uplifting natural history story shows how long-term conservation efforts can lead to unexpected positive ecological milestones.",
-  "tryit": "Read more about global sea turtle conservation projects today by visiting the US Fish and Wildlife Service website to learn about protecting marine life.",
-  "qa": [
-   [
-    "What kind of turtles were they?",
-    "They were olive ridley sea turtle hatchlings [1]."
-   ],
-   [
-    "Where were the eggs hatched?",
-    "The eggs were hatched at the Aquarium of the Pacific in Long Beach [1]."
-   ],
-   [
-    "Why were the eggs moved?",
-    "State and federal authorities evacuated the nests due to approaching storm forecasts [1]."
-   ],
-   [
-    "What might have caused this event?",
-    "Experts suggest potential reasons include the Super El Nino weather phenomenon and increased overall population numbers from conservation [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-    "status": 200,
-    "title": "West Coast's First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
-    "domain": "goodnewsnetwork.org"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T19:30:43Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/west-coast-s-first-ever-olive-ridley-sea-turtle.mp3",
-  "image": {
-   "src": "img/west-coast-s-first-ever-olive-ridley-sea-turtle.jpg",
-   "credit": "Good News Network",
-   "license": "© Good News Network, shown with credit",
-   "page": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Turtle-hatchlings-rush-for-the-sea-on-Seal-Beach-credit-Robin-Riggs-Aquarium-of-the-Pacific-©.jpg"
-  }
- },
- {
-  "id": "supermarket-meat-labels-cutting-through-marketin",
-  "cat": "money",
-  "tags": [
-   "shopping",
-   "food",
-   "consumer",
-   "supermarket",
-   "welfare"
-  ],
-  "title": "Supermarket Meat Labels: Cutting Through Marketing Spin and Unregulated Terms",
-  "snippet": "New research from Which? reveals that unregulated marketing terms on supermarket meat packaging can blur the lines between genuine welfare standards and standard farming practices. Learn how to spot true animal welfare labels when shopping.",
-  "bullets": [
-   "Unregulated terms like trusted farmers can reinforce a perception of high welfare without standing up to scrutiny [1].",
-   "More than 85% of UK farmed animals are kept indoors in modern intensive farming systems [1].",
-   "Organic is usually the gold standard, and RSPCA Assured is a worthwhile logo to look for [1]."
-  ],
-  "report": [
-   {
-    "h": "Decoding Food Labels",
-    "t": "Supermarket packaging often uses phrases like trusted farmers or happy and healthy to suggest high animal welfare, but these terms have no official industry-defined meaning [1]. Shoppers pay a premium at the till, confusing standard farming practices with genuine welfare certifications [1]."
-   },
-   {
-    "h": "Understanding Chicken Standards",
-    "t": "Most meat chickens in large indoor sheds follow Red Tractor standards with a stocking density of 38kg per square metre [1]. Retailers like M&S and Waitrose stand out by using slower-reared breeds linked to the Better Chicken Commitment [1]."
-   },
-   {
-    "h": "Practical Buying Tips",
-    "t": "To buy higher welfare products, look for organic options or the RSPCA Assured logo on packaging [1]. You can also make higher welfare choices more affordable by reducing overall meat intake and replacing it with plant-based proteins [1]."
-   }
-  ],
-  "why": "This helps you make informed choices at the supermarket checkout and ensures your money goes toward genuine high welfare products.",
-  "tryit": "Check the front-of-pack labels and ingredient lists of your regular meat and dairy products on your next shop to see which items carry recognised certifications like RSPCA Assured or organic labels.",
-  "qa": [
-   [
-    "What do terms like trusted farmers actually mean?",
-    "They usually refer to selected long-term suppliers, but the terms do not have an industry-defined meaning [1]."
-   ],
-   [
-    "What is the difference between outdoor bred and outdoor reared pigs?",
-    "Outdoor-bred pigs live outside for the first four to five weeks of life, while outdoor-reared pigs spend about half of their lives outside [1]."
-   ],
-   [
-    "Which supermarkets use slower-reared chicken breeds as standard?",
-    "M&S and Waitrose use slower-reared breeds for all their fresh chicken as standard [1]."
-   ],
-   [
-    "What is a practical way to afford higher welfare meat?",
-    "You can reduce your overall meat intake and replace some of it with cheaper plant-based proteins like lentils, chickpeas or tofu [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/do-trusted-farmers-and-higher-welfare-labels-really-mean-what-you-think-they-do-amJvC7h2dgri",
-    "status": 200,
-    "title": "Do 'trusted farmers' and 'higher welfare' labels really mean what you think they do? - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-11-18",
-  "publishedAt": "2026-11-18T07:00:00Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/supermarket-meat-labels-cutting-through-marketin.mp3",
-  "image": {
-   "src": "img/supermarket-meat-labels-cutting-through-marketin.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/do-trusted-farmers-and-higher-welfare-labels-really-mean-what-you-think-they-do-amJvC7h2dgri",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/b6232014ccf4-animalwelfarepodcast.jpg"
-  }
- },
- {
-  "id": "meta-executive-posts-ai-video-of-competitor-in-a",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "agents",
-   "business",
-   "money"
-  ],
-  "title": "Meta executive posts AI video of competitor in a furry suit",
-  "snippet": "Meta chief AI officer Alexandr Wang shared an AI video featuring OpenAI CEO Sam Altman dressed as a furry mascot to promote a consumer AI agent.",
-  "bullets": [
-   "Meta chief AI officer Alexandr Wang shared an AI-generated video on Instagram to promote Muse, the company's consumer AI agent [1].",
-   "The clip portrays Wang, Mark Zuckerberg, and OpenAI CEO Sam Altman on a video call, with Altman dressed in a furry hooded suit [1].",
-   "Meta requires AI-generated videos depicting people to be labeled as AI, and Wang's post carried this label [1]."
-  ],
-  "report": [
-   {
-    "h": "AI Executive Shares Video",
-    "t": "Meta chief AI officer Alexandr Wang shared a short clip on Instagram to promote Muse, the company's consumer AI agent [1]. The AI-generated video features Wang, Mark Zuckerberg, and OpenAI CEO Sam Altman on a four-way video call [1]."
-   },
-   {
-    "h": "Platform Policies on AI",
-    "t": "Meta requires AI-generated videos depicting people to be labeled as AI, and Wang's post was properly labeled [1]. Static images do not carry the same requirement, leading to criticism from representatives of public figures over unlabelled content [1]."
-   },
-   {
-    "h": "Industry Context",
-    "t": "Wang has been promoting Muse actively on social media while dismissing traditional marketing methods [1]. Meanwhile, OpenAI's Sam Altman has previously made his likeness available for AI content generation tools [1]."
-   }
-  ],
-  "why": "It shows how major tech figures are using generative AI and social media content strategies to promote new consumer AI agents in competitive markets.",
-  "tryit": "Check Meta's current platform guidelines regarding AI labeling if you plan to use AI-generated video content for marketing your business tools.",
-  "qa": [
-   [
-    "Who posted the AI video?",
-    "Alexandr Wang, Meta's chief AI officer, shared the clip [1]."
-   ],
-   [
-    "What product was the video promoting?",
-    "The clip promoted Muse, the company's consumer AI agent [1]."
-   ],
-   [
-    "What was Sam Altman wearing in the video?",
-    "Altman appeared wearing a furry hooded suit and face paint to look like Jolly, the mascot of Muse [1]."
-   ],
-   [
-    "Does Meta require labels on AI videos?",
-    "Yes, Meta requires AI-generated videos depicting people to be labeled as AI [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-    "status": 200,
-    "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-    "domain": "theverge.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T21:00:55Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/meta-executive-posts-ai-video-of-competitor-in-a.mp3",
-  "image": {
-   "src": "img/meta-executive-posts-ai-video-of-competitor-in-a.jpg",
-   "credit": "The Verge",
-   "license": "© The Verge, shown with credit",
-   "page": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-   "from_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297785644.jpg?quality=90&strip=all&crop=0%2C10.755339554057%2C100%2C78.489320891885&w=1200"
-  }
- },
- {
-  "id": "mit-initiative-funds-interdisciplinary-research",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "science",
-   "psychology",
-   "business",
-   "money"
-  ],
-  "title": "MIT Initiative Funds Interdisciplinary Research on AI and Society",
-  "snippet": "The MIT Human Insight Collaborative has supported 67 projects across 31 MIT units with $5.5 million in funding to study how AI shapes society, cognition, and human relationships.",
-  "bullets": [
-   "The MIT Human Insight Collaborative launched in 2024 as a strategic initiative to explore the human dimensions of artificial intelligence [1].",
-   "The initiative has supported 67 projects across 31 MIT units, offering a total of $5.5 million in funding [1].",
-   "Roughly a third of those funded projects are focused specifically on AI, society, and humanity [1]."
-  ],
-  "report": [
-   {
-    "h": "Funding Human Insight",
-    "t": "The MIT Human Insight Collaborative has supported 67 projects across 31 MIT units with a total of $5.5 million in funding [1]. Roughly a third of these interdisciplinary projects examine how generative AI is reshaping sociality and human relationships [1]."
-   },
-   {
-    "h": "Studying Cognition",
-    "t": "Researchers are actively measuring AI near- and long-term effects on the human brain and cognitive function [1]. Professors are investigating whether generative AI increases information consumption while offloading cognitive function or supports the creative process [1]."
-   },
-   {
-    "h": "Democratic Knowledge",
-    "t": "Political scientists are studying how large language models like Anthropic's Claude act as intermediaries for democratic and political information [1]. Their work highlights how users across different demographics encounter and make sense of political research via AI [1]."
-   }
-  ],
-  "why": "Understanding how AI impacts human cognition and social structures helps you design better AI agents and build more resilient businesses.",
-  "tryit": "Explore how interdisciplinary teams study AI interaction by reviewing the public resources from university initiatives like MIT's MITHIC to inform your own AI agent workflows.",
-  "qa": [
-   [
-    "When was the MITHIC initiative launched?",
-    "It was launched in 2024 as a strategic initiative [1]."
-   ],
-   [
-    "How much funding has MITHIC offered?",
-    "It has offered a total of $5.5 million in funding across 67 projects [1]."
-   ],
-   [
-    "What proportion of MITHIC projects focus on AI?",
-    "Roughly a third of the supported projects are focused on AI, society, and humanity [1]."
-   ],
-   [
-    "Which AI model was featured in political research in Alaska?",
-    "Researchers studied Anthropic's AI model, Claude [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
-    "status": 200,
-    "title": "Putting a spotlight on AI, society, and humanity",
-    "domain": "news.mit.edu"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T20:40:00Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/mit-initiative-funds-interdisciplinary-research.mp3",
-  "image": {
-   "src": "img/mit-initiative-funds-interdisciplinary-research.jpg",
-   "credit": "MIT News",
-   "license": "© MIT News, shown with credit",
-   "page": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
-   "from_url": "https://news.mit.edu/sites/default/files/images/202610/mithic-ai-brain.jpg"
-  }
- },
- {
-  "id": "us-courts-push-back-against-border-agents-seizin",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "visas",
-   "citizenship",
-   "law",
-   "rights"
-  ],
-  "title": "US Courts Push Back Against Border Agents Seizing Travelers' Phones",
-  "snippet": "Federal judges are challenging Customs and Border Protection over the warrantless seizure of electronics from American travelers, citing potential overreach and retaliation.",
-  "bullets": [
-   "Judge Leonie M. Brinkema ordered Customs and Border Protection to explain why it seized electronics from psychiatric nurse Muhammad Numaan Imam [1].",
-   "Judge Allison D. Burroughs ruled that the government likely retaliated against lawyer Andrew Lattarulo by searching his phone after he spoke out [1].",
-   "Courts are growing increasingly frustrated with border agencies attempting to hide their device-searching tactics under the guise of sensitive law enforcement info [1]."
-  ],
-  "report": [
-   {
-    "h": "Growing Legal Pushback",
-    "t": "Federal judges are sharply criticising Customs and Border Protection for seizing electronic devices without warrants at border crossings [1]. Legal pressure is mounting as courts question the agency's broad claims of authority and opaque handling of seized data [1]."
-   },
-   {
-    "h": "Challenging Retaliation Claims",
-    "t": "In one case, Judge Allison D. Burroughs blocked the government from decrypting a lawyer's phone data after noting the seizure appeared to be retaliation for public advocacy [1]. In another case, Judge Leonie M. Brinkema demanded explanations from the agency regarding a nurse's seized family electronics [1]."
-   },
-   {
-    "h": "Overstaying Their Welcome",
-    "t": "Although courts historically granted wide deference to border authorities, agencies are facing intense scrutiny for thin pretexts and evasive tactics [1]. Legal experts note that trying to seize private correspondence creates serious privacy issues beyond standard border searches [1]."
-   }
-  ],
-  "why": "Understanding border privacy rules and legal protections helps keep you informed about international travel rights and shifting judicial boundaries.",
-  "tryit": "Review your device encryption and backup settings before traveling internationally, and consult legal guidance if you ever face unexpected electronic demands at a border.",
-  "qa": [
-   [
-    "What agency is facing increased scrutiny from the courts?",
-    "Customs and Border Protection (CBP) and the Department of Homeland Security (DHS) [1]."
-   ],
-   [
-    "Why did Judge Burroughs rule against the government in Lattarulo's case?",
-    "She believed the DHS seized his phone to retaliate against him for speaking out publicly on immigrants' rights [1]."
-   ],
-   [
-    "What did Judge Brinkema order the CBP to do regarding Muhammad Numaan Imam?",
-    "She ordered the agency to explain what it did to his family's electronics before returning them [1]."
-   ],
-   [
-    "Why couldn't Imam hand over his phone passwords?",
-    "His phone contained confidential communications with patients and case management software [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://reason.com/2026/11/17/designed-to-inflict-a-maximal-burden-courts-are-really-unhappy-with-cbp-seizing-americans-phones/",
-    "status": 200,
-    "title": "'Designed to inflict a maximal burden’: Courts are really unhappy with CBP seizing Americans’ phones",
-    "domain": "reason.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T21:04:57Z",
-  "addedAt": "2026-11-18T10:39:34Z",
-  "audio": "audio/us-courts-push-back-against-border-agents-seizin.mp3",
-  "image": {
-   "src": "img/us-courts-push-back-against-border-agents-seizin.jpg",
-   "credit": "Reason",
-   "license": "© Reason, shown with credit",
-   "page": "https://reason.com/2026/11/17/designed-to-inflict-a-maximal-burden-courts-are-really-unhappy-with-cbp-seizing-americans-phones/",
-   "from_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/11/CBP-Archive.jpg"
-  }
- },
- {
-  "id": "nvidia-doubles-revenue-and-reports-record-earnin",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "economics"
-  ],
-  "title": "Nvidia Doubles Revenue and Reports Record Earnings Despite Leadership Turmoil",
-  "snippet": "Nvidia reported a doubling of quarterly revenue to $115.84bn in its first earnings report following the ouster of CEO Jensen Huang. Interim CEO Colette Kress delivered the results, noting that the company's ambition and business operations remain strong.",
-  "bullets": [
-   "Nvidia reported quarterly revenue of $115.84bn, which doubled from the same time period a year ago [1].",
-   "The company's board chairman Harvey Jones stated that Nvidia does not intend to reinstate Jensen Huang as CEO [1].",
-   "Interim CEO Colette Kress delivered the financial results, reporting earnings of $2.68 per share [1]."
-  ],
-  "report": [
-   {
-    "h": "Strong Financial Results",
-    "t": "Nvidia reported quarterly revenue of $115.84bn, beating Wall Street expectations of $109.15bn [1]. The company's revenue is now up 103% from the same time last year [1]."
-   },
-   {
-    "h": "Board Confirms Leadership Stance",
-    "t": "Chairman Harvey Jones stated during the earnings report that the board does not intend to reinstate former CEO Jensen Huang [1]. Jones highlighted interim CEO Colette Kress and her 13-year tenure at the company [1]."
-   },
-   {
-    "h": "Market and Operations Update",
-    "t": "Following the leadership transition, Nvidia stock ticked up 5% in after-hours trading on Tuesday [1]. Interim CEO Colette Kress assured investors that it is business as usual for the chip designer [1]."
-   }
-  ],
-  "why": "This matters because Nvidia controls about 90% of the AI chip market and its performance directly influences the broader tech sector and AI ecosystem.",
-  "tryit": "Review your portfolio or technology dependencies to see how market shifts in AI infrastructure impact your business tools and investments.",
-  "qa": [
-   [
-    "What was Nvidia's quarterly revenue?",
-    "Nvidia reported a quarterly revenue of $115.84bn [1]."
-   ],
-   [
-    "Who is serving as interim CEO?",
-    "Colette Kress, Nvidia's chief financial officer, was named interim CEO [1]."
-   ],
-   [
-    "Will Jensen Huang return as CEO?",
-    "The chairman of the company's board stated that Nvidia does not intend to reinstate Jensen as CEO [1]."
-   ],
-   [
-    "What market share does Nvidia hold in chips?",
-    "The company controls about 90% of the chips market [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
-    "status": 200,
-    "title": "Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang",
-    "domain": "theguardian.com"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T23:32:16Z",
-  "addedAt": "2026-11-17T23:40:57Z",
-  "audio": "audio/nvidia-doubles-revenue-and-reports-record-earnin.mp3",
-  "image": {
-   "src": "img/nvidia-doubles-revenue-and-reports-record-earnin.jpg",
-   "credit": "The Guardian",
-   "license": "© The Guardian, shown with credit",
-   "page": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
-   "from_url": "https://i.guim.co.uk/img/media/8113a55d4f67088521e43617481262c2f4f3358a/366_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=799fa5411235fb864a88b0b38e5f2c1d"
-  }
- },
- {
-  "id": "past-classical-music-listening-predicts-apprecia",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "science",
-   "music",
-   "focus"
-  ],
-  "title": "Past Classical Music Listening Predicts Appreciating Complex Genres",
-  "snippet": "New research shows that emotional engagement with classical music during childhood and teenage years predicts a stronger taste for complex genres like jazz and opera. A new survey tool helps researchers measure these past listening experiences and emotional responses.",
-  "bullets": [
-   "Researchers developed a questionnaire called the Past Experience with Listening to Classical Music Scale [1].",
-   "A study of 151 secondary school students found that past classical music experience predicted a liking for sophisticated music [1].",
-   "Emotional engagement with classical music emerged as a key predictor of musical taste regardless of formal instruction [1]."
-  ],
-  "report": [
-   {
-    "h": "The Music Model",
-    "t": "Psychologists classify genres like classical, opera, and jazz as sophisticated music under the MUSIC model framework [1]. Listeners generally perceive these complex, instrumental genres as intelligent and inspiring [1]."
-   },
-   {
-    "h": "New Survey Tool",
-    "t": "Researchers developed a questionnaire to measure how often children and adolescents listen to classical music during leisure time [1]. The tool also records the vividness of emotional responses like joy or goosebumps [1]."
-   },
-   {
-    "h": "Emotional Engagement",
-    "t": "Studies with students showed that past emotional experiences with classical music strongly predict a preference for sophisticated musical excerpts [1]. Active emotions like wonder and joyful energy predicted high ratings for a Dvořák symphony piece [1]."
-   }
-  ],
-  "why": "Understanding how early emotional experiences shape complex tastes offers insight into how human preferences and focus habits develop over time.",
-  "tryit": "Explore a new musical genre today by listening to a short classical or jazz piece and notice any emotional shifts or feelings of energy it brings.",
-  "qa": [
-   [
-    "What is the MUSIC model?",
-    "It is a standard framework researchers use to categorize auditory tastes, classifying genres like classical, jazz, and opera as sophisticated music [1]."
-   ],
-   [
-    "Who led the study?",
-    "Valnea Žauhar, a researcher at the University of Rijeka in Croatia, led the study alongside Igor Bajšanski and Sabina Vidulin [1]."
-   ],
-   [
-    "How many students participated in the first study?",
-    "The first study recruited 151 students ranging in age from 15 to 18 from a general secondary school [1]."
-   ],
-   [
-    "What piece of music did primary school students listen to in the second study?",
-    "The children listened to a two-minute excerpt from Antonín Dvořák’s Symphony No. 9, known as the From the New World symphony [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/past-experiences-with-classical-music-predict-a-taste-for-sophisticated-genres/",
-    "status": 200,
-    "title": "Past experiences with classical music predict a taste for sophisticated genres",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-11-17",
-  "publishedAt": "2026-11-17T21:00:20Z",
-  "addedAt": "2026-11-17T23:40:57Z",
-  "audio": "audio/past-classical-music-listening-predicts-apprecia.mp3",
-  "image": {
-   "src": "img/past-classical-music-listening-predicts-apprecia.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/past-experiences-with-classical-music-predict-a-taste-for-sophisticated-genres/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2024/08/Cropped-shot-of-musicians-during-an-orchestral-concert.jpg"
   }
  },
  {
