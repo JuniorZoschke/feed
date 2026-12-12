@@ -96,9 +96,8 @@ ul.bul li::marker{color:var(--mut)}
 .rel button span{color:var(--lbl);font-size:20px;line-height:1}
 .photoCredit{font-size:12px;color:var(--mut);margin:14px 0 4px}.photoCredit a{color:var(--mut)}
 .less{display:block;margin:12px auto 0;color:var(--mut);font-size:14px;padding:8px 14px}
-/* ask bar: lives at the END of an open card (sticky) so it never covers the last lines */
 .askbar{display:none}
-.card.open .askbar{display:block;position:sticky;bottom:0;z-index:5;padding:10px 16px calc(10px + var(--safe-b));background:var(--bg);border-top:1px solid var(--line);margin-top:16px}
+/* v17: the old sticky ask bar is gone; "Ask more" sits at the end of the story (.askMore) */
 .askbar .in{display:flex;gap:8px}
 .askbar button{flex:1;height:46px;border-radius:23px;background:var(--card);border:1px solid var(--line2);color:var(--mut);display:flex;align-items:center;gap:10px;padding:0 16px;font-size:15.5px}
 .askbar button svg{width:19px;height:19px}
@@ -273,3 +272,44 @@ input,textarea{font-family:inherit}
 .syLine.off .syDot{background:var(--mut)}.syLine.bad .syDot{background:#f87171}
 .warnB{color:#f87171}@media (prefers-color-scheme:light){.warnB{color:#b42318}}
 #syncSt.on{color:var(--lbl)}
+
+
+/* v17 Perplexity-style reading: one calm column, quiet chrome, serif headline, no overlapping bars */
+.lbl{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--mut);margin:0 0 6px;letter-spacing:.1px;min-width:0}
+.lbl .lc{color:var(--lbl)}.lbl .ld{opacity:.7}.lbl .lt{font-weight:500;white-space:nowrap}
+.newDot{width:7px;height:7px;border-radius:50%;background:var(--acc2);flex:none}
+.card h2{font-family:"Newsreader","Iowan Old Style","Charter","Georgia","Droid Serif","Times New Roman",serif;font-weight:500;font-size:24px;line-height:1.22;letter-spacing:-.15px;margin:0 0 8px}
+.card.hook h2{font-size:27px;line-height:1.2}
+.snip{line-height:1.65}
+.meta{margin-top:6px;min-height:38px}
+.acts{margin:0 0 0 -9px}
+.likeMark{font-size:13px;color:var(--lbl);font-weight:600}
+.x{padding:2px 16px 4px}
+ul.bul{margin:8px 0 18px}ul.bul li{line-height:1.65;margin:0 0 14px}
+.cite{background:none;border:1px solid var(--line2);color:var(--mut);font-weight:400;font-size:10.5px;opacity:.85;margin-left:4px;padding:0 6px 0 4px;vertical-align:1px}
+.repT{width:auto;display:inline-flex;justify-content:flex-start;gap:6px;border:0;padding:4px 0 14px;color:var(--lbl);font-size:15px;font-weight:600}
+.repT .chev{color:var(--lbl);width:17px;height:17px}
+.rbody{padding:4px 0 8px}
+.rbody h3{font-size:17px;font-weight:700;margin:26px 0 6px;letter-spacing:-.1px}
+.rbody p{line-height:1.65;margin:0 0 16px}
+.why,.try{background:none!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0;padding:18px 0 2px;margin:22px 0 0}
+.why b,.try b{color:var(--mut)!important;font-size:11.5px;letter-spacing:.9px;margin-bottom:6px;font-weight:700}
+.why p,.try p{color:var(--body)!important;font-weight:400}
+.disc{margin-top:16px!important}
+.srcT{width:100%;border-top:1px solid var(--line);padding:14px 0 12px}
+.srcList{margin:-4px 0 12px}
+.srcList .phCr{display:flex;align-items:flex-start;gap:7px;padding:8px 0 2px;margin-top:4px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);line-height:1.45}
+.srcList .phCr .st{white-space:normal}.srcList .phCr a{color:var(--mut)}
+.photoCredit,.rel,.askbar{display:none!important}
+.askMore{display:flex;align-items:center;gap:10px;width:100%;height:48px;margin:18px 0 6px;padding:0 18px;border-radius:24px;background:var(--card);border:1px solid var(--line2);color:var(--mut);font-size:15.5px;text-align:left}
+.askMore svg{width:19px;height:19px;flex:none}
+.dmHead{margin:30px 0 4px;font-size:13px;letter-spacing:.2px}
+.dmore{list-style:none;margin:0;padding:0}
+.dm{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.dmore li:last-child .dm{border-bottom:0}
+.dm img{width:76px;height:50px;object-fit:cover;border-radius:8px;flex:none;background:var(--card2)}
+.dmT{min-width:0;display:flex;flex-direction:column;gap:3px}
+.dmH{font-family:"Newsreader","Iowan Old Style","Charter","Georgia","Droid Serif","Times New Roman",serif;font-size:16px;font-weight:500;line-height:1.28;color:var(--txt);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dmM{font-size:12.5px;color:var(--mut)}
+.less{margin:16px auto 6px}
+#sugg button{font-size:14px}

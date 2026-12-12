@@ -147,16 +147,17 @@ function openSides(x){const ls={L:"Left-leaning",C:"Centre",R:"Right-leaning"};c
  el.hidden=false;document.body.classList.add("lock");el.querySelector(".scrim").onclick=closeSides;el.querySelector(".close").onclick=closeSides;logEv("sides",x.id||null);}
 function closeSides(){$("#sides").hidden=true;if($("#sheet").hidden&&$("#lib").hidden)document.body.classList.remove("lock");}
 document.addEventListener("click",e=>{const b=e.target.closest(".sidesB");if(!b)return;e.preventDefault();e.stopPropagation();const k=b.dataset.sides;const x=byId[k];if(x)openSides(x);},true);
+function metaLine(s){return `${isNew(s)?'<span class="newDot" role="img" aria-label="New"></span>':""}<span class="lc">${CATLBL[s.cat]||""}</span><span class="ld" aria-hidden="true">·</span><span class="lt">${isEver(s)?"Evergreen":relT(s)}</span>`;}
 function cardHTML(s,i){
  const hook=s._sec==="hook",bon=s._sec==="bonus";s._sec="";
- return `${bon?`<div class="secH bonusH">Bonus picks · worth your time</div>`:""}<article class="card ${hook?"hook ":""}${st.react[s.id]===1?"liked":""}" data-id="${s.id}" data-cat="${s.cat}">${hook?`<div class="hookK"><span class="spark">●</span> ${!isEver(s)&&Date.now()-tPub(s)<12*3600e3?"Just in":isNew(s)?"New for you":"Fresh for you"} · ${isEver(s)?"Top pick":relT(s)}</div>`:""}
+ return `${bon?`<div class="secH bonusH">Bonus picks · worth your time</div>`:""}<article class="card ${hook?"hook ":""}${st.react[s.id]===1?"liked":""}" data-id="${s.id}" data-cat="${s.cat}">
  <div class="ph" data-tog><img class="loading sImg" src="${esc(s.image.src)}" ${imgAlt(s)} alt="${esc(s.title)}" ${i>2?'loading="lazy"':''} decoding="async" width="1200" height="675" onload="this.classList.remove('loading')"><span class="credit">${esc(s.image.credit)}</span></div>
- <div class="body"><div class="lbl">${isNew(s)?'<span class="newB">New</span>':""}${CATLBL[s.cat]}</div>
- <h2 data-tog>${esc(s.title)}</h2><p class="snip" data-tog>${esc(s.snippet)} <span class="see">See more</span></p>${sidesBtn(s,s.id)}
- <div class="meta"><div class="time"><span>${isEver(s)?"Evergreen":relT(s)}</span><span class="likeMark">· Liked</span></div>
- <div class="acts">${actsHTML(s.id)}</div></div></div>
+ <div class="body"><div class="lbl">${metaLine(s)}</div>
+ <h2 data-tog>${esc(s.title)}</h2><p class="snip" data-tog>${clean(s.snippet)} <span class="see">See more</span></p>${sidesBtn(s,s.id)}
+ <div class="meta"><div class="acts">${actsHTML(s.id)}</div><span class="likeMark">Liked</span></div></div>
  <div class="xwrap" aria-hidden="true"></div></article>`;}
-const actsHTML=(id)=>{const r=id?st.react[id]||0:0;return `<button class="ic listen" aria-label="Listen">${IC.listen}</button><button class="ic likeB${r===1?" on":""}" aria-label="Like" aria-pressed="${r===1}">${r===1?IC.upF:IC.up}</button><button class="ic lessB${r===-1?" on":""}" aria-label="Less like this" aria-pressed="${r===-1}">${IC.down}</button><button class="ic saveB${id&&LIB.saved[id]?" on":""}" aria-label="Save" aria-pressed="${!!(id&&LIB.saved[id])}">${id&&LIB.saved[id]?IC.saveF:IC.save}</button><button class="ic shareB" aria-label="Share">${IC.share}</button><button class="ic more" aria-label="More">${IC.more}</button>`;};
+/* v17: only Listen · Save · Share stay on the card; Like, Less like this and the rest live in the ⋯ menu */
+const actsHTML=(id)=>`<button class="ic listen" aria-label="Listen">${IC.listen}</button><button class="ic saveB${id&&LIB.saved[id]?" on":""}" aria-label="Save" aria-pressed="${!!(id&&LIB.saved[id])}">${id&&LIB.saved[id]?IC.saveF:IC.save}</button><button class="ic shareB" aria-label="Share">${IC.share}</button><button class="ic more" aria-label="More" aria-haspopup="menu">${IC.more}</button>`;
 let loading=false;
 function loadMore(n=5){
  if(loading)return;loading=true;
@@ -197,12 +198,11 @@ $("#feed").addEventListener("click",e=>{
  if(e.target.closest(".lessB")){react(s,-1);return;}
  if(e.target.closest(".saveB")){toggleSave(s);return;}
  if(e.target.closest(".srcT")){toggleSrc(card);return;}
- if(e.target.closest(".openStory")){const o=byId[e.target.closest(".openStory").dataset.id];if(o)jumpTo(o);return;}
+ if(e.target.closest(".openStory")){const o=byId[e.target.closest(".openStory").dataset.id];if(o){logEv("discover",o.id,{from:s&&s.id});jumpTo(o);}return;}
  if(e.target.closest(".listen")){startSpeak(s,card);return;}           // speak() runs synchronously inside this tap
  if(e.target.closest(".ppB")){pauseResume();return;}
  if(e.target.closest(".stopB")){stopSpeak();return;}
  if(e.target.closest(".repT")){toggleReport(card,s);return;}
- if(e.target.closest(".relQ")){openSheet(s,e.target.closest(".relQ").dataset.q);return;}
  if(e.target.closest(".askOpen")){openSheet(s);return;}
  if(e.target.closest(".less")){collapse(card,true);return;}
  const tog=e.target.closest("[data-tog]");if(tog){card.classList.contains("open")?collapse(card,true,false,tog):expand(card,s,tog);}
@@ -237,16 +237,17 @@ $("#libList").onclick=e=>{const li=e.target.closest(".li");if(!li)return;const x
  if(!s){s=x.s;byId[s.id]=s;}closeLib();jumpTo(s);};
 function removeCard(c){if(speaking&&speaking.root===c)stopSpeak();c.style.transition="opacity .3s";c.style.opacity=0;setTimeout(()=>c.remove(),320);}
 function notInterested(s){st.hidden[s.id]=1;learn(s,-.8,"not interested");save();document.querySelectorAll(`.card[data-id="${s.id}"]`).forEach(removeCard);rebuild();toast("Hidden. You'll see less like this");}
-/* More menu: always the same 4 actions, toggled only by the ⋯ button */
+/* More menu (v17): Like, Less like this, Not interested, Copy link, Open original source; toggled only by the ⋯ button */
 let menuFor=null;
 function toggleMenu(btn,s){if(!$("#menu").hidden&&menuFor===btn){closeMenu();return;}openMenu(btn,s);}
 function openMenu(btn,s){
  const m=$("#menu"),r=btn.getBoundingClientRect();menuFor=btn;
- m.innerHTML=`<button role="menuitem" data-a="hide">${IC.hide}Not interested</button><button role="menuitem" data-a="copy">${IC.link}Copy link</button><button role="menuitem" data-a="src">${IC.ext}Open original source</button>`;
+ const rv=st.react[s.id]||0;
+ m.innerHTML=`<button role="menuitemcheckbox" data-a="like" aria-checked="${rv===1}" class="${rv===1?"on":""}">${rv===1?IC.upF:IC.up}${rv===1?"Liked":"Like"}</button><button role="menuitemcheckbox" data-a="less" aria-checked="${rv===-1}" class="${rv===-1?"on":""}">${IC.down}Less like this</button><button role="menuitem" data-a="hide">${IC.hide}Not interested</button><button role="menuitem" data-a="copy">${IC.link}Copy link</button><button role="menuitem" data-a="src">${IC.ext}Open original source</button>`;
  m.hidden=false;const mw=230,mh=m.offsetHeight;m.style.left=Math.max(8,Math.min(innerWidth-mw-8,r.right-mw))+"px";
  m.style.top=(r.bottom+mh+8>innerHeight?Math.max(8,r.top-mh-4):r.bottom+4)+"px";
  m.onclick=e=>{const a=e.target.closest("button")?.dataset.a;if(!a)return;closeMenu();
-  if(a==="hide")notInterested(s);else if(a==="src"){window.open(s.sources[0].url,"_blank","noopener");logEv("src",s.id);}else copyLink(s);};
+  if(a==="like")react(s,1);else if(a==="less")react(s,-1);else if(a==="hide")notInterested(s);else if(a==="src"){window.open(s.sources[0].url,"_blank","noopener");logEv("src",s.id);}else copyLink(s);};
 }
 document.addEventListener("pointerdown",e=>{if(!$("#menu").hidden&&!e.target.closest("#menu")&&!e.target.closest(".more"))closeMenu();},true);
 addEventListener("scroll",()=>{if(!$("#menu").hidden)closeMenu()},{passive:true});
@@ -255,7 +256,7 @@ const storyURL=s=>location.origin+location.pathname+"#"+s.id;
 async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const ta=document.createElement("textarea");ta.value=t;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;top:-100px;opacity:0";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}ta.remove();return ok}}
 async function copyLink(s){const ok=await copyText(storyURL(s));toast(ok?"Link copied":"Couldn't copy link");logEv("copy",s.id);}
 /* Share icon: native share sheet only (fallback: copy) */
-function share(s){const data={title:s.title,text:s.snippet+"\nSource: "+s.sources[0].url,url:storyURL(s)};logEv("share",s.id);
+function share(s){const data={title:s.title,text:plain(s.snippet)+"\nSource: "+s.sources[0].url,url:storyURL(s)};logEv("share",s.id);
  if(navigator.share){navigator.share(data).catch(()=>{});}else{copyText(s.title+" — "+storyURL(s)).then(ok=>toast(ok?"Link copied":"Couldn't copy link"));}}
 /* ---------- Listen: pre-generated natural neural-voice MP3 per story (audio/<id>.mp3) ----------
  * play() is called synchronously inside the tap (iOS needs the user gesture). One shared <audio> element.
@@ -268,7 +269,7 @@ const HAS_TTS=!!(window.speechSynthesis&&window.SpeechSynthesisUtterance);
 function pickVoice(){if(!HAS_TTS)return;let vs;try{vs=speechSynthesis.getVoices()||[];}catch(e){return;}
  TTS.voice=vs.find(v=>/^en[-_](GB|US)/i.test(v.lang)&&/Premium|Enhanced|Neural|Natural|Siri|Ava|Samantha|Google UK English Female|Google US English/i.test(v.name))||vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null;}
 if(HAS_TTS){pickVoice();try{speechSynthesis.addEventListener("voiceschanged",pickVoice)}catch(e){speechSynthesis.onvoiceschanged=pickVoice}}
-const plain=t=>t.replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();
+const plain=t=>t.replace(/\s*\[\d+\]/g,"").replace(/\s+/g," ").trim();
 function speechText(s){return [s.title+".",plain(s.snippet),...s.bullets.map(plain),s.why?"Why it matters to you. "+s.why:"",s.tryit?"One thing to try. "+s.tryit:""].filter(Boolean);}
 function chunkText(parts){const out=[];parts.forEach(p=>p.split(/(?<=[.!?])\s+/).forEach(sn=>{sn=sn.trim();if(!sn)return;
   while(sn.length>220){let k=sn.lastIndexOf(", ",200);if(k<60)k=sn.lastIndexOf(" ",200);if(k<60)k=200;out.push(sn.slice(0,k+1).trim());sn=sn.slice(k+1).trim();}
@@ -330,29 +331,39 @@ function setPlayerState(playing){const p=speaking&&speaking.root.querySelector("
 function resetPlayerUI(){document.querySelectorAll(".card .player").forEach(p=>{const c=p.closest(".card");p.parentElement.innerHTML=actsHTML(c&&c.dataset.id)});}
 addEventListener("pagehide",()=>{if(speaking)stopSpeak()});
 /* ---------- in-place expansion ---------- */
-function chips(text,s){ // "[1][2]" → one tiny inline cite: favicon + short domain (+1)
- return esc(text).replace(/(?:\[\d+\])+/g,run=>{const ns=[...new Set([...run.matchAll(/\d+/g)].map(m=>+m[0]))].filter(n=>s.sources[n-1]);if(!ns.length)return"";
-  const f=s.sources[ns[0]-1];return `<a class="cite" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.title)}"><img src="${fav(f.domain)}" alt="" width="11" height="11">${esc(srcName(f.domain))}${ns.length>1?" +"+(ns.length-1):""}</a>`;});}
+/* v17 citations: "word [1]." → "word." + chip, so the chip never sits before the full stop and never wraps a stray " ."
+ * Single-source stories show no inline chips at all (just "Sources · 1" once); multi-source ones get a faint chip. */
+const CITE_RE=/\s*((?:\[\d+\]\s*)*\[\d+\])([.,;:!?…]*)/g;
+const clean=t=>chips(t,null); // v17: escaped text with [n] markers removed (snippets never show raw "[1]")
+function chips(text,s,force){const many=force||((s&&s.sources)||[]).length>1;
+ return esc(text).replace(CITE_RE,(m,run,p)=>{if(!many)return p;const ns=[...new Set([...run.matchAll(/\d+/g)].map(x=>+x[0]))].filter(n=>s.sources[n-1]);if(!ns.length)return p;
+  const f=s.sources[ns[0]-1];return `${p}<a class="cite" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.title)}"><img src="${fav(f.domain)}" alt="" width="11" height="11">${esc(srcName(f.domain))}${ns.length>1?" +"+(ns.length-1):""}</a>`;});}
+function photoCredit(s){const im=s.image||{};if(!im.credit)return"";
+ return `<li class="phCr"><span class="n" aria-hidden="true">◐</span><span class="st">Photo · ${esc(im.credit)}${im.license?" · "+esc(im.license):""}${im.page?` · <a href="${esc(im.page)}" target="_blank" rel="noopener">${/commons\.wikimedia/.test(im.page)?"Wikimedia Commons":"Publisher"}</a>`:""}</span></li>`;}
 function srcBlock(s){const fs=[...new Set(s.sources.map(x=>x.domain))].slice(0,3);
  return `<button class="srcT" aria-expanded="false"><span class="favs">${fs.map(d=>`<img src="${fav(d)}" alt="" width="16" height="16">`).join("")}</span><span>Sources · ${s.sources.length}</span>${IC.chev}</button>
- <ol class="srcList" hidden>${s.sources.map((x,i)=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><span class="n">${i+1}</span><img src="${fav(x.domain)}" alt="" width="14" height="14"><span class="sd">${esc(srcName(x.domain))}</span><span class="st">${esc(x.title)}</span></a></li>`).join("")}</ol>`;}
+ <ol class="srcList" hidden>${s.sources.map((x,i)=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><span class="n">${i+1}</span><img src="${fav(x.domain)}" alt="" width="14" height="14"><span class="sd">${esc(srcName(x.domain))}</span><span class="st">${esc(x.title)}</span></a></li>`).join("")}${photoCredit(s)}</ol>`;}
 function toggleSrc(card){const b=card.querySelector(".srcT"),l=card.querySelector(".srcList"),w=card.querySelector(".xwrap");const open=b.getAttribute("aria-expanded")==="true";
  b.setAttribute("aria-expanded",!open);l.hidden=open;w.style.height="auto";if(!open)logEv("sources",card.dataset.id);}
 const repWords=s=>(s.report||[]).reduce((a,x)=>a+x.t.split(/\s+/).length,0)+((s.why||"")+" "+(s.tryit||"")).split(/\s+/).length;
+/* v17 "Discover more": 3-4 other stories from the loaded feed, same category / shared tags first, unseen before seen */
+function related(s,n=4){const tg=new Set(s.tags||[]),ek=eventKey(s),now=Date.now();
+ return STORIES.filter(x=>x.id!==s.id&&!st.hidden[x.id]&&eventKey(x)!==ek).map(x=>({x,sc:(x.cat===s.cat?3:0)+(x.tags||[]).filter(t=>tg.has(t)).length*1.5-(isSeen(x)?1.5:0)+Math.max(0,1-(now-tPub(x))/(7*DAY))+jit(x.id)*.05}))
+  .sort((a,b)=>b.sc-a.sc).slice(0,n).map(r=>r.x);}
+function discoverHTML(s){const r=related(s);if(!r.length)return"";
+ return `<div class="sect dmHead">Discover more</div><ul class="dmore">${r.map(x=>`<li><button class="openStory dm" data-id="${esc(x.id)}"><img class="sImg" src="${esc(x.image.src)}" ${imgAlt(x)} alt="" loading="lazy" decoding="async" width="72" height="48"><span class="dmT"><span class="dmH">${esc(x.title)}</span><span class="dmM">${esc(CATLBL[x.cat]||"")} · ${isEver(x)?"Evergreen":relT(x)}</span></span></button></li>`).join("")}</ul>`;}
 function expHTML(s){
- const rq=s.qa.map(x=>x[0]).slice(0,5);const mins=Math.max(1,Math.round(repWords(s)/220));
  return `<div class="x"><ul class="bul">${s.bullets.map(b=>`<li>${chips(b,s)}</li>`).join("")}</ul>
- ${srcBlock(s)}
- <button class="repT" aria-expanded="false"><span>Quick read · ${mins} min</span>${IC.chev}</button>
+ <button class="repT" aria-expanded="false"><span>Longer version</span>${IC.chev}</button>
  <div class="rwrap"><div class="rbody">${(s.report||[]).map(x=>`<h3>${esc(x.h)}</h3><p>${chips(x.t,s)}</p>`).join("")}
-  ${s.why?`<div class="why"><b>Why it matters to you</b><p>${esc(s.why)}</p></div>`:""}
-  ${s.tryit?`<div class="try"><b>Try this</b><p>${esc(s.tryit)}</p></div>`:""}
+  ${s.why?`<div class="why"><b>Why it matters to you</b><p>${chips(s.why,s)}</p></div>`:""}
+  ${s.tryit?`<div class="try"><b>Try this</b><p>${chips(s.tryit,s)}</p></div>`:""}
   ${/health|peptide|sexual|weight|skin|hair|men's/.test(s.tags.join(" "))&&s.cat!=="calm"?`<p class="disc">General information from the sources above, not medical advice.</p>`:""}
   ${/tax|money|deals|business|savings/.test(s.tags.join(" "))?`<p class="disc">General information, not financial or tax advice.</p>`:""}</div></div>
- <div class="sect">Related</div><ul class="rel">${rq.map(q=>`<li><button class="relQ" data-q="${esc(q)}">${esc(q)}<span>+</span></button></li>`).join("")}</ul>
- <div class="photoCredit">Photo: ${esc(s.image.credit)}${s.image.license?" · "+esc(s.image.license):""} · <a href="${esc(s.image.page)}" target="_blank" rel="noopener">${/commons\.wikimedia/.test(s.image.page||"")?"Wikimedia Commons":"Publisher"}</a></div>
- <button class="less">Show less</button></div>
- <div class="askbar"><div class="in"><button class="askOpen">${IC.ask}<span>Ask follow-up</span></button></div></div>`;}
+ ${srcBlock(s)}
+ <button class="askOpen askMore">${IC.ask}<span>Ask more</span></button>
+ ${discoverHTML(s)}
+ <button class="less">Show less</button></div>`;}
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function animH(el,to,done){const from=el.getBoundingClientRect().height;el.style.height=from+"px";
  const target=to==="auto"?el.scrollHeight:to;if(reduce||Math.abs(target-from)<2){el.style.height=to==="auto"?"auto":to+"px";done&&done();return;}
@@ -397,7 +408,7 @@ function collapse(card,keepInView,instant,anchor){
 function toggleReport(card,s){const b=card.querySelector(".repT"),r=card.querySelector(".rwrap"),w=card.querySelector(".xwrap");
  const open=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",!open);
  b.classList.toggle("on",!open);
- w.style.height="auto";animH(r,open?0:"auto");if(!open){learn(s,.3,"quick read");logEv("report",s.id);}}
+ w.style.height="auto";animH(r,open?0:"auto");if(!open){learn(s,.3,"longer version");logEv("report",s.id);}}
 /* ---------- ask follow-up: every question gets a visible answer, instantly ----------
  * 1) pre-written Q&As from the sources  2) intents (sources / simple / why / try)  3) local retrieval over the story
  * (bullets, quick read, Q&As) with chips  4) other Feed stories that match  5) graceful "not in these sources" card
@@ -411,7 +422,7 @@ const docText=s=>[s.title,s.snippet,s.tags.join(" "),...s.bullets,...(s.report||
 function sentencesOf(s){const out=[];const push=(t,kind)=>t.split(/(?<=[.!?](?:\[\d+\])*)\s+(?=[A-Z0-9'"‘£$])/).forEach(x=>{x=x.trim();if(x.length>12)out.push({t:x,kind})});
  s.bullets.forEach(b=>push(b,"b"));(s.report||[]).forEach(x=>push(x.t,"r"));s.qa.forEach(([q,a])=>push(a,"qa"));if(s.why)push(s.why,"w");return out;}
 function overlap(qw,t){const tw=new Set(words(t));let sc=0,n=0;qw.forEach(w=>{if(tw.has(w)){sc+=idf(w);n++}});return{sc,n};}
-function cite(t,s){return chips(t,s)}
+function cite(t,s){return chips(t,s,true)}
 function answer(s,q){
  const qw=[...new Set(words(q))];const ql=q.toLowerCase();
  // 1) curated Q&A (exact or strong overlap)
@@ -421,7 +432,7 @@ function answer(s,q){
  if(bs>=.62)return{html:cite(best,s),conf:"high"};
  // 2) intents
  if(/\b(source|sources|cite|citation|evidence|proof|where.*(from|read|info))\b/.test(ql))return{html:"This story uses: "+s.sources.map((x,i)=>`<a class="cite" href="${esc(x.url)}" target="_blank" rel="noopener"><img src="${fav(x.domain)}" alt="" width="11" height="11">${esc(srcName(x.domain))}</a> ${esc(x.title)}`).join("; ")+".",conf:"high"};
- if(/\b(simpl|eli5|tl;?dr|summar|in short|short version|gist|main point|key point)/.test(ql)||/explain (it|this)( simply)?\??$/.test(ql))return{html:esc(s.snippet)+" "+cite(s.bullets[0],s),conf:"high"};
+ if(/\b(simpl|eli5|tl;?dr|summar|in short|short version|gist|main point|key point)/.test(ql)||/explain (it|this)( simply)?\??$/.test(ql))return{html:clean(s.snippet)+" "+cite(s.bullets[0],s),conf:"high"};
  if(/\b(matter|relevant|why should i care|so what|affect me|for me|mean for me|impact on me)\b/.test(ql)&&s.why)return{html:esc(s.why)+(s.bullets[1]?" "+cite(s.bullets[1],s):""),conf:"high"};
  if(/\b(what (can|should) i do|try|practical|takeaway|action|next step|how (can|do) i (use|apply|start))\b/.test(ql)&&s.tryit)return{html:esc(s.tryit),conf:"high"};
  // 3) retrieval inside this story
@@ -454,9 +465,10 @@ let skipPop=false;addEventListener("popstate",()=>{if(skipPop){skipPop=false;ret
 function openSheet(s,firstQ){
  closeMenu();const sh=$("#sheet");sh.hidden=false;document.body.classList.add("lock");sh.dataset.id=s.id;
  $("#chat").innerHTML=`<div class="msg bot">Ask me anything about <b>${esc(s.title)}</b>. I answer from this story's sources, and point you to a live search when they don't cover it.</div>`;
- const sug=[...s.qa.map(x=>x[0]),s.why?"Why does this matter to me?":"","What are the sources?"].filter(Boolean).slice(0,6);
+ const qs=s.qa.map(x=>x[0]),seenQ=new Set(),nq=q=>q.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+ const sug=[...qs.slice(0,2),s.why?"Why does this matter to me?":"",...qs.slice(2)].filter(q=>q&&!seenQ.has(nq(q))&&seenQ.add(nq(q))).slice(0,3); // v17: 2-3 fresh prompts, no repeats
  $("#sugg").innerHTML=sug.map(q=>`<button>${esc(q)}</button>`).join("");
- $("#sugg").onclick=e=>{const b=e.target.closest("button");if(b)ask(s,b.textContent)};
+ $("#sugg").onclick=e=>{const b=e.target.closest("button");if(!b)return;const q=b.textContent;b.remove();ask(s,q);};
  $("#askForm").onsubmit=e=>{e.preventDefault();const v=$("#askIn").value.trim();if(v){askLive(s,v);$("#askIn").value="";$("#askIn").blur()}};
  sh.querySelector(".scrim").onclick=()=>closeSheet();sh.querySelector(".close").onclick=()=>closeSheet();
  history.pushState({sheet:1},"",location.hash||"#"+s.id);logEv("ask_open",s.id);
@@ -469,7 +481,7 @@ function ask(s,q){
  let html;
  if(a.conf==="high")html=`${a.html}<small>From this story's sources</small>${extBtns(q,s)}${rel}`;
  else if(a.conf==="mid")html=`${a.html}<small>Closest match in this story's sources. Want more depth?</small>${extBtns(q,s)}${rel}`;
- else html=`<p class="nb">This story's sources don't cover that directly. Here's what they do say: ${esc(s.snippet)}</p>${rel}<div class="live" id="${id}"><span class="dot"></span>Checking Wikipedia…</div>${extBtns(q,s)}`;
+ else html=`<p class="nb">This story's sources don't cover that directly. Here's what they do say: ${clean(s.snippet)}</p>${rel}<div class="live" id="${id}"><span class="dot"></span>Checking Wikipedia…</div>${extBtns(q,s)}`;
  c.insertAdjacentHTML("beforeend",`<div class="msg bot ${a.conf}">${html}</div>`);
  c.scrollTop=c.scrollHeight;learn(s,.6,"ask");logEv("ask",s.id,{q,conf:a.conf});
  c.querySelectorAll(".openStory").forEach(b=>b.onclick=()=>{const o=byId[b.dataset.id];closeSheet();if(o)jumpTo(o)});
@@ -670,7 +682,7 @@ async function syJoin(){const code=$("#syIn").value.toUpperCase().replace(/[^A-Z
   $("#syIn").value="";const ok=await syLink(j.key);syMsg(ok?"Linked ✓ Your saves from both devices are now together.":"Linked. It will finish syncing when you're back online.",ok?"ok":"");logEv("sync_join",null);}
  catch(e){syMsg("Couldn't reach Sunny's server. Check you're online and try again.","bad");}
  finally{b.disabled=false;}}
-function loadQR(){return window.qrcode?Promise.resolve(window.qrcode):new Promise((res,rej)=>{const sc=document.createElement("script");sc.src="qrcode.min.js?v=16";sc.onload=()=>res(window.qrcode);sc.onerror=rej;document.head.appendChild(sc);});}
+function loadQR(){return window.qrcode?Promise.resolve(window.qrcode):new Promise((res,rej)=>{const sc=document.createElement("script");sc.src="qrcode.min.js?v=17";sc.onload=()=>res(window.qrcode);sc.onerror=rej;document.head.appendChild(sc);});}
 async function syShowCode(){if(!SY.key)return;const b=$("#syCode");b.disabled=true;syMsg("Making a link code…");
  try{const r=await fetch(SYNC_API+"/link",{method:"POST",headers:{"x-sync-key":SY.key},cache:"no-store"});const j=await r.json().catch(()=>({}));
   if(!r.ok||!j.code)throw new Error(j.error||r.status);
@@ -694,7 +706,7 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden)syFlush();e
 addEventListener("focus",syPull);addEventListener("online",()=>{syStatus();syPull();});addEventListener("offline",syStatus);addEventListener("pagehide",syFlush);
 setInterval(()=>{if(!document.hidden)syPull();},90000);
 syStatus();
-window.__feed={act:{react:(id,v)=>react(byId[id],v),save:id=>toggleSave(byId[id],true)},sync:{now:()=>syncNow(),state:()=>({on:!!SY.key,dirty:!!SY.dirty,last:SY.last||0,err:SY.err||0,busy:syBusy}),view:()=>SY.view,merge:SYM},fallbackTile,lib:LIB,refresh,comeBack,exportSaves,mergeSaves,parseSaves,savesText,isNew:id=>isNew(byId[id]),prevVisit:PREV_VISIT,handoffPrompt:(id,q)=>handoffPrompt(byId[id],q),stories:()=>STORIES,st,showNudge,answer:(id,q)=>answer(byId[id],q),queue:()=>queue.map(s=>s.id),tts:TTS,audio:AU,speaking:()=>speaking,chunkText,speechText:id=>speechText(byId[id])};
+window.__feed={v17:{card:x=>cardHTML(Object.assign({},x),5),expHTML:x=>expHTML(typeof x==="string"?byId[x]:x),chips:(t,x)=>chips(t,typeof x==="string"?byId[x]:x),related:id=>related(byId[id]).map(x=>x.id),open:id=>{const s=byId[id];if(s)jumpTo(s);return !!s;}},act:{react:(id,v)=>react(byId[id],v),save:id=>toggleSave(byId[id],true)},sync:{now:()=>syncNow(),state:()=>({on:!!SY.key,dirty:!!SY.dirty,last:SY.last||0,err:SY.err||0,busy:syBusy}),view:()=>SY.view,merge:SYM},fallbackTile,lib:LIB,refresh,comeBack,exportSaves,mergeSaves,parseSaves,savesText,isNew:id=>isNew(byId[id]),prevVisit:PREV_VISIT,handoffPrompt:(id,q)=>handoffPrompt(byId[id],q),stories:()=>STORIES,st,showNudge,answer:(id,q)=>answer(byId[id],q),queue:()=>queue.map(s=>s.id),tts:TTS,audio:AU,speaking:()=>speaking,chunkText,speechText:id=>speechText(byId[id])};
 /* ---------- boot ---------- */
 function setData(list){list.filter(isSeen).forEach(x=>{st.seenKeys[eventKey(x)]=st.seenAt[x.id]||Date.now();sessionKeys.add(eventKey(x));});save();list.forEach(x=>{if(st.react[x.id]===1&&!LIB.liked[x.id])LIB.liked[x.id]={s:libCopy(x),t:Date.now()}});saveLib();STORIES=dedupe(prune(list));byId={};STORIES.forEach(x=>byId[x.id]=x);DF=null;NEWEST=Math.max(0,...STORIES.map(tAdded));updStamp();}
 function updStamp(){const el=$("#upd");if(el)el.textContent=NEWEST?"Updated "+ago(NEWEST):"";}
