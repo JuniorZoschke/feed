@@ -1,5 +1,698 @@
 [
  {
+  "id": "why-most-ai-leaders-hide-their-roi-and-how-to-st",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "money",
+   "negotiation"
+  ],
+  "title": "Why most AI leaders hide their ROI and how to stay ahead",
+  "snippet": "A new survey reveals 62% of AI leaders are afraid to share their true returns with investors. Companies struggle with agent visibility and wasted budgets, but clearer governance will define the next phase of growth.",
+  "bullets": [
+   "62% of AI leaders say disclosing their true ROI would damage credibility with investors [1].",
+   "51% of enterprises wasted at least 25% of their AI budget on projects that never made it to production [1].",
+   "Only 36% of organizations have full, real-time observability across all their AI agents and systems [1]."
+  ],
+  "report": [
+   {
+    "h": "The hidden AI gap",
+    "t": "Dataiku surveyed 3,151 decision-makers across major global markets and found a massive gap in proving AI returns [1]. While 63% of respondents said AI exceeded expectations for productivity, 62% fear revealing true ROI to investors [1]."
+   },
+   {
+    "h": "Visibility and wasted spend",
+    "t": "Over half of enterprises wasted at least 25% of their AI budget on stalled projects that never reached production [1]. Furthermore, only 36% maintain full, real-time observability over the exact actions and data their agents access [1]."
+   },
+   {
+    "h": "Governance over affordability",
+    "t": "With 92% of businesses planning to increase their AI spend next year, the main bottleneck is no longer cost [1]. The real constraint has shifted to how much of their AI systems leaders can actually see, manage, and stand behind [1]."
+   }
+  ],
+  "why": "If you are building AI agents to run a business or make money, tracking exact costs and maintaining visibility prevents wasted budgets.",
+  "tryit": "Audit your current AI tools today and set up a simple inventory list tracking what each agent does, its exact cost, and its primary business purpose.",
+  "qa": [
+   [
+    "What percentage of AI leaders are afraid to reveal ROI numbers?",
+    "62% of AI leaders said disclosing their true ROI would damage their credibility [1]."
+   ],
+   [
+    "Why do enterprises waste part of their AI budgets?",
+    "51% of enterprises wasted at least 25% of their budget because projects never made it to production [1]."
+   ],
+   [
+    "How many organizations have full real-time observability of agents?",
+    "Only 36% have full, real-time observability across all agents and systems [1]."
+   ],
+   [
+    "What is the main constraint for businesses using AI now?",
+    "For 84% of respondents, the constraint shifted from affordability to how much they can see, manage, and govern [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+    "status": 200,
+    "title": "62% of AI leaders are afraid to reveal ROI numbers to investors - here's why - ZDNET",
+    "domain": "zdnet.com"
+   }
+  ],
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T15:41:05Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/why-most-ai-leaders-hide-their-roi-and-how-to-st.mp3",
+  "image": {
+   "src": "img/why-most-ai-leaders-hide-their-roi-and-how-to-st.jpg",
+   "credit": "ZDNET",
+   "license": "© ZDNET, shown with credit",
+   "page": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg"
+  }
+ },
+ {
+  "id": "fish-linked-to-lower-risk-of-depression-in-new-s",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "psychology"
+  ],
+  "title": "Fish Linked to Lower Risk of Depression in New Study",
+  "snippet": "Researchers examined how meat consumption relates to mental health and found fish linked to a lower risk of depression.",
+  "bullets": [
+   "Researchers examined existing research on how meat consumption relates to depression and anxiety [1].",
+   "One analysis found that people who consumed more fish had a 17% lower risk of depression [1].",
+   "The review team evaluated 22 previous studies to understand these dietary links [1]."
+  ],
+  "report": [
+   {
+    "h": "Fish and Depression",
+    "t": "Researchers at George Mason University examined existing studies on meat consumption and mental health [1]. Fish emerged as the food most consistently linked to a lower risk of depression [1]."
+   },
+   {
+    "h": "Nutrients and Brain Health",
+    "t": "Meat and fish supply nutrients like protein, iron, zinc, and vitamin B12 that support brain health [1]. Fish also provides omega-3 fatty acids, which may support brain function and help regulate inflammation [1]."
+   },
+   {
+    "h": "Need for Caution",
+    "t": "Scientists caution that current evidence is not strong enough to guide dietary recommendations or replace mental health care [1]. Many studies rely on participant memory and capture diet at just one point in time [1]."
+   }
+  ],
+  "why": "This matters because understanding the links between diet, brain health, and mood helps you make informed choices about your daily nutrition.",
+  "tryit": "Talk to a GP or registered dietitian if you want to discuss how nutritional choices fit into your overall health and well-being.",
+  "qa": [
+   [
+    "What did the research find about fish?",
+    "One analysis found that people who consumed more fish had a 17% lower risk of depression [1]."
+   ],
+   [
+    "How many studies were reviewed?",
+    "The team reviewed 22 previous studies [1]."
+   ],
+   [
+    "Can diet replace mental health care?",
+    "No, the researchers note that dietary choices should not be viewed as a replacement for mental health care [1]."
+   ],
+   [
+    "Who led the review?",
+    "Esther Park served as the review's lead author [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+    "status": 200,
+    "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+    "domain": "sciencedaily.com"
+   }
+  ],
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T04:25:00Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/fish-linked-to-lower-risk-of-depression-in-new-s.mp3",
+  "image": {
+   "src": "img/fish-linked-to-lower-risk-of-depression-in-new-s.jpg",
+   "credit": "ScienceDaily",
+   "license": "© ScienceDaily, shown with credit",
+   "page": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+   "from_url": "https://www.sciencedaily.com/images/1920/raw-meat-and-fish-salmon-beef-pork-chicken.webp"
+  }
+ },
+ {
+  "id": "scientists-engineered-a-fabric-that-cools-skin-b",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "fitness",
+   "skin"
+  ],
+  "title": "Scientists Engineered a Fabric That Cools Skin by Up to 12 Degrees",
+  "snippet": "Researchers have designed a new textile called Anti-B that uses radiative cooling and chitosan to keep skin significantly cooler than cotton while suppressing bacteria.",
+  "bullets": [
+   "The new fabric is called Anti-B and helps keep the human body dramatically cooler than cotton [1].",
+   "Anti-B achieves a high solar reflectance of 95.6 percent, compared to 65.9 percent for cotton [1].",
+   "In tests, Anti-B made artificial skin 12.3 degrees Celsius cooler than artificial skin covered by cotton [1]."
+  ],
+  "report": [
+   {
+    "h": "Cooling Through Radiation",
+    "t": "The new textile works by reflecting incoming sunlight while releasing body heat in the form of invisible infrared radiation [1]. It combines the low-cost polymer polyoxymethylene with chitosan derived from discarded shrimp and crab shells [1]."
+   },
+   {
+    "h": "Dramatic Temperature Drops",
+    "t": "Outdoor tests showed the material made artificial skin 12.3 degrees Celsius cooler than cotton and 6.2 degrees Celsius cooler than Tyvek [1]. A human volunteer wearing a shirt modified with an Anti-B patch found the skin underneath was up to 5.1 degrees Celsius cooler than the rest of the shirt [1]."
+   },
+   {
+    "h": "Antibacterial Protection",
+    "t": "The material suppresses bacteria to handle sweat and maintain hygiene during use [1]. Tests showed Anti-B substantially reduced viable bacterial counts across four tested species compared to cotton [1]."
+   }
+  ],
+  "why": "Understanding new developments in advanced textiles helps you spot emerging cooling gear and materials for high-heat environments or outdoor travel.",
+  "tryit": "Read the study in Microsystems and Nanoengineering to learn more about how radiative cooling and chitosan are combined in advanced textiles.",
+  "qa": [
+   [
+    "What is the new fabric called?",
+    "The fabric is called Anti-B [1]."
+   ],
+   [
+    "How does Anti-B cool the body?",
+    "It exploits radiative cooling by reflecting incoming sunlight and releasing body heat as invisible infrared radiation [1]."
+   ],
+   [
+    "What natural material is used in Anti-B?",
+    "It incorporates chitosan derived from discarded shrimp and crab shells to suppress bacteria [1]."
+   ],
+   [
+    "How much cooler was artificial skin under Anti-B compared to cotton?",
+    "It was 12.3 degrees Celsius cooler [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/scientists-engineered-a-fabric-that-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "status": 200,
+    "title": "Scientists Engineered a Fabric That Cools Skin by Up to 12 Degrees Celsius in Extreme Heat",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T09:00:00Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/scientists-engineered-a-fabric-that-cools-skin-b.mp3",
+  "image": {
+   "src": "img/scientists-engineered-a-fabric-that-cools-skin-b.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/scientists-engineered-a-fabric-that-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "from_url": "https://www.sciencealert.com/images/2026/12/cooling-textile.jpg"
+  }
+ },
+ {
+  "id": "restoring-a-frank-lloyd-wright-masterpiece-damag",
+  "cat": "news",
+  "tags": [
+   "science",
+   "history",
+   "architecture",
+   "design",
+   "travel"
+  ],
+  "title": "Restoring a Frank Lloyd Wright Masterpiece Damaged by Expansive Clay",
+  "snippet": "The last remaining Frank Lloyd Wright home in Mississippi is undergoing a major restoration to open to the public by late 2028 after decades of shifting clay caused structural damage.",
+  "bullets": [
+   "The 1954 residence known as Fountainhead is managed by the Mississippi Museum of Art [1].",
+   "Shifting Yazoo clay beneath the property caused cracks across floors, walls and the copper roof [1].",
+   "The 3,558-square-foot house was built without right angles using a grid of 60- and 120-degree angles [1]."
+  ],
+  "report": [
+   {
+    "h": "Historic Home Restoration",
+    "t": "The single-level Usonian home in Jackson, Mississippi, is set to open for public tours in late 2028 [1]. Preservation architect Belinda Stewart is leading the complex repair project [1]."
+   },
+   {
+    "h": "Unique Architectural Design",
+    "t": "Frank Lloyd Wright designed the four-bedroom house in 1948 to follow the contours of a sloping lot [1]. The interior features Heart Tidewater Red Cypress wood walls and built-in furniture instead of conventional sheetrock or paint [1]."
+   },
+   {
+    "h": "Battling Expansive Clay",
+    "t": "The structure suffered damage due to Yazoo clay, which expands up to twice its size when wet and contracts when dry [1]. Repair teams plan to complete assessments by the end of 2026 and overhaul drainage systems [1]."
+   }
+  ],
+  "why": "This fascinating architectural recovery highlights creative problem-solving in engineering and heritage preservation.",
+  "tryit": "Explore architectural case studies online to see how modern engineers stabilise historic buildings on difficult soils.",
+  "qa": [
+   [
+    "When is Fountainhead expected to open to the public?",
+    "It is aiming to open for public tours in late 2028 [1]."
+   ],
+   [
+    "What caused the structural damage to the house?",
+    "An expansive soil known as Yazoo clay caused the house to shift and crack over decades [1]."
+   ],
+   [
+    "Who designed the residence?",
+    "Frank Lloyd Wright designed the house in 1948 for oilman J. Willis Hughes [1]."
+   ],
+   [
+    "When is construction scheduled to begin?",
+    "Construction is scheduled to begin in summer 2027 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
+    "status": 200,
+    "title": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T21:23:18Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/restoring-a-frank-lloyd-wright-masterpiece-damag.mp3",
+  "image": {
+   "src": "img/restoring-a-frank-lloyd-wright-masterpiece-damag.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/FtL1qwgmyQjP8a1pAnBvpfix6W8=/fit-in/1600x0/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3f/29/3f29f306-4c88-4004-aa44-f3c50d5af44f/f1.jpg"
+  }
+ },
+ {
+  "id": "new-british-sign-language-signs-created-for-one",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "science"
+  ],
+  "title": "New British Sign Language signs created for one hundred key artificial intelligence terms",
+  "snippet": "Deaf students, scientists, and teachers have developed one hundred new British Sign Language signs for artificial intelligence terms. This new shared vocabulary helps clear communication and removes barriers in technical fields.",
+  "bullets": [
+   "One hundred artificial intelligence terms now have dedicated signs in British Sign Language [1].",
+   "A team of Deaf teachers, sign linguists, and computer experts created the glossary with support from the Royal Society and the University of Edinburgh [1].",
+   "A video glossary demonstrating and explaining each sign is available on the Scottish Sensory Centre website [1]."
+  ],
+  "report": [
+   {
+    "h": "New BSL Terms",
+    "t": "Terms like deepfakes and machine learning now have dedicated signs in British Sign Language [1]. Until now, people had to fingerspell technical words letter by letter [1]."
+   },
+   {
+    "h": "Clearing Communication",
+    "t": "A group of Deaf teachers and computer experts developed these signs with the University of Edinburgh and the Royal Society [1]. The update helps engineers and interpreters focus on discussions rather than translation [1]."
+   },
+   {
+    "h": "Accessing Resources",
+    "t": "A video glossary showing each sign and its meaning is hosted on the Scottish Sensory Centre website [1]. This project aims to encourage more deaf people to enter careers in data and technology [1]."
+   }
+  ],
+  "why": "This matters if you follow technological advancements and want to see how clear communication tools improve access across technical industries.",
+  "tryit": "Visit the Scottish Sensory Centre website to view the video glossary and explore the new signs.",
+  "qa": [
+   [
+    "How many new artificial intelligence terms were given signs?",
+    "One hundred terms were given new dedicated signs [1]."
+   ],
+   [
+    "Which organisations supported the development of the glossary?",
+    "The Royal Society and the University of Edinburgh supported the project [1]."
+   ],
+   [
+    "Where can the video glossary be found?",
+    "It can be found on the Scottish Sensory Centre website [1]."
+   ],
+   [
+    "Why was the new glossary created?",
+    "It was created to give BSL users a greater voice in debates about artificial intelligence and to make abstract technical ideas clearer [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+    "status": 200,
+    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "domain": "bbc.co.uk"
+   }
+  ],
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T06:21:05Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/new-british-sign-language-signs-created-for-one.mp3",
+  "image": {
+   "src": "img/new-british-sign-language-signs-created-for-one.jpg",
+   "credit": "BBC News",
+   "license": "© BBC News, shown with credit",
+   "page": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg"
+  }
+ },
+ {
+  "id": "smart-holiday-alternatives-for-2027-beyond-the-u",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "business",
+   "money"
+  ],
+  "title": "Smart Holiday Alternatives For 2027 Beyond The Usual Med Getaways",
+  "snippet": "Looking to switch off in 2027 without the usual stress, flight disruption, or crowded tourist traps? Discover expert-backed holiday options ranging from scenic rail journeys and river cruises to boutique UK spa breaks.",
+  "bullets": [
+   "Exodus Adventure Travels offers trips ranging from challenging treks to gentle wildlife spotting in Costa Rica [1].",
+   "Scenic river cruises average £710 a night for two people on the Rhine in June 2027 including transport [1].",
+   "Darwin Escapes offers grown-up UK woodland retreats for an average of £50 per person per night [1]."
+  ],
+  "report": [
+   {
+    "h": "Adventure And Rail Trips",
+    "t": "Tour operators like Exodus Adventure Travels take care of logistics for complex long-haul trips and Arctic expeditions [1]. Rail packages with providers like Audley and Byway help travellers avoid airport queues while offering relaxed scenic journeys through Europe or Canada [1]."
+   },
+   {
+    "h": "River Cruises And Parks",
+    "t": "River cruises provide smaller boats that dock closer to city centres compared to massive ocean liners [1]. Meanwhile, top-rated UK holiday parks such as Darwin Escapes offer luxury lodges and treehouses for around £50 per person per night [1]."
+   },
+   {
+    "h": "Booking Tools And Spas",
+    "t": "Independent booking tools like Skyscanner and Google Hotels help compare flight and accommodation prices efficiently [1]. For weekend relaxation, spa hotels like the Brend Collection include full pool and sauna access with standard room-only stays [1]."
+   }
+  ],
+  "why": "Planning breaks efficiently helps clear mental bandwidth for your business goals and ensures your downtime is genuinely restorative.",
+  "tryit": "Check Skyscanner with its price comparison filters or Google Hotels to research upcoming travel dates and track price drops.",
+  "qa": [
+   [
+    "What do top-rated rail providers offer?",
+    "Providers like Audley and Byway offer package rail trips that let you slow down and avoid the hassle of reservation systems [1]."
+   ],
+   [
+    "How much do top UK holiday parks cost?",
+    "Couples in a survey reported costs averaging less than £90 per person per night, with providers like Darwin Escapes averaging £50 [1]."
+   ],
+   [
+    "Which flight comparison tool is recommended?",
+    "Skyscanner is recommended as a flight-comparison site with useful filters and price indicators [1]."
+   ],
+   [
+    "Do spa hotels always include pool access?",
+    "Not always, as some mega-brands like Hilton charge extra, whereas recommended providers like Brend Collection include it in room-only stays [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/5-holidays-to-try-in-2027-aNNw55V3JhHz",
+    "status": 200,
+    "title": "5 holidays to try in 2027 - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T07:01:00Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/smart-holiday-alternatives-for-2027-beyond-the-u.mp3",
+  "image": {
+   "src": "img/smart-holiday-alternatives-for-2027-beyond-the-u.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/5-holidays-to-try-in-2027-aNNw55V3JhHz",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/2f2a853cae7e-which-shortstravel.jpg"
+  }
+ },
+ {
+  "id": "new-study-links-educational-chatbot-use-to-lower",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "adhd",
+   "science",
+   "psychology"
+  ],
+  "title": "New study links educational chatbot use to lower teen cognitive scores",
+  "snippet": "Teens using homework-focused AI apps scored lower on memory and vocabulary tests than peers. Researchers note this could reflect cognitive offloading or that struggling students seek out help [1].",
+  "bullets": [
+   "Teens using educational chatbot apps scored nearly 9 points lower on an overall cognitive index than nonusers [1].",
+   "Differences were most pronounced in vocabulary comprehension and episodic memory [1].",
+   "General-purpose and social companion chatbot apps showed no statistically significant connection to lower cognitive scores [1]."
+  ],
+  "report": [
+   {
+    "h": "Tracking Teen AI Apps",
+    "t": "Researchers analyzed smartphone data from 780 adolescents to examine how different types of AI apps relate to thinking skills [1]. They sorted generative AI apps into general-purpose, educational, or social companion categories [1]."
+   },
+   {
+    "h": "Cognitive Score Differences",
+    "t": "Teens using educational AI chatbots averaged 100.3 on an overall composite measure, compared with 109.1 among nonusers [1]. The study points out that teens who already face academic challenges may simply be more drawn to these apps for support [1]."
+   },
+   {
+    "h": "The Offloading Question",
+    "t": "Scientists suggest that using chatbots to generate immediate answers might reduce independent mental practice like recall and reasoning [1]. However, the cross-sectional design cannot determine whether AI use precedes lower scores or follows pre-existing struggles [1]."
+   }
+  ],
+  "why": "Understanding how AI alters problem-solving and focus helps you design better agent prompts that guide you through tasks rather than doing all the thinking for you.",
+  "tryit": "Set your AI agent or chatbot prompts to act as a Socratic tutor that asks guiding questions instead of giving direct answers.",
+  "qa": [
+   [
+    "Did general-purpose chatbots show lower cognitive scores?",
+    "No, associations between cognitive performance and general-purpose or companion chatbots were not statistically significant [1]."
+   ],
+   [
+    "What specific thinking skills stood out in the findings?",
+    "Differences were most pronounced in vocabulary comprehension and episodic memory [1]."
+   ],
+   [
+    "What is cognitive offloading?",
+    "It involves outsourcing mental work like recall and reasoning to tools instead of practicing it independently [1]."
+   ],
+   [
+    "Does this prove AI makes teens less intelligent?",
+    "No, researchers emphasize the study does not show AI makes teenagers less intelligent, as teens with pre-existing difficulties may be more likely to seek help [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+    "status": 200,
+    "title": "Teens using educational AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T01:00:48Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/new-study-links-educational-chatbot-use-to-lower.mp3",
+  "image": {
+   "src": "img/new-study-links-educational-chatbot-use-to-lower.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/teen-using-laptop-for-homework.jpg"
+  }
+ },
+ {
+  "id": "massive-global-health-study-reveals-almost-every",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "nutrition"
+  ],
+  "title": "Massive Global Health Study Reveals Almost Everyone Eats Too Little Fruit",
+  "snippet": "A huge global analysis reveals that fewer than 1 percent of adults worldwide eat enough fruit daily. Not eating enough fruit ranks as the top dietary cause of lost healthy years.",
+  "bullets": [
+   "Fewer than 1 percent of adults globally consume at least 345 grams of fruit a day [1].",
+   "Inadequate fruit intake topped the list of dietary factors contributing to lost healthy life years [1].",
+   "Poor diet was linked to an estimated 7.34 million deaths globally among adults aged 25 and older in 2023 [1]."
+  ],
+  "report": [
+   {
+    "h": "Global Fruit Shortfall",
+    "t": "A major study published in The Lancet Public Health reviewed diets across 204 countries and territories from 1990 to 2023 [1]. It found that fewer than 1 percent of adults reach the intake level associated with the lowest disease risk [1]."
+   },
+   {
+    "h": "Impact on Health",
+    "t": "Eating too little fruit accounted for 47.9 million lost years of healthy life, ranking ahead of high sodium and low whole grains [1]. Cardiovascular disease took the heaviest toll, contributing to 5.9 million diet-linked deaths [1]."
+   },
+   {
+    "h": "Daily Benchmarks",
+    "t": "The benchmark intake of 345 grams translates to about 2 to 2.5 cups of fruit per day [1]. This amount can be met by eating a large apple and a medium banana, or an orange, a kiwi, and a cup of strawberries [1]."
+   }
+  ],
+  "why": "Understanding global dietary data helps you focus on simple, high-impact nutritional adjustments like adding an extra piece of fruit to your daily routine.",
+  "tryit": "Add one piece of fresh fruit, such as an apple or a banana, to your daily routine today to help close your personal nutritional gap.",
+  "qa": [
+   [
+    "How much fruit is recommended for the lowest disease risk?",
+    "The study uses a reference level of 345 grams of fruit per day [1]."
+   ],
+   [
+    "What is the main dietary cause of lost years of healthy life?",
+    "A diet low in fruit topped the list of dietary factors contributing to that burden [1]."
+   ],
+   [
+    "How many deaths were linked to poor diet in 2023?",
+    "Poor diet was linked to an estimated 7.34 million deaths among adults 25 and older [1]."
+   ],
+   [
+    "What was the average daily fruit intake in the Caribbean?",
+    "The average daily fruit intake in the Caribbean was 219.9 grams [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
+    "status": 200,
+    "title": "There's One Thing Almost All of Us Should Be Eating More Of, Massive Global Health Study Reveals",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T06:38:20Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/massive-global-health-study-reveals-almost-every.mp3",
+  "image": {
+   "src": "img/massive-global-health-study-reveals-almost-every.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
+   "from_url": "https://www.sciencealert.com/images/2026/10/Woman_Wearing_Green_Eating_And_Looking_Content.jpg"
+  }
+ },
+ {
+  "id": "sustainably-eating-your-way-across-florida-s-low",
+  "cat": "travel",
+  "tags": [
+   "travel"
+  ],
+  "title": "Sustainably Eating Your Way Across Florida’s Lower Keys",
+  "snippet": "Explore the vibrant local food scene along the Overseas Highway, where working marinas double as dining rooms and restaurants serve fresh, sustainably sourced seafood [1].",
+  "bullets": [
+   "Working marinas along the Overseas Highway double as dining rooms with menus that change with the tide [1].",
+   "Many local spots offer to cook your day's catch for dinner if you have spent the day fishing [1].",
+   "Several venues focus on sustainably sourced seafood, including stone crab claws where the crabs are returned to the water to grow new ones [1]."
+  ],
+  "report": [
+   {
+    "h": "Harbor Dining",
+    "t": "Stretches of open water give way to smaller islands where working marinas double as dining rooms and tiki bars overlook harbors [1]. Visitors can enjoy peel-and-eat shrimp, ceviche, and seasonal stone crab claws [1]."
+   },
+   {
+    "h": "Sustainable Catch",
+    "t": "Fishing boats return stone crabs to the water after harvesting claws, giving them a chance to grow them back [1]. Restaurants like the Bent Prop pledge to serve only sustainably sourced seafood [1]."
+   },
+   {
+    "h": "Local Specialties",
+    "t": "Venues across Stock Island, Cudjoe Key, and Summerland Key offer inventive dishes like hogfish sandwiches and local lobster mac and cheese [1]. Some spots even invite you to bring in your own day's catch to be cooked for dinner [1]."
+   }
+  ],
+  "why": "It is a great travel inspiration piece for discovering unique culinary spots and sustainable local dining experiences.",
+  "tryit": "Research local sustainable dining spots and regional seafood specialties when planning your next coastal trip.",
+  "qa": [
+   [
+    "What happens to stone crab crabs after harvesting?",
+    "Fishing boats return the crabs to the water after harvesting the claws, giving them a chance to grow them back [1]."
+   ],
+   [
+    "Can you bring your own fish to be cooked?",
+    "Yes, if you have spent the day fishing, you can find a restaurant that will cook up your catch for dinner [1]."
+   ],
+   [
+    "What is a specialty at Safe Harbor Marina?",
+    "The house specialty is the Killer Hogfish Sandwich, with hogfish, Swiss cheese, onions, and mushrooms piled on Cuban bread [1]."
+   ],
+   [
+    "Where is Square Grouper located?",
+    "It is located at mile marker 22.5 on Cudjoe Key [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.atlasobscura.com/articles/sustainably-eating-your-way-across-the-lower-keys",
+    "status": 200,
+    "title": "Sustainably Eating Your Way Across Florida’s Lower Keys",
+    "domain": "atlasobscura.com"
+   }
+  ],
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T20:22:00Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/sustainably-eating-your-way-across-florida-s-low.mp3",
+  "image": {
+   "src": "img/sustainably-eating-your-way-across-florida-s-low.jpg",
+   "credit": "Atlas Obscura",
+   "license": "© Atlas Obscura, shown with credit",
+   "page": "https://www.atlasobscura.com/articles/sustainably-eating-your-way-across-the-lower-keys",
+   "from_url": "https://img.atlasobscura.com/F2M2VV4cjM9zT-XFvbCzMpKz1ghpSSVyYzOtW7dtWoc/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy85N2IwZGVlNC1k/ZTEyLTRmMWQtYTlm/YS0yZGY5ZTBkMTc5/NDZlZWNkMTU3ODBi/MmNkMmZmNmFfVkZL/LVNxdWFyZS1Hcm91/cGVyLTAyLmpwZw.jpg"
+  }
+ },
+ {
+  "id": "discover-the-top-scoring-tech-products-tested-by",
+  "cat": "ai",
+  "tags": [
+   "business",
+   "money",
+   "negotiation"
+  ],
+  "title": "Discover the top-scoring tech products tested by experts in 2026",
+  "snippet": "Expert testers have put hundreds of tech products through their paces. Discover top-scoring laptops, phones, and budget-friendly alternatives.",
+  "bullets": [
+   "Experts tested hundreds of products including smartphones, laptops, and party speakers [1].",
+   "Highlights include headphones lasting almost 86 hours on a single charge and a printer costing as little as £1 a year in ink [1].",
+   "Great Value alternatives offer high performance at a fraction of the price [1]."
+  ],
+  "report": [
+   {
+    "h": "Top tech tested",
+    "t": "Experts evaluated hundreds of products this year to find the highest-scoring items [1]. The results feature powerful laptops, premium smartwatches, and impressive smartphones [1]."
+   },
+   {
+    "h": "Value alternatives",
+    "t": "Great Value picks give major brands a run for their money at a fraction of the price [1]. Buyers willing to skip minor features can secure high-performing tech for less [1]."
+   },
+   {
+    "h": "Standout discoveries",
+    "t": "Standouts include a lightweight 1.2kg laptop and a printer costing just £1 a year in ink for 30 pages a month [1]. An action camera even survived four hours in a freezer [1]."
+   }
+  ],
+  "why": "Knowing which tech delivers high performance without top-tier prices helps you run your business efficiently and negotiate better deals on equipment.",
+  "tryit": "Review the Which? site to compare high-scoring gadgets and find Great Value alternatives for your next hardware upgrade.",
+  "qa": [
+   [
+    "How long did the top smartphone battery last?",
+    "The top-scoring smartphone lasted more than 51 hours in battery tests with the screen dimmed [1]."
+   ],
+   [
+    "How much does the top printer cost in ink?",
+    "Based on printing 30 pages a month, experts calculated you would spend just £1 a year on ink [1]."
+   ],
+   [
+    "How much does the lightweight laptop weigh?",
+    "The highest-scoring laptop of 2026 weighs just 1.2kg [1]."
+   ],
+   [
+    "When were these reviews published?",
+    "The reviews were first published in 2026 and live on which.co.uk on 14 December 2026 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/the-best-tech-products-of-2026-aPlPE6u2sjlk",
+    "status": 200,
+    "title": "The best tech products of 2026 - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T15:38:56Z",
+  "addedAt": "2026-12-16T10:44:45Z",
+  "audio": "audio/discover-the-top-scoring-tech-products-tested-by.mp3",
+  "image": {
+   "src": "img/discover-the-top-scoring-tech-products-tested-by.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/the-best-tech-products-of-2026-aPlPE6u2sjlk",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/7d38b5ec72e9-top-scoring-tech-tvlead.jpg"
+  }
+ },
+ {
   "id": "apple-delays-two-major-audio-intelligence-smartw",
   "cat": "ai",
   "tags": [
@@ -7122,989 +7815,6 @@
    "license": "© Scientific American, shown with credit",
    "page": "https://www.scientificamerican.com/article/math-puzzle-herding-cats/",
    "from_url": "https://static.scientificamerican.com/dam/m/3120f8540987c47a/original/cat-on-lattice-fence.jpg?m=1741722864.992&w=1200"
-  }
- },
- {
-  "id": "boost-focus-and-cut-burnout-by-removing-one-drai",
-  "cat": "adhd",
-  "tags": [
-   "adhd",
-   "focus",
-   "business",
-   "productivity",
-   "psychology"
-  ],
-  "title": "Boost Focus and Cut Burnout by Removing One Draining Task Today",
-  "snippet": "Discover why subtraction beats addition for focus. A simple fix to reduce cognitive overload and reclaim mental energy.",
-  "bullets": [
-   "A 2021 study published in Nature found that people systematically overlook changes that involve subtraction [1].",
-   "Sophie Leroy's research shows that task switching leaves attention residue that drains mental capacity [1].",
-   "Gloria Mark found that people compensate for interruptions by working faster but experience much higher stress [1]."
-  ],
-  "report": [
-   {
-    "h": "The Power of Subtraction",
-    "t": "When trying to improve something, people tend to add new steps instead of removing old ones [1]. This human bias makes organizations complex and drains mental energy [1]."
-   },
-   {
-    "h": "Recognizing Attention Residue",
-    "t": "Switching between unnecessary tasks leaves mental residue that affects your ability to focus on what comes next [1]. The true cost of a bad task is the mental bandwidth it consumes [1]."
-   },
-   {
-    "h": "Signals of Friction",
-    "t": "Watch out for routine work feeling heavier or people spending more time communicating about work than doing it [1]. Unnecessary workflows often survive simply because they have become habits [1]."
-   }
-  ],
-  "why": "This matters because protecting your attention and reducing unnecessary friction directly helps manage ADHD overload and prevents burnout in your work.",
-  "tryit": "Ask your team or yourself today: If we stopped doing this recurring task tomorrow, what would actually break? [1]",
-  "qa": [
-   [
-    "What did the 2021 study in Nature discover?",
-    "It found that when people try to improve something, they systematically overlook changes that involve subtraction [1]."
-   ],
-   [
-    "What is attention residue?",
-    "It is when part of your attention remains focused on a previous task after switching, affecting your performance on the next one [1]."
-   ],
-   [
-    "What question can you ask to find tasks to eliminate?",
-    "You can ask what would actually break if you stopped doing a task tomorrow [1]."
-   ],
-   [
-    "Why do draining workflows usually survive?",
-    "They survive simply because they have become familiar habits [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.entrepreneur.com/leadership/v2-the-power-of-removing-one-task/505621",
-    "status": 200,
-    "title": "V2: The Power of Removing One Task",
-    "domain": "entrepreneur.com"
-   }
-  ],
-  "date": "2026-12-02",
-  "publishedAt": "2026-12-02T00:00:00Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/boost-focus-and-cut-burnout-by-removing-one-drai.mp3",
-  "image": {
-   "src": "img/boost-focus-and-cut-burnout-by-removing-one-drai.jpg",
-   "credit": "Entrepreneur",
-   "license": "© Entrepreneur, shown with credit",
-   "page": "https://www.entrepreneur.com/leadership/v2-the-power-of-removing-one-task/505621",
-   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/leaders-who-eliminate-process-1126_g1487035695.jpg"
-  }
- },
- {
-  "id": "england-becomes-first-to-launch-national-liquid",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "cancer",
-   "nhs",
-   "uk",
-   "medicine"
-  ],
-  "title": "England Becomes First to Launch National Liquid Biopsies",
-  "snippet": "NHS England has introduced a world-first national genomic blood test program to help identify mystery cancers of unknown primary. These less invasive liquid biopsies analyze tumor DNA fragments in the bloodstream to guide targeted treatments more quickly.",
-  "bullets": [
-   "NHS England is the first health care system to introduce these genomic blood tests nationally for cancers of unknown primary [1].",
-   "The liquid biopsy works by analyzing tiny fragments of tumor DNA circulating in the bloodstream [1].",
-   "A recent study found that liquid biopsies successfully diagnosed primary cancers 93 percent of the time [1]."
-  ],
-  "report": [
-   {
-    "h": "New National Blood Tests",
-    "t": "NHS England is rolling out a genomic blood test to identify mystery cancers known as cancers of unknown primary [1]. This world-first program gives clinicians a way to pinpoint where a disease started when traditional tissue biopsies fall short [1]."
-   },
-   {
-    "h": "How Liquid Biopsies Work",
-    "t": "Instead of removing a physical tissue sample, the test analyzes tiny fragments of tumor DNA called ctDNA circulating in the bloodstream [1]. Mutation patterns in these genetic bits help doctors match patients to more effective targeted therapies [1]."
-   },
-   {
-    "h": "Proven Accuracy Rates",
-    "t": "A study published in the journal Nature found that liquid biopsies diagnosed primary cancers 93 percent of the time, compared to 61 percent for tissue-based profiling [1]. Blood-based testing also improved patient survival compared to traditional methods [1]."
-   }
-  ],
-  "why": "Understanding advancements in NHS health diagnostics helps you stay informed on modern medical breakthroughs available in the UK.",
-  "tryit": "Talk to a GP or healthcare professional if you have questions about cancer screenings or NHS diagnostic services available to you.",
-  "qa": [
-   [
-    "What are cancers of unknown primary?",
-    "They are cancers that have metastasized, but doctors cannot identify where the disease originally started [1]."
-   ],
-   [
-    "How does the liquid biopsy work?",
-    "It analyzes tiny fragments of tumor DNA circulating in the bloodstream called ctDNA [1]."
-   ],
-   [
-    "How often did the liquid biopsy successfully diagnose primary cancers in the study?",
-    "It successfully diagnosed primary cancers 93 percent of the time [1]."
-   ],
-   [
-    "When did NHS England add ctDNA tests for these cancers to its directory?",
-    "NHS England added them to its genomic test directory in July [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
-    "status": 200,
-    "title": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T19:34:56Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/england-becomes-first-to-launch-national-liquid.mp3",
-  "image": {
-   "src": "img/england-becomes-first-to-launch-national-liquid.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/TGRiRsjJyUSyTuzjJNLYCVBaA-0=/fit-in/1600x0/filters:focal(2750x2069:2751x2070)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d3/09/d309238e-e774-42d1-bc87-749e0aef2c29/liquid-biopsy.jpg"
-  }
- },
- {
-  "id": "surprising-real-meanings-behind-twenty-famous-so",
-  "cat": "news",
-  "tags": [
-   "music",
-   "history",
-   "science"
-  ],
-  "title": "Surprising Real Meanings Behind Twenty Famous Songs You Thought You Knew",
-  "snippet": "Many beloved pop and rock hits hide deeply personal or dark backstories beneath their catchy rhythms. From stalker inspirations to grief, these tracks carry meanings listeners rarely notice.",
-  "bullets": [
-   "The Police hit Every Breath You Take is about stalking and surveillance rather than romance [1].",
-   "Metallica wrote Master of Puppets as a warning about how drugs take control of a user's life [1].",
-   "Bonnie Tyler's epic Total Eclipse of the Heart was originally written about vampires for a musical [1]."
-  ],
-  "report": [
-   {
-    "h": "Hidden Dark Origins",
-    "t": "Songs that sound like romantic ballads or upbeat pop tunes often mask stark real-world inspirations. Sting wrote Every Breath You Take during his separation, describing it as nasty and focused on ownership [1]."
-   },
-   {
-    "h": "Personal Grief and Struggle",
-    "t": "Artists frequently channel intense personal trauma into their biggest hits. AC/DC recorded Back in Black following the death of their frontman Bon Scott, while Eric Clapton wrote Tears in Heaven after a family tragedy [1]."
-   },
-   {
-    "h": "Unusual Historical Inspirations",
-    "t": "Some tracks draw from specific historical events or strange cultural artifacts. The Boomtown Rats penned I Don't Like Mondays after hearing about a school shooting in San Diego [1]."
-   }
-  ],
-  "why": "Understanding the true stories behind famous creative works offers a fascinating look into how artists process complex human experiences.",
-  "tryit": "Listen to one of these classic tracks today while reading its lyric sheet to spot the hidden references you might have missed.",
-  "qa": [
-   [
-    "What inspired the song Every Breath You Take?",
-    "It was inspired by Sting's separation from his first wife and deals with jealousy and surveillance [1]."
-   ],
-   [
-    "Why did AC/DC record Back in Black?",
-    "They recorded it in the aftermath of the death of their original frontman Bon Scott [1]."
-   ],
-   [
-    "What was Total Eclipse of the Heart originally about?",
-    "The writer Jim Steinman originally wrote the song about vampires for a musical adaptation of Nosferatu [1]."
-   ],
-   [
-    "What event inspired American Pie?",
-    "It refers to the plane crash on February 3, 1959, that killed Buddy Holly, Ritchie Valens, and the Big Bopper [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.mentalfloss.com/entertainment/music/famous-songs-disturbing-meanings",
-    "status": 200,
-    "title": "20 Famous Songs With Disturbing Meanings Youâve Never Noticed",
-    "domain": "mentalfloss.com"
-   }
-  ],
-  "date": "2026-12-02",
-  "publishedAt": "2026-12-02T01:00:00Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/surprising-real-meanings-behind-twenty-famous-so.mp3",
-  "image": {
-   "src": "img/surprising-real-meanings-behind-twenty-famous-so.jpg",
-   "credit": "Mental Floss",
-   "license": "© Mental Floss, shown with credit",
-   "page": "https://www.mentalfloss.com/entertainment/music/famous-songs-disturbing-meanings",
-   "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_55,w_3000,h_1687/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m8sv6vvk8s4855xrvp.jpg"
-  }
- },
- {
-  "id": "why-the-person-who-built-your-business-job-might",
-  "cat": "money",
-  "tags": [
-   "business",
-   "negotiation",
-   "money",
-   "adhd",
-   "focus"
-  ],
-  "title": "Why the person who built your business job might not scale it",
-  "snippet": "As a company grows, early employees often struggle with complex new roles. Before making changes, evaluate if the position has outgrown its original design [1].",
-  "bullets": [
-   "Small businesses often build jobs around people instead of what the business actually needs [1].",
-   "The author sorts staff into Architects, Builders, and Contributors to help businesses scale [1].",
-   "Before replacing an employee, leaders must check if they provided proper training, coaching, and tools [1]."
-  ],
-  "report": [
-   {
-    "h": "Evaluate the Position First",
-    "t": "Informal processes that worked with five employees become confusing when a company grows [1]. Before evaluating the person, ask what outcomes the business needs from the role today [1]."
-   },
-   {
-    "h": "Three Types of Contributors",
-    "t": "Instead of A, B, and C players, the author uses Architects, Builders, and Contributors [1]. Architects set direction, Builders create systems, and Contributors provide detail-oriented work [1]."
-   },
-   {
-    "h": "Develop Before You Replace",
-    "t": "Promoting someone without leadership training is irresponsible, so leaders must first offer coaching and resources [1]. You must separate a skills gap from a willingness gap before making staffing decisions [1]."
-   }
-  ],
-  "why": "This helps when you are planning to buy or scale a small business and need to manage team transitions with clarity and self-compassion.",
-  "tryit": "Ask yourself what exact outcomes your current business or project needs today, separate from who is currently doing the work [1].",
-  "qa": [
-   [
-    "What are Architects, Builders, and Contributors?",
-    "They are categories describing how people contribute to a company rather than what they are worth [1]."
-   ],
-   [
-    "What should you check before deciding an employee cannot grow?",
-    "Ask whether you gave them the resources, training, coaching, and tools they need to succeed [1]."
-   ],
-   [
-    "Why do informal processes fail as a company grows?",
-    "They become confusing when a person who once managed everything independently now needs to coordinate people across departments [1]."
-   ],
-   [
-    "What three things should you examine before your next staffing decision?",
-    "Examine the role, the person, and yourself [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.entrepreneur.com/building-a-business/the-person-who-built-the-job-may-not-be-the-one-who-can-scale-it-ask-these-3-questions-first",
-    "status": 200,
-    "title": "The Person Who Built the Job May Not Be the One Who Can Scale It. Ask These 3 Questions First.",
-    "domain": "entrepreneur.com"
-   }
-  ],
-  "date": "2026-12-02",
-  "publishedAt": "2026-12-02T03:00:00Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/why-the-person-who-built-your-business-job-might.mp3",
-  "image": {
-   "src": "img/why-the-person-who-built-your-business-job-might.jpg",
-   "credit": "Entrepreneur",
-   "license": "© Entrepreneur, shown with credit",
-   "page": "https://www.entrepreneur.com/building-a-business/the-person-who-built-the-job-may-not-be-the-one-who-can-scale-it-ask-these-3-questions-first",
-   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/person-who-built-job-not-one-who-scales-it-1226-g-2163496861.jpg"
-  }
- },
- {
-  "id": "mit-lecture-explores-the-ethics-and-future-of-ai",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "science",
-   "psychology"
-  ],
-  "title": "MIT Lecture Explores the Ethics and Future of AI Toys",
-  "snippet": "Experts gathered at MIT to discuss the rise of AI-enabled toys, examining how interactive technology shapes childhood, connection, and human development [1].",
-  "bullets": [
-   "The Arthur Miller Lecture on Science and Ethics focused on artificial intelligence capabilities in children's toys [1].",
-   "Physical AI and humanoid robotics investment rose from under $4 billion between 2010 and 2020 to $4.9 billion in 2020 alone [1].",
-   "Panelists debated the need for guardrails, incentives, and thoughtful boundaries around AI companions for young people [1]."
-  ],
-  "report": [
-   {
-    "h": "AI in Children's Toys",
-    "t": "Recent advances allow new toys to respond to a child's voice, touch, and gestures while learning through interactions over time [1]. Panelists at the MIT Welcome Center discussed how these capabilities go far beyond older devices like Furbies [1]."
-   },
-   {
-    "h": "Investment and Misalignment",
-    "t": "An AI optimist noted that physical AI investments jumped to $4.9 billion in 2020 following a slower decade [1]. However, speakers warned that builder incentives and capital are often misaligned with true human needs [1]."
-   },
-   {
-    "h": "Guardrails and Debate",
-    "t": "Researchers debated the use of first-person language in chatbots and whether devices should say expressions like I love you [1]. Others highlighted how digital tools can support neurodivergent youth and foster community connection [1]."
-   }
-  ],
-  "why": "Understanding how interactive AI is built helps you navigate agent design, consumer trends, and human-computer boundaries.",
-  "tryit": "Review your family or household tech boundaries today and decide intentionally which tools serve your focus and values.",
-  "qa": [
-   [
-    "Where was the lecture held?",
-    "It was held in the MIT Welcome Center [1]."
-   ],
-   [
-    "What financial figure was cited for physical AI in 2020?",
-    "Investment reached $4.9 billion in 2020 [1]."
-   ],
-   [
-    "Who moderated the panel discussion?",
-    "Eden Medina, professor and head of MIT's Program in Science, Technology, and Society, moderated the event [1]."
-   ],
-   [
-    "What did Ito note about age-based total bans?",
-    "She noted they are problematic because kids do not magically become good internet citizens at 13 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-    "status": 200,
-    "title": "Children, AI, and chatbots",
-    "domain": "news.mit.edu"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T22:00:00Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/mit-lecture-explores-the-ethics-and-future-of-ai.mp3",
-  "image": {
-   "src": "img/mit-lecture-explores-the-ethics-and-future-of-ai.jpg",
-   "credit": "MIT News",
-   "license": "© MIT News, shown with credit",
-   "page": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-   "from_url": "https://news.mit.edu/sites/default/files/images/202611/mit-shass-ArthurMillerPanel.jpg"
-  }
- },
- {
-  "id": "use-anthropic-s-new-claude-app-directly-on-your",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business"
-  ],
-  "title": "Use Anthropic's new Claude app directly on your Apple Watch",
-  "snippet": "Anthropic has released a dedicated Claude app for Apple Watch, letting you talk to the chatbot directly from your wrist.",
-  "bullets": [
-   "Anthropic launched a new dedicated Claude app for Apple Watch that lets users talk to the chatbot [1].",
-   "The app is available for all plans, including the free tier [1].",
-   "Users can adjust settings such as model speed, model make, language, and voice [1]."
-  ],
-  "report": [
-   {
-    "h": "New Watch App",
-    "t": "Anthropic has launched a new dedicated Claude app for Apple Watch [1]. It allows users to communicate with the chatbot by simply talking to their device [1]."
-   },
-   {
-    "h": "Settings And Access",
-    "t": "Users can adjust settings including the speed and make of the model, language, and voice [1]. The watch screen shows whether Claude is listening, thinking, or talking, and can access reminders, location, and calendar data [1]."
-   },
-   {
-    "h": "Requirements",
-    "t": "You need a watch running watchOS 26 and a paired iPhone with the latest version of Claude [1]. Anthropic notes the app is available for all plans, including the free tier [1]."
-   }
-  ],
-  "why": "This tool lets you capture ideas and run tasks hands-free using voice prompts on your wrist.",
-  "tryit": "Check your watch settings to install the latest Claude app update and test a simple voice prompt today.",
-  "qa": [
-   [
-    "What device is the new Claude app for?",
-    "It is a new dedicated app for the Apple Watch [1]."
-   ],
-   [
-    "Is the app free to use?",
-    "Yes, Claude for Apple Watch is available for all plans, including the free tier [1]."
-   ],
-   [
-    "What software version does the watch need?",
-    "Users will need a watch that runs watchOS 26 [1]."
-   ],
-   [
-    "What data can the app access?",
-    "The chatbot is given access to the user's reminders, location, and calendar [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "status": 200,
-    "title": "You can now use Claude by talking to your Apple Watch | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T23:25:16Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/use-anthropic-s-new-claude-app-directly-on-your.mp3",
-  "image": {
-   "src": "img/use-anthropic-s-new-claude-app-directly-on-your.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
-  }
- },
- {
-  "id": "teenager-s-1885-maritime-diary-reveals-dramatic",
-  "cat": "news",
-  "tags": [
-   "history",
-   "travel",
-   "books",
-   "science"
-  ],
-  "title": "Teenager's 1885 Maritime Diary Reveals Dramatic Indian Ocean Rescue Story",
-  "snippet": "A newly transcribed 19th-century diary by an English sailor details the dramatic rescue of three pearl divers stranded in the Indian Ocean. The handwritten volume captures life at sea, maritime calculations, and a fascinating piece of maritime history.",
-  "bullets": [
-   "An English sailor named Colin Nicholson kept a detailed diary of his maritime travels between 1880 and 1885 [1].",
-   "The manuscript records the 1885 rescue of three pearl divers who had fled an exploitative employer and spent 40 days running before the wind [1].",
-   "The leatherbound volume is on offer from Arch Books in London for 1,750 pounds [1]."
-  ],
-  "report": [
-   {
-    "h": "Teenage Sailor's Diary",
-    "t": "Between 1880 and 1885, a young English apprentice named Colin Nicholson recorded his voyages across the globe [1]. His handwritten leatherbound journal captures routine days, gales, wildlife, and navigation calculations [1]."
-   },
-   {
-    "h": "The Indian Ocean Rescue",
-    "t": "The most striking entry details the 1885 rescue of three men who escaped an abusive pearling employer [1]. After fleeing North West Cape, the trio spent 40 days at sea without food before being picked up by the crew [1]."
-   },
-   {
-    "h": "Historical Artifact For Sale",
-    "t": "The manuscript was recently transcribed in full for the first time [1]. It is currently on offer from a London-based antiquarian bookseller for 1,750 pounds [1]."
-   }
-  ],
-  "why": "It is a fascinating glimpse into forgotten maritime histories and the tangible paper trails left by ordinary people in past centuries.",
-  "tryit": "Visit Arch Books online or search museum archives to explore historical primary sources and handwritten journals from the 19th century.",
-  "qa": [
-   [
-    "Who wrote the diary?",
-    "An English sailor named Colin Nicholson wrote the diary starting when he was a teenager [1]."
-   ],
-   [
-    "How much does the diary cost?",
-    "The leatherbound volume is on offer for 1,750 pounds [1]."
-   ],
-   [
-    "Where did the rescued men come from?",
-    "The men had escaped a pearling employer off the coast of Australia's North West Cape [1]."
-   ],
-   [
-    "What did the rescued men eat while stranded?",
-    "To stave off hunger during their ordeal, the trio chewed on boot leather [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/",
-    "status": 200,
-    "title": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T19:09:18Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/teenager-s-1885-maritime-diary-reveals-dramatic.mp3",
-  "image": {
-   "src": "img/teenager-s-1885-maritime-diary-reveals-dramatic.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/NuExjiZUWd8nM6Snw2nO5a0kK8c=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e3/3c/e33cf9de-a7fd-4209-9815-beddc1d2fc24/sailor-diary.png"
-  }
- },
- {
-  "id": "uk-prime-minister-andy-burnham-confident-on-endi",
-  "cat": "health",
-  "tags": [
-   "health",
-   "uk",
-   "hiv",
-   "aids",
-   "politics"
-  ],
-  "title": "UK Prime Minister Andy Burnham Confident on Ending HIV Transmission by 2030",
-  "snippet": "Prime Minister Andy Burnham shares absolute confidence that new UK HIV transmissions can be stopped by 2030, backed by millions in funding and expanded A&E testing.",
-  "bullets": [
-   "Prime Minister Andy Burnham has shared absolute confidence that new HIV transmissions in the UK can be stopped by 2030 [1].",
-   "Data from 2024 to 2025 showed new HIV diagnoses in England fell by 25% [1].",
-   "The government has committed £170million to expand testing and bring people back into treatment [1]."
-  ],
-  "report": [
-   {
-    "h": "National HIV Goal",
-    "t": "Prime Minister Andy Burnham is confident that new HIV transmissions in the UK can be ended by 2030 [1]. This follows successful regional efforts in Greater Manchester where routine A&E testing was introduced [1]."
-   },
-   {
-    "h": "Funding and Testing",
-    "t": "The government has committed £170million to expand testing, bring people back into care, and fight discrimination [1]. The NHS has already delivered 20million blood-borne virus tests [1]."
-   },
-   {
-    "h": "Conversion Practices Ban",
-    "t": "Burnham also pledged to deliver a robust, trans-inclusive ban on conversion practices that stands the test of time [1]."
-   }
-  ],
-  "why": "This matters as part of men's health and sexual wellbeing provision across the UK, tracking major public health targets and NHS testing availability.",
-  "tryit": "Speak to a local sexual health clinic or GP to ensure your routine HIV screening and preventative care are up to date.",
-  "qa": [
-   [
-    "When is the goal to end new UK HIV transmissions?",
-    "The goal is set for 2030 [1]."
-   ],
-   [
-    "How much funding has been committed for testing and care?",
-    "The government has committed £170million [1]."
-   ],
-   [
-    "How many blood-borne virus tests has the NHS delivered?",
-    "The NHS has delivered 20million tests [1]."
-   ],
-   [
-    "What was the drop in new diagnoses in England from 2024 to 2025?",
-    "New diagnoses fell by 25% [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.thepinknews.com/2026/12/01/andy-burnham-end-hiv-transmission-uk-2030/",
-    "status": 200,
-    "title": "Andy Burnham 'confident we can end HIV transmission in UK' by 2030",
-    "domain": "thepinknews.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T15:24:40Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/uk-prime-minister-andy-burnham-confident-on-endi.mp3",
-  "image": {
-   "src": "img/uk-prime-minister-andy-burnham-confident-on-endi.jpg",
-   "credit": "PinkNews",
-   "license": "© PinkNews, shown with credit",
-   "page": "https://www.thepinknews.com/2026/12/01/andy-burnham-end-hiv-transmission-uk-2030/",
-   "from_url": "https://www.thepinknews.com/wp-content/uploads/2026/12/andy-burnham.jpg"
-  }
- },
- {
-  "id": "scientists-hook-rare-yellow-fish-with-one-in-a-m",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "animals",
-   "news"
-  ],
-  "title": "Scientists Hook Rare Yellow Fish with One-in-a-Million Pigmentation Mutation",
-  "snippet": "US Fish and Wildlife Service biologists on Lake Ontario caught a native burbot with vibrant yellow pigmentation caused by xanthochromism.",
-  "bullets": [
-   "Biologists on Lake Ontario hooked a native burbot with a vibrant yellow pigmentation [1].",
-   "This coloration is caused by xanthochromism, which is one of the rarest skin pigment mutations in the animal kingdom [1].",
-   "A genetic mutation suppresses normal melanin pigmentation, allowing the yellow-orange color to dominate [1]."
-  ],
-  "report": [
-   {
-    "h": "Rare Yellow Catch",
-    "t": "Scientists working on Lake Ontario hooked a native burbot that displayed a vibrant yellow pigmentation. US Fish and Wildlife Service biologists described the catch as one-in-a-million [1]."
-   },
-   {
-    "h": "The Pigment Mutation",
-    "t": "The fish had xanthochromism, which is one of the rarest skin pigment mutations in the animal kingdom. A genetic mutation suppresses melanin and allows yellow-orange coloration to dominate [1]."
-   },
-   {
-    "h": "Health and Research",
-    "t": "The burbot was caught during a routine invasive species check off New York's Oswego Harbor. The rare fish may provide valuable insight into the health of the species populations throughout the basin [1]."
-   }
-  ],
-  "why": "It is a fascinating look at rare natural mutations and how unexpected wildlife discoveries help scientists better understand aquatic ecosystems.",
-  "tryit": "Read the Smithsonian Magazine coverage or check the US Fish and Wildlife Service announcement online to learn more about rare animal pigmentation mutations.",
-  "qa": [
-   [
-    "What kind of fish was caught?",
-    "It was a burbot, which is a North American fish that lives in the Great Lakes [1]."
-   ],
-   [
-    "What mutation did the fish have?",
-    "It had xanthochromism, which is one of the rarest skin pigment mutations in the animal kingdom [1]."
-   ],
-   [
-    "Where was the fish caught?",
-    "It was caught during a routine invasive species check off New York's Oswego Harbor, on Lake Ontario [1]."
-   ],
-   [
-    "What is an even rarer color mutation mentioned?",
-    "A ghost lobster named Caspar has a blue/white coloration believed to occur in one out of every 100 million lobsters [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
-    "status": 200,
-    "title": "'One in a Million' Yellow Fish with Mutated Pigmentation Caught by Scientists",
-    "domain": "goodnewsnetwork.org"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T12:30:43Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/scientists-hook-rare-yellow-fish-with-one-in-a-m.mp3",
-  "image": {
-   "src": "img/scientists-hook-rare-yellow-fish-with-one-in-a-m.jpg",
-   "credit": "Good News Network",
-   "license": "© Good News Network, shown with credit",
-   "page": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
-   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-FWS.jpg"
-  }
- },
- {
-  "id": "nhs-policy-change-will-prioritise-children-for-h",
-  "cat": "health",
-  "tags": [
-   "health",
-   "nhs",
-   "transplant",
-   "heart"
-  ],
-  "title": "NHS Policy Change Will Prioritise Children for Heart Transplants",
-  "snippet": "A new NHS policy update means young heart patients will often be placed at the top of the waiting list, increasing child heart transplants by a third. The shift addresses a previous system where children were placed behind adults in the queue.",
-  "bullets": [
-   "Children will now often be at the top of the waiting list under the new NHS Blood and Transplant policy [1].",
-   "The change is expected to increase child heart transplants by a third, leading to around nine extra children receiving a transplant annually [1].",
-   "Under the old system, urgent children waited on average 210 days for a new heart, which was five times longer than an urgent adult [1]."
-  ],
-  "report": [
-   {
-    "h": "NHS Policy Shift",
-    "t": "NHS Blood and Transplant announced a change that places young heart patients at the top of the waiting list [1]. Under the old system, children were placed behind adults when an organ became available from a deceased donor aged 16 or older [1]."
-   },
-   {
-    "h": "Addressing Past Delays",
-    "t": "Urgent children previously waited on average 210 days for a new heart, which was five times longer than an urgent adult [1]. The updated rules mean super-urgent children and adults are placed on an equal footing, and urgent children are prioritised over urgent adults [1]."
-   },
-   {
-    "h": "Impact on Families",
-    "t": "Experts believe the policy adjustment will increase child heart transplants by a third and lead to around nine extra children receiving a transplant each year [1]. Families of children waiting for operations express renewed hope following the long-awaited reform [1]."
-   }
-  ],
-  "why": "It is important to understand how healthcare policies change over time and impact waiting lists for critical treatments.",
-  "tryit": "Check the NHS Blood and Transplant website to learn more about organ donation rules and register your own donor preferences.",
-  "qa": [
-   [
-    "How many extra children will receive a transplant annually?",
-    "Around nine extra children will receive a transplant each year under the new policy [1]."
-   ],
-   [
-    "How long did urgent children wait on average previously?",
-    "Urgent children waited on average 210 days for a new heart [1]."
-   ],
-   [
-    "What proportion of children waiting for a heart died before receiving one?",
-    "Nearly a third of children waiting for a heart died before receiving one [1]."
-   ],
-   [
-    "How many child heart transplants used an organ from an overseas donor last year?",
-    "Eight of the 27 child heart transplants that took place in the UK last year used an organ from an overseas donor [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
-    "status": 200,
-    "title": "Children prioritised for new hearts after NHS transplant policy criticised",
-    "domain": "bbc.co.uk"
-   }
-  ],
-  "date": "2026-12-02",
-  "publishedAt": "2026-12-02T06:02:03Z",
-  "addedAt": "2026-12-02T10:38:56Z",
-  "audio": "audio/nhs-policy-change-will-prioritise-children-for-h.mp3",
-  "image": {
-   "src": "img/nhs-policy-change-will-prioritise-children-for-h.jpg",
-   "credit": "BBC News",
-   "license": "© BBC News, shown with credit",
-   "page": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
-   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cbb/live/b8bc5070-eda2-11f1-b42b-bf3e2a1d8570.jpg"
-  }
- },
- {
-  "id": "how-one-man-reversed-prediabetes-through-diet-wa",
-  "cat": "health",
-  "tags": [
-   "health",
-   "fitness",
-   "longevity",
-   "weight",
-   "science"
-  ],
-  "title": "How One Man Reversed Prediabetes Through Diet, Walking, and Local Health Support",
-  "snippet": "Motivated by family history, a sixty-year-old man reversed his prediabetes by losing over two stone, walking ten thousand daily steps, and using a local health trust prevention programme [1].",
-  "bullets": [
-   "Dino Karmiotis reversed his prediabetes after watching his father and grandfather suffer from diabetes-related complications [1].",
-   "He lost over two stone in weight, walks at least ten thousand steps every day, and visits the gym a couple of times a week [1].",
-   "Medical studies have directly linked obesity to a higher chance of developing type 2 diabetes [1]."
-  ],
-  "report": [
-   {
-    "h": "Personal Motivation",
-    "t": "At sixty years old, Dino Karmiotis faced high cholesterol, high blood pressure, and prediabetic blood glucose levels [1]. Prompted by the memory of his father and grandfather, he committed to changing his lifestyle before prediabetes progressed [1]."
-   },
-   {
-    "h": "Practical Changes",
-    "t": "He reduced the amount of sugar in his diet, lost over two stone, and now walks at least ten thousand steps every day [1]. He also attends the gym a couple of times a week and used an online prevention programme for daily motivation [1]."
-   },
-   {
-    "h": "Wider Picture",
-    "t": "Charity data shows around one million pounds is spent every day in Northern Ireland to treat and manage diabetes patients [1]. Experts argue that greater investment in prevention programmes and public awareness can create better health outcomes [1]."
-   }
-  ],
-  "why": "Taking charge of metabolic health, weight management, and daily movement patterns protects your long-term energy, focus, and longevity [1].",
-  "tryit": "Talk to your GP or pharmacist about your metabolic health numbers, and ask if a local health prevention programme or blood glucose check is available to you [1].",
-  "qa": [
-   [
-    "What motivated Dino Karmiotis to change his lifestyle?",
-    "He was motivated by seeing his father and grandfather suffer and die from diabetes-related complications [1]."
-   ],
-   [
-    "What specific routine changes did he make?",
-    "He reduced sugar in his diet, lost over two stone, walked at least ten thousand steps daily, and went to the gym a couple of times a week [1]."
-   ],
-   [
-    "What is the difference between type 1 and type 2 diabetes?",
-    "Type 1 is an autoimmune condition where the body attacks its insulin-producing cells, while type 2 involves the body not using insulin effectively or producing enough [1]."
-   ],
-   [
-    "How many people are estimated to have prediabetes in Northern Ireland?",
-    "Around 88,500 people have been diagnosed with prediabetes, though the true figure is likely higher [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo",
-    "status": 200,
-    "title": "Diabetes: Man who lost dad and grandad to disease reverses prediabetic diagnosis",
-    "domain": "bbc.co.uk"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T11:02:23Z",
-  "addedAt": "2026-12-01T17:17:05Z",
-  "audio": "audio/how-one-man-reversed-prediabetes-through-diet-wa.mp3",
-  "image": {
-   "src": "img/how-one-man-reversed-prediabetes-through-diet-wa.jpg",
-   "credit": "BBC News",
-   "license": "© BBC News, shown with credit",
-   "page": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo",
-   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b276/live/9e50b810-ed76-11f1-99b6-a35a62fa4264.jpg"
-  }
- },
- {
-  "id": "google-updates-publisher-tools-and-expands-favor",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "money",
-   "news"
-  ],
-  "title": "Google updates publisher tools and expands Favorites feature as search shifts",
-  "snippet": "Google is renaming its Preferred Sources feature to Favorites and rolling out new analytics in Search Console. These updates aim to help publishers track clicks from AI features as search habits change.",
-  "bullets": [
-   "Google is renaming its Preferred Sources feature to Favorites and expanding it across Search, Discover, and News [1].",
-   "Publishers can now view clicks and click-through rates from AI features like AI Overviews in their Search Console accounts [1].",
-   "Usage of the feature grew more than sevenfold this year, and users are twice as likely to click a designated source [1]."
-  ],
-  "report": [
-   {
-    "h": "Google expands Favorites feature",
-    "t": "Google is renaming Preferred Sources to Favorites to help users see preferred news outlets more prominently [1]. The update combines these sources with publishers followed in Google Discover across multiple platforms [1]."
-   },
-   {
-    "h": "New search console analytics",
-    "t": "Publishers can now track clicks and click-through rates from AI Search features alongside impressions [1]. Search Console will also offer Query Groups to show broader topics people search when sites appear in results [1]."
-   },
-   {
-    "h": "Traffic shifts in AI era",
-    "t": "The changes follow significant traffic drops for online publishers as AI features answer questions directly on the platform [1]. Axios reported that Google Search traffic to publishers fell 40.2% by October [1]."
-   }
-  ],
-  "why": "Understanding how Google surfaces content through AI features helps you adapt your digital business strategies and traffic tracking.",
-  "tryit": "Log into your Google Search Console account today to check your analytics and explore the new data available for AI Search features.",
-  "qa": [
-   [
-    "What is the new name for Preferred Sources?",
-    "Google renamed the feature Favorites [1]."
-   ],
-   [
-    "What new data is available in Search Console?",
-    "Publishers can now see clicks and click-through rates from AI Search features alongside impressions [1]."
-   ],
-   [
-    "How much did Google Search traffic to publishers fall by October?",
-    "It fell by 40.2% [1]."
-   ],
-   [
-    "What do Query Groups show publishers?",
-    "They show the broader topics people are searching for when sites appear in AI Search results [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "status": 200,
-    "title": "Google expands its tools for publishers as search traffic dries up | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T16:01:24Z",
-  "addedAt": "2026-12-01T17:17:05Z",
-  "audio": "audio/google-updates-publisher-tools-and-expands-favor.mp3",
-  "image": {
-   "src": "img/google-updates-publisher-tools-and-expands-favor.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800"
-  }
- },
- {
-  "id": "nvidia-ceo-jensen-huang-addresses-congress-on-ai",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "economics",
-   "travel"
-  ],
-  "title": "Nvidia CEO Jensen Huang Addresses Congress on AI Leadership and Personal Mistakes",
-  "snippet": "Nvidia CEO Jensen Huang testified before Congress regarding national security concerns, open models, and supply chains. He defended American technology leadership while taking full responsibility for personal mistakes.",
-  "bullets": [
-   "Jensen Huang testified before Congress regarding national security concerns and his relationship with former Megaspeed executive Alice Huang [1].",
-   "Huang stated that he did not believe Alice Huang was a Chinese spy during his interactions with her and never received a defensive intelligence briefing from the US government [1].",
-   "Huang emphasized that open models are important to America's AI leadership and freedom to innovate, helping startups build new businesses [1]."
-  ],
-  "report": [
-   {
-    "h": "Congressional Testimony",
-    "t": "Nvidia CEO Jensen Huang appeared before Capitol Hill lawmakers to answer questions regarding national security, supply-chain resilience, and his relationship with former executive Alice Huang [1]. Huang stated that he never received a defensive intelligence briefing about her from the US government and did not believe she was a spy [1]."
-   },
-   {
-    "h": "AI Infrastructure Strategy",
-    "t": "Huang outlined key principles for American AI leadership, stressing that the world's AI infrastructure must be built on American technology to set global standards [1]. He also advocated for open models to help researchers examine safety, enable startups to build new businesses, and empower established American companies [1]."
-   },
-   {
-    "h": "Personal Accountability",
-    "t": "Addressing the personal turmoil surrounding his return as CEO after being reinstated on November 23rd, Huang took full responsibility for personal mistakes and being unfaithful to his wife [1]. He noted that his actions brought turmoil to the company and that he is working to repair the damage to his family [1]."
-   }
-  ],
-  "why": "Understanding how major tech leaders navigate geopolitical policy debates, open-source AI models, and enterprise leadership offers valuable strategic insights for building and scaling technology businesses.",
-  "tryit": "Review Nvidia's public stance on open models to see how your own AI agent workflows or small business tech stack can leverage open-source developer frameworks.",
-  "qa": [
-   [
-    "When was Jensen Huang reinstated as CEO of Nvidia?",
-    "Nvidia’s board reinstated Huang on November 23rd [1]."
-   ],
-   [
-    "What did Huang say about Alice Huang?",
-    "Huang stated that he did not believe she was a Chinese intelligence asset or a spy during his interactions with her [1]."
-   ],
-   [
-    "Why does Huang support open models?",
-    "He believes open models help researchers examine and improve AI safety, enable startups to build new businesses, and let established American companies reinvent themselves [1]."
-   ],
-   [
-    "Where did Jensen Huang work as a teenager?",
-    "He worked as a busboy and dishwasher at Denny’s in Oregon on weekends [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-    "status": 200,
-    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-    "domain": "theverge.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T15:21:28Z",
-  "addedAt": "2026-12-01T17:17:05Z",
-  "audio": "audio/nvidia-ceo-jensen-huang-addresses-congress-on-ai.mp3",
-  "image": {
-   "src": "img/nvidia-ceo-jensen-huang-addresses-congress-on-ai.jpg",
-   "credit": "The Verge",
-   "license": "© The Verge, shown with credit",
-   "page": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "from_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200"
-  }
- },
- {
-  "id": "why-one-tech-expert-ditched-cloud-password-manag",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "security",
-   "technology"
-  ],
-  "title": "Why one tech expert ditched cloud password managers for a local app",
-  "snippet": "Moving password vaults away from cloud services and onto a local, open-source app called KeePassXC can give you complete control and reduce your risk profile.",
-  "bullets": [
-   "Hacking organizations are exponentially more likely to breach an entire cloud service with thousands of vaults than target a single user [1].",
-   "A local, LAN-based solution ensures your encrypted password vault file does not get transmitted beyond your home network [1].",
-   "Open-source local apps protect you from unexpected service shutdowns or end-of-life announcements from corporate tech providers [1]."
-  ],
-  "report": [
-   {
-    "h": "Becoming a smaller target",
-    "t": "Cloud password managers store thousands of vaults in one place, making them a lucrative single target for hackers [1]. Moving to a local app reduces that risk because hackers are far less likely to spend time breaking into an individual user's vault [1]."
-   },
-   {
-    "h": "Total personal control",
-    "t": "With a LAN-based approach like KeePassXC, you control every aspect of access without your vault leaving your home [1]. The app also includes a vast array of settings and relies on open-source code rather than AI features [1]."
-   },
-   {
-    "h": "Immune to outages and EOL",
-    "t": "Internet service provider outages can lock you out of cloud apps that require third-party server authentication [1]. Local apps also protect you against the sudden discontinuation of services by major corporate providers [1]."
-   }
-  ],
-  "why": "Securing digital assets and business operations with independent local tools gives you absolute control over your critical infrastructure.",
-  "tryit": "Download an open-source, local password manager like KeePassXC to explore housing your encrypted vault file securely on your own local network.",
-  "qa": [
-   [
-    "What local password manager did the author switch to?",
-    "The author switched to a local, open-source option called KeePassXC [1]."
-   ],
-   [
-    "Where does the author house their encrypted vault file?",
-    "The author houses their encrypted vault file on a Samba share and accesses it from any machine within their LAN [1]."
-   ],
-   [
-    "Why are cloud services more appealing to hackers?",
-    "Hackers prefer going after entire organizations with thousands of vaults for a big payout rather than targeting a single user [1]."
-   ],
-   [
-    "Which companies announced the discontinuation of their password managers in 2025?",
-    "Microsoft and Dropbox both announced they were discontinuing their password managers in 2025 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
-    "status": 200,
-    "title": "Why I ditched my cloud-based password manager for a local app: 4 reasons - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-01T16:08:45Z",
-  "addedAt": "2026-12-01T17:17:05Z",
-  "audio": "audio/why-one-tech-expert-ditched-cloud-password-manag.mp3",
-  "image": {
-   "src": "img/why-one-tech-expert-ditched-cloud-password-manag.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/localpm.jpg"
   }
  },
  {
