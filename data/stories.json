@@ -1,5 +1,1403 @@
 [
   {
+    "id": "anthropic-restricts-ai-research-models-sparking",
+    "cat": "ai",
+    "tags": [
+      "ai",
+      "business",
+      "money",
+      "negotiation"
+    ],
+    "title": "Anthropic Restricts AI Research Models, Sparking Debate on Competition and Safety",
+    "snippet": "Anthropic announced new restrictions on how its models can be used for AI research, drawing heavy criticism from tech figures who view the move as anti-competitive rather than safety-focused.",
+    "bullets": [
+      "Anthropic co-founder Sam McCandlish announced that future versions of Opus will block research on pretraining [1].",
+      "An engineer tallied 374 social media responses, with 291 posts against the decision and only eight for it [1].",
+      "Critics such as Epic Games CEO Tim Sweeney argued the decision is not a safety feature [1]."
+    ],
+    "report": [
+      {
+        "h": "New Research Limits",
+        "t": "Anthropic announced restrictions to block research on pretraining in the next version of Opus [1]. Users attempting this work will be offered an older model instead [1]."
+      },
+      {
+        "h": "Safety Versus Competition",
+        "t": "McCandlish stated the limits aim to stop compute multipliers that could accelerate AI development beyond human control [1]. Critics argue these rules are simply anti-competitive moves to preserve an R&D advantage [1]."
+      },
+      {
+        "h": "Industry Backlash",
+        "t": "Prominent figures including Epic Games CEO Tim Sweeney and VC David Sacks strongly criticized the policy [1]. Commentators noted that internal research at Anthropic is not subject to the same external limitations [1]."
+      }
+    ],
+    "why": "Understanding how major AI labs set usage limits helps you navigate platform dependencies and anticipate shifts in developer tools for your own ventures.",
+    "tryit": "Review your current AI tool dependencies and check if model updates could impact your automated workflows.",
+    "qa": [
+      [
+        "What specific research will Anthropic block?",
+        "Anthropic will block research on pretraining, which is the first stage of building large language models [1]."
+      ],
+      [
+        "How did users react to the announcement?",
+        "Response was overwhelmingly negative, with an engineer counting 291 posts against the decision and only eight for it [1]."
+      ],
+      [
+        "What reason did Anthropic give for the blocks?",
+        "Anthropic stated it wants to prevent compute multipliers that could lead to dangerous models or rapid development beyond human control [1]."
+      ],
+      [
+        "Are financial models also blocked?",
+        "No, building financial models or fraud prevention tools should not be blocked [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "status": 200,
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunch",
+        "domain": "techcrunch.com"
+      }
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T20:05:57Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/anthropic-restricts-ai-research-models-sparking.mp3",
+    "image": {
+      "src": "img/anthropic-restricts-ai-research-models-sparking.jpg",
+      "credit": "TechCrunch",
+      "license": "© TechCrunch, shown with credit",
+      "page": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "from_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    }
+  },
+  {
+    "id": "new-ai-phone-bots-let-you-delegate-customer-serv",
+    "cat": "ai",
+    "tags": [
+      "ai",
+      "agents",
+      "business",
+      "money",
+      "negotiation"
+    ],
+    "title": "New AI phone bots let you delegate customer service calls entirely",
+    "snippet": "AI firms now offer bots that make customer service phone calls for you using synthetic voices and live transcriptions. Security company Pindrop tracked over 2.6 million AI-made calls to monitored businesses in the US since July [1].",
+    "bullets": [
+      "Security company Pindrop has tracked over 2.6 million AI-made calls to businesses in the US since July [1].",
+      "Meta announced that its AI agent Muse is now able to make phone calls [1].",
+      "Healthcare firms have seen bot calls grow to 3% for consumer calls and 20% for business-to-business calls [1]."
+    ],
+    "report": [
+      {
+        "h": "AI makes your calls",
+        "t": "New AI tools can dial companies, use synthetic voices, and negotiate on your behalf while you read a live transcript [1]. Millions of automated calls have already been logged by security firm Pindrop in the US [1]."
+      },
+      {
+        "h": "Businesses adapt",
+        "t": "Some firms and banks like Wells Fargo are updating terms to make customers responsible for bot actions, while others route AI calls to specialized queues [1]. The Association of British Insurers warns users to understand the risks before delegating admin tasks [1]."
+      },
+      {
+        "h": "Mixed results",
+        "t": "Testing shows bots can successfully handle casual tasks like checking restaurant menus, but complex requests involving account verification can result in staff hanging up [1]."
+      }
+    ],
+    "why": "As someone building businesses and using AI agents, knowing how customer-facing phone bots operate gives you a practical edge in automation and customer interactions.",
+    "tryit": "Explore using AI browser plugins or tools like ChatGPT extensions to handle simple repetitive customer service queries, while keeping sensitive financial details strictly under your own control.",
+    "qa": [
+      [
+        "How many AI calls has Pindrop tracked?",
+        "Over 2.6 million calls made by AI have been made to monitored businesses in the US since July [1]."
+      ],
+      [
+        "What service was used in the test?",
+        "A service called OsmO working as a plugin through ChatGPT was tested [1]."
+      ],
+      [
+        "What did Meta announce?",
+        "Meta announced that its AI agent Muse is now able to make calls [1]."
+      ],
+      [
+        "How are banks responding?",
+        "US bank Wells Fargo updated its terms to make customers responsible for any activity that bots do [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+        "status": 200,
+        "title": "AI bot phone calls are turning the tables on call centres",
+        "domain": "bbc.co.uk"
+      }
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T00:40:33Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/new-ai-phone-bots-let-you-delegate-customer-serv.mp3",
+    "image": {
+      "src": "img/new-ai-phone-bots-let-you-delegate-customer-serv.jpg",
+      "credit": "BBC News",
+      "license": "© BBC News, shown with credit",
+      "page": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
+    }
+  },
+  {
+    "id": "how-belief-in-personal-effort-boosts-confidence",
+    "cat": "mind",
+    "tags": [
+      "psychology",
+      "mind",
+      "behaviour",
+      "research"
+    ],
+    "title": "How belief in personal effort boosts confidence in future goals",
+    "snippet": "New research shows that believing people can improve their circumstances through effort boosts confidence in handling major life challenges like parenting [1].",
+    "bullets": [
+      "Researchers studied social mobility beliefs, which mean thinking people can improve their social and economic position through personal effort [1].",
+      "Four studies examined how these beliefs influence confidence in managing the challenges of raising children [1].",
+      "The findings suggest that feeling capable of navigating high-stakes tasks links closely to belief in personal agency [1]."
+    ],
+    "report": [
+      {
+        "h": "Belief in effort",
+        "t": "People who believe personal effort can improve socioeconomic circumstances view practical demands as challenges they can overcome rather than total barriers [1]."
+      },
+      {
+        "h": "Confidence matters",
+        "t": "Experimental studies showed that focusing on personal success increased confidence in handling complex responsibilities and future intentions [1]."
+      },
+      {
+        "h": "Wider context",
+        "t": "The research highlights how internal confidence and perceived agency directly shape how individuals approach major life decisions [1]."
+      }
+    ],
+    "why": "Understanding how your internal beliefs about agency and personal effort influence your confidence can help you approach high-stakes personal or business goals with a clearer mindset.",
+    "tryit": "Notice one area where doubt creeps into a current goal, and write down two specific steps you can take through personal effort to handle it today.",
+    "qa": [
+      [
+        "What is social mobility belief?",
+        "It refers to the extent to which individuals think people can improve their social and economic position through personal effort [1]."
+      ],
+      [
+        "What is fertility efficacy?",
+        "It refers to an individual’s confidence in their ability to fulfill the responsibilities and manage the challenges associated with raising children [1]."
+      ],
+      [
+        "Who led the research studies?",
+        "The research was led by Changlin Liu at Renmin University of China [1]."
+      ],
+      [
+        "What did the fourth study involve?",
+        "It involved another 260 childless adults pre-selected for having either high or low confidence in their parenting capabilities [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.psypost.org/how-faith-in-upward-mobility-makes-childless-adults-more-confident-about-becoming-parents/",
+        "status": 200,
+        "title": "How faith in upward mobility makes childless adults more confident about becoming parents",
+        "domain": "psypost.org"
+      }
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T23:00:36Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/how-belief-in-personal-effort-boosts-confidence.mp3",
+    "image": {
+      "src": "img/how-belief-in-personal-effort-boosts-confidence.jpg",
+      "credit": "PsyPost",
+      "license": "© PsyPost, shown with credit",
+      "page": "https://www.psypost.org/how-faith-in-upward-mobility-makes-childless-adults-more-confident-about-becoming-parents/",
+      "from_url": "https://www.psypost.org/wp-content/uploads/2024/04/new-parents.jpg"
+    }
+  },
+  {
+    "id": "global-study-reveals-the-hidden-carbon-cost-of-m",
+    "cat": "ai",
+    "tags": [
+      "news",
+      "science",
+      "economics"
+    ],
+    "title": "Global Study Reveals The Hidden Carbon Cost Of Metal Recycling Supply Chains",
+    "snippet": "A new global study shows metal recycling releases 1.17 billion metric tons of greenhouse gases annually, with many emissions hidden abroad.",
+    "bullets": [
+      "The metal recycling industry releases some 1.17 billion metric tons of greenhouse gases per year [1].",
+      "Between 24 and 41 percent of those emissions happen outside the country doing the final recycling stage [1].",
+      "For recycled iron and steel, each metric ton is associated with 1.2 metric tons of CO2-equivalent emissions [1]."
+    ],
+    "report": [
+      {
+        "h": "Global Study Findings",
+        "t": "Researchers have established that metal recycling emits 1.17 billion metric tons of greenhouse gases per year [1]. This is nearly as much as Japan, which is the sixth-highest emitter in the world [1]."
+      },
+      {
+        "h": "Carbon Leakage",
+        "t": "Nations like the UK claim eco-friendly points while countries like China and South Africa do the CO2-heavy preparatory work [1]. For the UK's recycling of certain metals, just 5.6 percent of related emissions were released domestically [1]."
+      },
+      {
+        "h": "Future Projections",
+        "t": "Recycling remains cleaner than mining new ore, which produces 2.6 metric tons of CO2 for iron and steel [1]. Projections suggest carbon leakage could be reduced by 62–63.8 percent by 2035 with proper interventions [1]."
+      }
+    ],
+    "why": "Understanding global supply chain accounting and hidden carbon costs helps you spot broader economic and data transparency trends.",
+    "tryit": "Read the full study published in Nature to understand how global supply chain data tracking works.",
+    "qa": [
+      [
+        "How many greenhouse gases does metal recycling emit each year?",
+        "It is responsible for emitting some 1.17 billion metric tons of greenhouse gases per year [1]."
+      ],
+      [
+        "What is carbon leakage in this context?",
+        "It refers to CO2 costs passed on to other countries when processing scrap metal abroad [1]."
+      ],
+      [
+        "How do emissions compare between recycled and new iron and steel?",
+        "Recycled iron and steel produce 1.2 metric tons of CO2-equivalent per metric ton, compared to 2.6 metric tons for new versions [1]."
+      ],
+      [
+        "What year was the study's data based on?",
+        "The study was based on data from 2017 [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.sciencealert.com/metal-recycling-has-a-staggering-carbon-footprint-almost-as-big-as-japans-global-study-finds",
+        "status": 200,
+        "title": "Metal Recycling Has a Staggering Carbon Footprint Almost as Big as Japan's, Global Study Finds",
+        "domain": "sciencealert.com"
+      }
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T15:00:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/global-study-reveals-the-hidden-carbon-cost-of-m.mp3",
+    "image": {
+      "src": "img/global-study-reveals-the-hidden-carbon-cost-of-m.jpg",
+      "credit": "ScienceAlert",
+      "license": "© ScienceAlert, shown with credit",
+      "page": "https://www.sciencealert.com/metal-recycling-has-a-staggering-carbon-footprint-almost-as-big-as-japans-global-study-finds",
+      "from_url": "https://www.sciencealert.com/images/2026/12/RecyclingMetal-1200x675.jpg"
+    }
+  },
+  {
+    "id": "block-google-ai-overviews-easily-with-new-eff-ex",
+    "cat": "ai",
+    "tags": [
+      "ai",
+      "tools",
+      "business"
+    ],
+    "title": "Block Google AI Overviews Easily With New EFF Extension",
+    "snippet": "The Electronic Frontier Foundation has released a new free browser extension called Just the Links that blocks AI Overviews on Google and Bing. It works on four major desktop browsers as well as mobile options.",
+    "bullets": [
+      "The Electronic Frontier Foundation launched a new browser extension named Just the Links to block AI summaries [1].",
+      "Google's AI summaries were reported to be accurate roughly nine times out of 10 earlier this year [1].",
+      "The free extension works on four major desktop browsers as well as Firefox for Android and Safari for iOS [1]."
+    ],
+    "report": [
+      {
+        "h": "New Extension Blocks Summaries",
+        "t": "The Electronic Frontier Foundation launched Just the Links to stop AI summaries from taking over your searches on Google and Bing [1]. The tool works by adding a specific text string to your search links to disable the AI features [1]."
+      },
+      {
+        "h": "Why People Use It",
+        "t": "Many users miss classic search results or worry about occasional inaccuracies in automated summaries [1]. The tool acts as a simple opt-out button that search engines do not currently provide by default [1]."
+      },
+      {
+        "h": "Free And Broad Support",
+        "t": "The extension is free and available on Chrome, Edge, Firefox, and Safari [1]. It also supports Firefox for Android and Safari for iOS without collecting or sharing any user data [1]."
+      }
+    ],
+    "why": "When you are researching online for business or market data, clean and unfiltered search results help you find accurate primary sources faster without automated text getting in the way.",
+    "tryit": "Install the free Just the Links extension on your desktop browser to remove AI Overviews from your daily searches.",
+    "qa": [
+      [
+        "What is the name of the browser extension?",
+        "It is called Just the Links and was created by the Electronic Frontier Foundation [1]."
+      ],
+      [
+        "Which search engines does it support?",
+        "The extension blocks AI Overviews on both Google and Bing [1]."
+      ],
+      [
+        "Does the extension collect user data?",
+        "No, the EFF states that it does not collect or share any data from users [1]."
+      ],
+      [
+        "Which browsers are supported?",
+        "It works on Chrome, Edge, Firefox, and Safari on desktop, plus Firefox for Android and Safari for iOS [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews",
+        "status": 200,
+        "title": "This Browser Extension Blocks Google's AI Overviews for Good",
+        "domain": "lifehacker.com"
+      }
+    ],
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T20:30:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/block-google-ai-overviews-easily-with-new-eff-ex.mp3",
+    "image": {
+      "src": "img/block-google-ai-overviews-easily-with-new-eff-ex.jpg",
+      "credit": "Lifehacker",
+      "license": "© Lifehacker, shown with credit",
+      "page": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews",
+      "from_url": "https://lifehacker.com/imagery/articles/01MA2R7G0G5WF77TPSPFWQ3WXW/hero-image.fill.size_1200x675.jpg"
+    }
+  },
+  {
+    "id": "why-dating-app-photos-of-fish-or-flags-reveal-po",
+    "cat": "mind",
+    "tags": [
+      "psychology",
+      "relationships",
+      "negotiation"
+    ],
+    "title": "Why dating app photos of fish or flags reveal political divides",
+    "snippet": "New psychology research shows how everyday visual symbols in dating app profiles act as political shortcuts. Liberal daters notice these cues and react with lower romantic interest, while conservative daters do not shift their views.",
+    "bullets": [
+      "Liberal daters rate dating profiles featuring a U.S. flag or a fish as more conservative [1].",
+      "Conservative daters do not significantly alter their romantic interest or perceived politics based on these visual cues [1].",
+      "Visual cues carry stronger political weight on profiles depicting white people and men [1]."
+    ],
+    "report": [
+      {
+        "h": "Political shortcuts in photos",
+        "t": "Researchers tested whether everyday symbols like fishing photos or flags serve as unspoken political signals on dating apps [1]. Participants viewed fictional profiles with swapped visual cues to isolate their impact [1]."
+      },
+      {
+        "h": "The liberal and conservative split",
+        "t": "Liberal participants reported lower romantic interest in U.S. flag profiles compared to Black Lives Matter flag profiles [1]. By contrast, conservative daters showed no statistically significant differences in interest across these images [1]."
+      },
+      {
+        "h": "Gender and racial differences",
+        "t": "Liberal women expressed much lower romantic interest in U.S. flag profiles than in Black Lives Matter flag profiles [1]. Additionally, visual cues shifted political assumptions more strongly on profiles of white people and men [1]."
+      }
+    ],
+    "why": "Understanding how people subconsciously read small visual cues helps you master first impressions and negotiation in both personal and professional settings.",
+    "tryit": "Review your own professional or personal online profiles today to see what unintentional signals your background items or hobbies might send to different audiences.",
+    "qa": [
+      [
+        "What symbols were tested as conservative cues?",
+        "A U.S. flag and fishing photos were used as conservative cues [1]."
+      ],
+      [
+        "How did liberal participants react to U.S. flags?",
+        "Liberal participants reported lower romantic interest in profiles displaying a U.S. flag [1]."
+      ],
+      [
+        "Did conservative daters change their views based on the images?",
+        "Among the most conservative daters, the images did not shift perceived politics or romantic interest in a statistically significant way [1]."
+      ],
+      [
+        "Which profiles carried the strongest political weight?",
+        "Visual cues carried the strongest political weight on profiles of white people and men [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.psypost.org/psychologists-tested-the-holding-a-fish-dating-app-stereotype-and-uncovered-a-key-split-in-who-notices/",
+        "status": 200,
+        "title": "Psychologists tested the \"holding a fish\" dating app stereotype and uncovered a key split in who notices",
+        "domain": "psypost.org"
+      }
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T12:00:07Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/why-dating-app-photos-of-fish-or-flags-reveal-po.mp3",
+    "image": {
+      "src": "img/why-dating-app-photos-of-fish-or-flags-reveal-po.jpg",
+      "credit": "PsyPost",
+      "license": "© PsyPost, shown with credit",
+      "page": "https://www.psypost.org/psychologists-tested-the-holding-a-fish-dating-app-stereotype-and-uncovered-a-key-split-in-who-notices/",
+      "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/man-with-fish.jpg"
+    }
+  },
+  {
+    "id": "new-psychology-research-reveals-how-confiding-in",
+    "cat": "mind",
+    "tags": [
+      "psychology",
+      "ai",
+      "relationships",
+      "empathy"
+    ],
+    "title": "New psychology research reveals how confiding in AI chatbots changes human empathy",
+    "snippet": "New studies show that when people learn someone turned to an AI chatbot for emotional support, they may offer less empathy. Interestingly, early diary research suggests personal use of AI might sometimes help people practice better care in person [1].",
+    "bullets": [
+      "Four online studies in Computers in Human Behavior suggest that knowing someone used an AI chatbot leads others to offer less empathy [1].",
+      "Participants told a stressed student turned to AI selected fewer warm words and scored higher on indifference measures [1].",
+      "Preliminary daily diary work hints that personal chatbot use could potentially teach people how to show more empathy to partners [1]."
+    ],
+    "report": [
+      {
+        "h": "The Hidden Social Cost",
+        "t": "Recent experiments explored what happens when people discover an acquaintance has turned to artificial intelligence for emotional support [1]. Observers often stepped back, offering fewer questions and reduced warmth even while stating they still felt a moral duty to help [1]."
+      },
+      {
+        "h": "Actions Versus Intentions",
+        "t": "While questionnaire answers showed high feelings of obligation, behavioral tasks revealed a subtle drop in active engagement [1]. Participants told about AI use selected significantly more indifference words and fewer empathic terms compared to other groups [1]."
+      },
+      {
+        "h": "A Surprising Twist",
+        "t": "Researchers emphasize that people did not abandon care entirely, as most chosen words remained supportive [1]. Furthermore, ongoing diary studies suggest personal AI use might even teach individuals how to express greater empathy in close relationships [1]."
+      }
+    ],
+    "why": "Understanding how people react to AI support helps you navigate social dynamics and maintain strong, meaningful human connections.",
+    "tryit": "Notice your own reactions when friends share how they handle stress, and consciously choose to offer warm, attentive curiosity.",
+    "qa": [
+      [
+        "What is empathy offloading?",
+        "It is the tendency to put less effort into comforting someone once it appears an AI tool can handle the emotional support [1]."
+      ],
+      [
+        "Did participants stop caring completely?",
+        "No, the vast majority of words chosen by participants in every study condition remained genuinely empathic [1]."
+      ],
+      [
+        "What did preliminary diary studies suggest?",
+        "Early data from an ongoing diary study suggests personal chatbot use might help people practice and give more human empathy to romantic partners [1]."
+      ],
+      [
+        "Who authored the published research?",
+        "The study was authored by Madhulika Shastry and Kurt Gray from The Ohio State University [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.psypost.org/confiding-in-an-ai-chatbot-during-a-tough-week-comes-with-a-hidden-social-cost-new-psychology-research-suggests/",
+        "status": 200,
+        "title": "Confiding in an AI chatbot during a tough week comes with a hidden social cost, new psychology research suggests",
+        "domain": "psypost.org"
+      }
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T11:00:06Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/new-psychology-research-reveals-how-confiding-in.mp3",
+    "image": {
+      "src": "img/new-psychology-research-reveals-how-confiding-in.jpg",
+      "credit": "PsyPost",
+      "license": "© PsyPost, shown with credit",
+      "page": "https://www.psypost.org/confiding-in-an-ai-chatbot-during-a-tough-week-comes-with-a-hidden-social-cost-new-psychology-research-suggests/",
+      "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/ai-chatbot-on-phone.jpg"
+    }
+  },
+  {
+    "id": "study-links-personality-traits-to-better-grades",
+    "cat": "mind",
+    "tags": [
+      "psychology",
+      "mind",
+      "adhd",
+      "focus"
+    ],
+    "title": "Study Links Personality Traits to Better Grades and Life Satisfaction",
+    "snippet": "A large study of over 18,000 students reveals that a resilient personality profile is linked to higher classroom grades and greater life satisfaction. However, these students do not score higher on standardized math and reading tests.",
+    "bullets": [
+      "A study of more than 18,000 German students tracked educational outcomes from fifth and ninth grade through the end of secondary school [1].",
+      "Resilient students, defined by low neuroticism, high extraversion, and high conscientiousness, earned better classroom grades than peers with identical test scores [1].",
+      "Resilient teenagers also reported greater life satisfaction, averaging 0.45 points higher in the younger group and 0.39 points higher in the older group on a 0-to-10 scale [1]."
+    ],
+    "report": [
+      {
+        "h": "Resilience and Classroom Grades",
+        "t": "Felix Bittmann of the Leibniz Institute tracked students over more than ten waves to study educational success [1]. He found that students with a resilient personality profile earned better classroom grades than their peers, despite having similar standardized test scores [1]."
+      },
+      {
+        "h": "The Power of Personality Traits",
+        "t": "The study used a 10-item Big Five survey to classify resilience through low neuroticism, high extraversion, and high conscientiousness [1]. Roughly 15 percent of the younger group and 14 percent of the older group met all three criteria [1]."
+      },
+      {
+        "h": "Sustained Life Satisfaction",
+        "t": "Resilient teenagers also reported higher general life satisfaction across repeated survey waves [1]. While this gap narrowed over time, the positive link remained visible throughout secondary schooling [1]."
+      }
+    ],
+    "why": "Understanding how organization, persistence, and emotional steadiness influence daily performance can help you optimize your own focus and self-compassion.",
+    "tryit": "Notice your current task persistence today by breaking a complex project into small, manageable steps using a simple timer or checklist tool.",
+    "qa": [
+      [
+        "How was psychological resilience measured in the study?",
+        "Resilience was measured using a 10-item Big Five survey, defining resilient students as those with low neuroticism, high extraversion, and high conscientiousness [1]."
+      ],
+      [
+        "Did resilient students score higher on standardized tests?",
+        "No, resilient students showed no meaningful edge over non-resilient peers on standardized math and reading tests [1]."
+      ],
+      [
+        "How many students were included in the final analysis?",
+        "The analysis included 18,160 students across 839 schools after excluding special needs schools and missing data [1]."
+      ],
+      [
+        "What effect did resilience have on final diplomas?",
+        "In the younger group, resilient students had a 5 percentage point higher probability of earning a university-qualifying diploma [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.psypost.org/study-of-18000-students-links-psychological-resilience-to-better-grades-and-life-satisfaction-but-not-higher-test-scores/",
+        "status": 200,
+        "title": "Study of 18,000 students links psychological resilience to better grades and life satisfaction, but not higher test scores",
+        "domain": "psypost.org"
+      }
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T18:00:52Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/study-links-personality-traits-to-better-grades.mp3",
+    "image": {
+      "src": "img/study-links-personality-traits-to-better-grades.jpg",
+      "credit": "PsyPost",
+      "license": "© PsyPost, shown with credit",
+      "page": "https://www.psypost.org/study-of-18000-students-links-psychological-resilience-to-better-grades-and-life-satisfaction-but-not-higher-test-scores/",
+      "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/teens-at-school.jpg"
+    }
+  },
+  {
+    "id": "india-turns-historic-government-complex-into-wor",
+    "cat": "news",
+    "tags": [
+      "history",
+      "museum",
+      "architecture",
+      "travel",
+      "art"
+    ],
+    "title": "India Turns Historic Government Complex Into World's Largest Museum",
+    "snippet": "New Delhi's colonial-era government buildings are transforming into the Yuge Yugeen Bharat National Museum, spanning 5,000 years of history across 900 rooms [1].",
+    "bullets": [
+      "The sprawling North Block and South Block buildings on Raisina Hill are being converted into the world's largest museum [1].",
+      "The project received approval for a ₹3,230 crore development plan with completion expected in 2031 [1].",
+      "An AI-powered introductory gallery called Bharat Connects will help visitors navigate the massive complex and build custom itineraries [1]."
+    ],
+    "report": [
+      {
+        "h": "Colonial Offices to Museum",
+        "t": "The iconic red sandstone North Block and South Block buildings once served as the nerve center of Indian governance under British rule and later for the independent government [1]. Ministries have vacated the spaces to make way for the Yuge Yugeen Bharat National Museum [1]."
+      },
+      {
+        "h": "Design and Curation",
+        "t": "Architect Kulapat Yantrasast is leading the design, focusing on incorporating Indian craft, furniture, woodwork, stone, and metal throughout the interior [1]. The museum will feature 12 themes across 900 rooms instead of a strict chronological layout [1]."
+      },
+      {
+        "h": "Scale and Exhibits",
+        "t": "Once complete, the museum will occupy about a million square feet and display artifacts such as the 4,500-year-old Dancing Girl of Mohenjodaro [1]. It is designed to hold roughly 1.8 million objects and welcome up to 30,000 visitors daily [1]."
+      }
+    ],
+    "why": "It is a fascinating look at adaptive reuse, large-scale cultural project design, and cutting-edge museum navigation using AI tools.",
+    "tryit": "Explore the official announcements from India's Press Information Bureau to follow the development milestones of the Yuge Yugeen Bharat National Museum project.",
+    "qa": [
+      [
+        "What is the name of the new museum?",
+        "It is named the Yuge Yugeen Bharat National Museum, meaning Eternal India [1]."
+      ],
+      [
+        "When is the first gallery scheduled to open?",
+        "The first gallery is slated to open in North Block in late 2027 [1]."
+      ],
+      [
+        "Who is the lead architect for the project?",
+        "Thai architect Kulapat Yantrasast is overseeing design and curation [1]."
+      ],
+      [
+        "How many themes will organize the museum?",
+        "The museum will be organized around 12 themes across 900 rooms [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+        "status": 200,
+        "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+        "domain": "smithsonianmag.com"
+      }
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T21:54:03Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/india-turns-historic-government-complex-into-wor.mp3",
+    "image": {
+      "src": "img/india-turns-historic-government-complex-into-wor.jpg",
+      "credit": "Smithsonian",
+      "license": "© Smithsonian, shown with credit",
+      "page": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+      "from_url": "https://th-thumbnailer.cdn-si-edu.com/0SxUpXobZ0Izs3HyMLAOBk3egPk=/fit-in/1600x0/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg"
+    }
+  },
+  {
+    "id": "discover-top-festive-adventures-and-smart-hostin",
+    "cat": "travel",
+    "tags": [
+      "travel",
+      "vancouver",
+      "holidays",
+      "food",
+      "adventure"
+    ],
+    "title": "Discover Top Festive Adventures and Smart Hosting Tips in Vancouver",
+    "snippet": "Explore bright winter walks, historic city tours, and clever hosting ideas for a holiday trip to Vancouver. Surprise your friends with unique outings and ready-to-serve culinary treats.",
+    "bullets": [
+      "The Capilano Suspension Bridge spans 450 feet and hangs 230 feet above the rushing water [1].",
+      "The Winter Solstice Lantern Festival features a Labyrinth of Light made from more than 400 beeswax candles [1].",
+      "Gingerbread Lane at the Hyatt Regency Vancouver runs from December 3 through 28 [1]."
+    ],
+    "report": [
+      {
+        "h": "Scenic Vancouver Highlights",
+        "t": "Experience Canyon Lights at the Capilano Suspension Bridge, where thousands of lights illuminate the surrounding coastal rainforest and suspension bridge [1]. Grouse Mountain also transforms for the Peak of Christmas celebration with an outdoor skating pond and illuminated woodland trail [1]."
+      },
+      {
+        "h": "Culture and History Tours",
+        "t": "Forbidden Vancouver offers a Holiday History and Hot Chocolate Tour that guides visitors through downtown historic architecture and holiday light displays [1]. On December 21, the Winter Solstice Lantern Festival lights up the darkest day of the year with community lanterns and music [1]."
+      },
+      {
+        "h": "Thoughtful Hosting Ideas",
+        "t": "Bring a pre-brined turkey or an assembled grazing board featuring various cheeses and nibbles to help out your holiday hosts [1]. Products like Beef Wellie Bites also make it easy to share a taste of a classic showstopper without spending hours cooking [1]."
+      }
+    ],
+    "why": "It gives you practical travel inspiration and clever hosting hacks to make any holiday gathering smooth and memorable.",
+    "tryit": "Plan a visit to a local winter light trail or prepare a simple pre-arranged grazing board for your next gathering.",
+    "qa": [
+      [
+        "How high is the Capilano Suspension Bridge?",
+        "It hangs some 230 feet above the rushing water [1]."
+      ],
+      [
+        "When does the Winter Solstice Lantern Festival take place?",
+        "It takes place every December 21 [1]."
+      ],
+      [
+        "What charity does Gingerbread Lane support?",
+        "It supports Make-A-Wish Canada [1]."
+      ],
+      [
+        "When does the Gingerbread Lane exhibition run?",
+        "It runs from December 3 through 28 [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
+        "status": 200,
+        "title": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
+        "domain": "atlasobscura.com"
+      }
+    ],
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T15:43:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/discover-top-festive-adventures-and-smart-hostin.mp3",
+    "image": {
+      "src": "img/discover-top-festive-adventures-and-smart-hostin.jpg",
+      "credit": "Atlas Obscura",
+      "license": "© Atlas Obscura, shown with credit",
+      "page": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
+      "from_url": "https://img.atlasobscura.com/LxHPq4rzFyeBW8CW_O04e95JtxcRgzPZLSxCaImNkQA/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9iN2ZiMzhlZS1h/M2ExLTQwMWMtOTQ0/OC0zOTk5MDlkYWFh/NzM1MzQ5ZjM2NjAw/NmQ2YmI3YjlfNTUw/MzIwMjUxNDdfM2Ji/MTc5ZmQxMV9vLmpw/Zw.jpg"
+    }
+  },
+  {
+    "id": "claire-sweeney-shares-hilarious-showbiz-tales-an",
+    "cat": "news",
+    "tags": [
+      "culture",
+      "theatre",
+      "television",
+      "interview"
+    ],
+    "title": "Claire Sweeney shares hilarious showbiz tales and stage memories",
+    "snippet": "Claire Sweeney looks back on her colourful career, from kissing Patrick Swayze to sharing the stage with legends and landing a dream concert moment.",
+    "bullets": [
+      "Claire Sweeney played Lindsey Corkhill in Brookside and has starred in the West End [1].",
+      "She once performed a cabaret set to pay off an accidental bar bill after a night out [1].",
+      "She went from throwing roses at Shirley Bassey to holding her hand while taking a bow at the Royal Albert Hall [1]."
+    ],
+    "report": [
+      {
+        "h": "A colourful career",
+        "t": "Claire Sweeney has entertained the nation for decades across television and stage [1]. She recalls landing a role in Guys and Dolls and choosing the stage over a television painting show [1]."
+      },
+      {
+        "h": "Memorable encounters",
+        "t": "Her career is full of funny stories, including accidentally walking into a cast circle during warm-ups thinking praise was meant for her [1]. She also joked about running out on a bar bill in London before paying it back with a cabaret performance [1]."
+      },
+      {
+        "h": "Pinch-me moments",
+        "t": "After previously throwing roses at Shirley Bassey's ankles from the front row, Claire later performed alongside her at the Royal Albert Hall [1]. She also attended a birthday party for Liza Minnelli at the Dorchester after years of being a devoted fan [1]."
+      }
+    ],
+    "why": "It is a lighthearted reminder that embracing unexpected moments and staying resilient can lead to fantastic pinch-me milestones in work and life.",
+    "tryit": "Take five minutes today to write down three funny or surprising stories from your own life to share and laugh about with good friends.",
+    "qa": [
+      [
+        "What show did Claire Sweeney leave to star in Guys and Dolls?",
+        "She gave up 60 Minute Makeover to take the stage role [1]."
+      ],
+      [
+        "Who did Claire owe a bar bill to after a night out in London?",
+        "She owed Nathan after leaving without paying their group tab at Freedom [1]."
+      ],
+      [
+        "What advice did Ken Dodd give her?",
+        "He advised her to take elocution lessons [1]."
+      ],
+      [
+        "Where did Claire perform alongside Shirley Bassey?",
+        "They performed together at the Royal Albert Hall [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.attitude.co.uk/culture/film-tv/claire-sweeney-snogging-patrick-swayze-and-stalking-liza-minnelli-542223/",
+        "status": 200,
+        "title": "Claire Sweeney on snogging Patrick Swayze, stalking Liza Minnelli and arguing with her boyfriend in a rah-rah skirt and knickers in her hair (EXCLUSIVE)",
+        "domain": "attitude.co.uk"
+      }
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T16:34:03Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/claire-sweeney-shares-hilarious-showbiz-tales-an.mp3",
+    "image": {
+      "src": "img/claire-sweeney-shares-hilarious-showbiz-tales-an.jpg",
+      "credit": "Attitude",
+      "license": "© Attitude, shown with credit",
+      "page": "https://www.attitude.co.uk/culture/film-tv/claire-sweeney-snogging-patrick-swayze-and-stalking-liza-minnelli-542223/",
+      "from_url": "https://www.attitude.co.uk/wp-content/uploads/sites/5/2026/12/SHOT-7-501-1.webp"
+    }
+  },
+  {
+    "id": "stop-auditioning-for-your-own-job-and-lead-with",
+    "cat": "mind",
+    "tags": [
+      "psychology",
+      "business",
+      "negotiation",
+      "leadership",
+      "mind"
+    ],
+    "title": "Stop Auditioning For Your Own Job And Lead With Clarity",
+    "snippet": "Spending energy trying to fit a standard leadership mould can make you a generic leader. Redirecting that focus towards your actual values builds durable authority and better results [1].",
+    "bullets": [
+      "Constantly editing your natural communication style to resemble an established picture of leadership drains valuable energy [1].",
+      "Research shows that leaders who lead from their actual values build stronger authority and better long-term results [1].",
+      "The strongest predictor of feeling successful is alignment between work and personal values [1]."
+    ],
+    "report": [
+      {
+        "h": "Auditioning For Work",
+        "t": "Many professionals spend excessive energy managing how they come across before addressing the actual work. This constant performance suppresses the unique characteristics that make them effective [1]."
+      },
+      {
+        "h": "Strategic Adaptation",
+        "t": "Deliberate adaptation for a specific situation is useful strategy. However, making suppression your permanent operating mode turns strong leadership into generic management [1]."
+      },
+      {
+        "h": "Defining True Success",
+        "t": "Research highlights that true success comes from alignment between your work and your values rather than inherited definitions of status [1]."
+      }
+    ],
+    "why": "When negotiating business deals or running your own projects, shedding self-doubt and performing less lets you bring your true strengths to the table.",
+    "tryit": "Audit your next three important meetings by writing down what you feel compelled to manage about yourself, then separate strategic communication from mere assimilation [1].",
+    "qa": [
+      [
+        "Why do leaders edit out their natural qualities?",
+        "They try to fit an established picture of leadership and end up erasing the very traits that distinguish how they lead [1]."
+      ],
+      [
+        "What is the difference between adaptation and self-erasure?",
+        "Adaptation gives you options for specific situations, while constant suppression makes your leadership generic [1]."
+      ],
+      [
+        "What is the strongest predictor of feeling successful?",
+        "Alignment between work and personal values [1]."
+      ],
+      [
+        "How can leaders stop the performance pattern?",
+        "By admitting when they need more information, asking for hidden concerns, and valuing clarity over polish [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.entrepreneur.com/leadership/the-day-i-stopped-auditioning-for-my-own-job-i-stopped-being-a-weak-leader",
+        "status": 200,
+        "title": "The Day I Stopped Auditioning for My Own Job, I Stopped Being a Weak Leader",
+        "domain": "entrepreneur.com"
+      }
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T22:00:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/stop-auditioning-for-your-own-job-and-lead-with.mp3",
+    "image": {
+      "src": "img/stop-auditioning-for-your-own-job-and-lead-with.jpg",
+      "credit": "Entrepreneur",
+      "license": "© Entrepreneur, shown with credit",
+      "page": "https://www.entrepreneur.com/leadership/the-day-i-stopped-auditioning-for-my-own-job-i-stopped-being-a-weak-leader",
+      "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/stop-auditioning-for-your-own-job-1226_g2224659038.jpg"
+    }
+  },
+  {
+    "id": "walking-through-memphis-as-a-storied-southern-ci",
+    "cat": "news",
+    "tags": [
+      "travel",
+      "science",
+      "psychology"
+    ],
+    "title": "Walking Through Memphis as a Storied Southern City Begins Its Revival",
+    "snippet": "Memphis is entering a new chapter with the opening of its major new art museum on the riverfront. Blending rich musical heritage and deep community roots, the city continues to celebrate its distinct soul.",
+    "bullets": [
+      "The new Memphis Art Museum sits on the Fourth Chickasaw Bluff overlooking the Mississippi [1].",
+      "For the residents of Shelby County, the Memphis Art Museum is free for life [1].",
+      "The Stax Museum of American Soul Music opened in 2003 as a living testament to the local music genre [1]."
+    ],
+    "report": [
+      {
+        "h": "Riverfront Revival",
+        "t": "The new art museum on the Memphis riverfront is designed to blend in with the ecosystem and neighborhood it calls home [1]. Lead architect Jacques Herzog notes that Memphis is built on a river, much like Paris, London, or Basel [1]."
+      },
+      {
+        "h": "Culture and History",
+        "t": "The city has a rich musical history anchored by landmarks like the Stax Museum of American Soul Music in the historic Soulsville neighborhood [1]. Visitors can also experience local traditions like watching the ducks waddle at The Peabody Hotel [1]."
+      },
+      {
+        "h": "Grit and Grandeur",
+        "t": "Memphis holds a unique dichotomy as the largest majority Black city in the country while also ranking among the most impoverished [1]. The new art museum and local institutions celebrate this complex identity and enduring soul [1]."
+      }
+    ],
+    "why": "This story offers an inspiring look at urban renewal and cultural preservation in a major American city, showing how communities honor their roots while welcoming fresh chapters.",
+    "tryit": "Read more about the historic Hooks Brothers studio archive now on public view at the Memphis Art Museum to appreciate how photography documented generations of Black life.",
+    "qa": [
+      [
+        "When does the Memphis Art Museum officially open?",
+        "It opens on December 6 [1]."
+      ],
+      [
+        "Who is the executive director of the Memphis Art Museum?",
+        "Zoe Kahr is the executive director [1]."
+      ],
+      [
+        "How large is Memphis by square miles?",
+        "At 324 square miles, it is larger than Detroit, San Francisco, and Boston combined [1]."
+      ],
+      [
+        "What is the motto of the historic Hooks Brothers studio?",
+        "Where there's beauty, we take it. Where there's not, we make it [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.cntraveler.com/story/walking-in-memphis-a-southern-city-in-the-midst-of-a-revival",
+        "status": 200,
+        "title": "Walking in Memphis, a Southern City in the Midst of a Revival",
+        "domain": "cntraveler.com"
+      }
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T10:00:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/walking-through-memphis-as-a-storied-southern-ci.mp3",
+    "image": {
+      "src": "img/walking-through-memphis-as-a-storied-southern-ci.jpg",
+      "credit": "Condé Nast Traveler",
+      "license": "© Condé Nast Traveler, shown with credit",
+      "page": "https://www.cntraveler.com/story/walking-in-memphis-a-southern-city-in-the-midst-of-a-revival",
+      "from_url": "https://media.cntraveler.com/photos/6b246aa7e570b3f6d4cc9fb8/16:9/w_1280,c_limit/GettyImages-697373007.jpg"
+    }
+  },
+  {
+    "id": "ancient-dna-reveals-astonishing-ice-age-contact",
+    "cat": "whoa",
+    "tags": [
+      "science",
+      "history",
+      "travel"
+    ],
+    "title": "Ancient DNA reveals astonishing ice age contact between France and Siberia",
+    "snippet": "A woman buried in France 23,000 years ago carried Siberian DNA. This surprising discovery reveals long-distance human contacts across thousands of miles during the ice age.",
+    "bullets": [
+      "A woman who lived 23,000 years ago in south-west France carried DNA from Siberia [1].",
+      "This Siberian ancestry is very similar to that of a 24,000-year-old individual from Mal’ta near Lake Baikal [1].",
+      "The distance between these two locations is about 4,287 miles, nearly matching the transatlantic distance between London and Chicago [1]."
+    ],
+    "report": [
+      {
+        "h": "Distant ice age contacts",
+        "t": "During the last glacial maximum, human groups took shelter in southern European refugia. Researchers sequenced ancient genomes and found unexpected Siberian ancestry in a woman from France [1]."
+      },
+      {
+        "h": "Thousands of miles apart",
+        "t": "The woman's DNA matched individuals found 4,287 miles away in Siberia. Populations carrying this distant ancestry likely encountered groups in eastern Europe before reaching France [1]."
+      },
+      {
+        "h": "Connectivity across Europe",
+        "t": "Later genetic findings show groups moving along the Mediterranean coast and trading items like red deer teeth across the Pyrenees. This demonstrates exceptional connectivity across early Europe [1]."
+      }
+    ],
+    "why": "It is a fascinating reminder of how deeply connected human populations were even during harsh ice age conditions.",
+    "tryit": "Search online for the Nature study on ancient ice age genomes to explore the interactive maps and read more about the genetic findings.",
+    "qa": [
+      [
+        "Where was the 23,000-year-old woman's tooth found?",
+        "It was found at the site of Cuzoul de Vers in south-west France [1]."
+      ],
+      [
+        "How far is the site in Siberia from the site in France?",
+        "It lies about 4,287 miles away, almost equivalent to the distance between London and Chicago [1]."
+      ],
+      [
+        "Which universities collaborated on this research?",
+        "The University of Bordeaux, the University of Cambridge, and Trinity College Dublin collaborated on the project [1]."
+      ],
+      [
+        "What kind of necklace was found with the 19,000-year-old woman from Saint-Germain-la-Rivière?",
+        "She was found with a necklace of red deer teeth made from over 70 individual animals [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+        "status": 200,
+        "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long distance contacts during the ice age",
+        "domain": "theconversation.com"
+      }
+    ],
+    "date": "2026-12-14",
+    "publishedAt": "2026-12-14T16:03:40Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/ancient-dna-reveals-astonishing-ice-age-contact.mp3",
+    "image": {
+      "src": "img/ancient-dna-reveals-astonishing-ice-age-contact.jpg",
+      "credit": "The Conversation",
+      "license": "© The Conversation, shown with credit",
+      "page": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "from_url": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop"
+    }
+  },
+  {
+    "id": "short-spells-of-high-fat-eating-can-prime-the-im",
+    "cat": "health",
+    "tags": [
+      "health",
+      "science",
+      "longevity",
+      "skin"
+    ],
+    "title": "Short spells of high-fat eating can prime the immune system for weeks",
+    "snippet": "Research from UCSF shows that just four days of a high-fat diet can make the immune system react more severely to skin and lung irritation. The effects persisted even after returning to a low-fat diet and healing.",
+    "bullets": [
+      "Researchers at UC San Francisco tested how brief periods of high-fat eating affected immune responses in mice [1].",
+      "Just four days of a high-fat diet caused normal-weight mice to develop inflammation as severe as that seen in obese animals [1].",
+      "Memory T cells remained in the affected tissue even after inflammation cleared, leaving the skin primed for a stronger reaction later [1]."
+    ],
+    "report": [
+      {
+        "h": "Immediate Immune Changes",
+        "t": "Recent dietary choices can have a rapid and tremendous impact on the immune system according to new research [1]. Scientists found that breakfast, lunch and dinner all influence how the body reacts to irritation [1]."
+      },
+      {
+        "h": "Diet Versus Obesity",
+        "t": "To separate the effects of weight from food, normal-weight mice were placed on a high-fat diet for four days [1]. They developed inflammation just as severe as mice that were obese [1]."
+      },
+      {
+        "h": "Cellular Memory in Tissue",
+        "t": "Consuming high-fat food caused rapid-response immune cells to gather in the skin and lungs [1]. Memory cells remained behind after healing, leaving the tissue primed to react strongly to future irritation [1]."
+      }
+    ],
+    "why": "Understanding how quickly food choices alter immune responses helps you make informed choices about your daily nutrition and long-term physical resilience.",
+    "tryit": "Talk to a GP or nutritionist to review your everyday dietary balance and see how small, sustainable food adjustments can support your overall well-being.",
+    "qa": [
+      [
+        "How long did the high-fat diet last in the short-term experiments?",
+        "The researchers placed mice on a high-fat diet for four days [1]."
+      ],
+      [
+        "What substance was used to induce skin inflammation in the study?",
+        "The researchers applied imiquimod, a cream that induces skin inflammation [1]."
+      ],
+      [
+        "Did the effects of the high-fat diet appear in other parts of the body?",
+        "Yes, researchers observed a similarly intensified inflammatory response to irritation in the lungs [1]."
+      ],
+      [
+        "Who led the research at UCSF?",
+        "The research was led by Zewen Owen Jiang and corresponding author Sagar Bapat [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+        "status": 200,
+        "title": "A few days of high-fat eating could fuel inflammation for weeks",
+        "domain": "sciencedaily.com"
+      }
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T04:48:39Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/short-spells-of-high-fat-eating-can-prime-the-im.mp3",
+    "image": {
+      "src": "img/short-spells-of-high-fat-eating-can-prime-the-im.jpg",
+      "credit": "ScienceDaily",
+      "license": "© ScienceDaily, shown with credit",
+      "page": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+      "from_url": "https://www.sciencedaily.com/images/1920/towering-triple-decker-burger-chicken-wings-and-french-fries.webp"
+    }
+  },
+  {
+    "id": "rare-ankylosaurus-skull-discovery-offers-fresh-c",
+    "cat": "whoa",
+    "tags": [
+      "science",
+      "history",
+      "animals",
+      "whoa"
+    ],
+    "title": "Rare Ankylosaurus Skull Discovery Offers Fresh Clues to Ancient Secrets",
+    "snippet": "A rare and well preserved Ankylosaurus skull is on display at the Smithsonian after being excavated in Montana. Researchers are using 3D digital scans to reveal new details about the armored dinosaur's winding nasal passages [1].",
+    "bullets": [
+      "The newly acquired skull is only the fourth Ankylosaurus skull ever found [1].",
+      "The fossil was excavated in 2024 by commercial fossil dealer Clayton Phipps in Montana [1].",
+      "Philanthropists Wendy and Eric Schmidt purchased the skull and donated it to the Smithsonian [1]."
+    ],
+    "report": [
+      {
+        "h": "Rare Dinosaur Skull Found",
+        "t": "A nearly complete Ankylosaurus skull discovered in Montana is only the fourth of its kind ever found [1]. The immense herbivore lived about 66 million to 70 million years ago and was known as a living tank [1]."
+      },
+      {
+        "h": "Advanced Digital Scanning",
+        "t": "Researchers are using photogrammetry and CT scans to study the fragile fossil without risking damage [1]. These scans reveal intricate internal details like winding nasal passages that loop like silly straws [1]."
+      },
+      {
+        "h": "Public Museum Display",
+        "t": "Philanthropists Wendy and Eric Schmidt purchased the cranium and donated it to the Smithsonian's National Museum of Natural History [1]. The specimen is on public display there until January 3, 2027 [1]."
+      }
+    ],
+    "why": "This astonishing prehistoric discovery provides a fascinating glimpse into ancient anatomy and how modern digital tools unlock historical secrets [1].",
+    "tryit": "Read more about how paleontologists use 3D photogrammetry and CT scanning tools to examine delicate historical artifacts online today [1].",
+    "qa": [
+      [
+        "How many Ankylosaurus skulls have been found?",
+        "The new skull is only the fourth Ankylosaurus skull ever found [1]."
+      ],
+      [
+        "Who excavated the skull?",
+        "The skull was excavated in 2024 by commercial fossil dealer Clayton Phipps in Montana [1]."
+      ],
+      [
+        "Where can the skull be viewed?",
+        "It is on display at the Smithsonian's National Museum of Natural History until January 3, 2027 [1]."
+      ],
+      [
+        "How are researchers studying the internal anatomy?",
+        "The team plans to use CT scans to get an interior view of the nasal passages [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
+        "status": 200,
+        "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
+        "domain": "smithsonianmag.com"
+      }
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T17:02:28Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/rare-ankylosaurus-skull-discovery-offers-fresh-c.mp3",
+    "image": {
+      "src": "img/rare-ankylosaurus-skull-discovery-offers-fresh-c.jpg",
+      "credit": "Smithsonian",
+      "license": "© Smithsonian, shown with credit",
+      "page": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
+      "from_url": "https://th-thumbnailer.cdn-si-edu.com/oN_GvDNweftSIuDbtg0C8QarD3o=/fit-in/1600x0/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg"
+    }
+  },
+  {
+    "id": "discover-calgary-winter-attractions-and-easy-hol",
+    "cat": "travel",
+    "tags": [
+      "travel",
+      "calgary",
+      "winter",
+      "holidays",
+      "food"
+    ],
+    "title": "Discover Calgary Winter Attractions and Easy Holiday Hosting Ideas",
+    "snippet": "Explore Calgary winter highlights, from the Calgary Zoo zoolights to historic holiday traditions, plus easy ready-to-serve appetizer ideas for hosts.",
+    "bullets": [
+      "Heritage Park Historical Village hosts an Once Upon a Christmas celebration with horse-drawn wagon rides and a festive train [1].",
+      "The Calgary Zoo celebrates thirty years of ZOOLIGHTS with illuminated sculptures and glowing pathways [1].",
+      "WinSport at Canada Olympic Park lets visitors try skiing, snowboarding, and snow tubing [1]."
+    ],
+    "report": [
+      {
+        "h": "Historic and Luminous Sights",
+        "t": "Heritage Park offers old-fashioned charm with horse-drawn wagon rides and historic holiday customs [1]. The Calgary Zoo marks its thirtieth anniversary of ZOOLIGHTS with elaborate illuminated sculptures and colorful installations [1]."
+      },
+      {
+        "h": "Outdoor and Indoor Adventure",
+        "t": "Spruce Meadows features live reindeer, a Christmas village, and an indoor roller-skating rink [1]. WinSport at Canada Olympic Park provides opportunities for skiing, snowboarding, and tubing at the Servus Tube Park [1]."
+      },
+      {
+        "h": "Simple Hosting Solutions",
+        "t": "Save time in the kitchen by bringing ready-to-serve items like pre-brined turkeys or charcuterie boards [1]. Convenient appetizer options like Beef Wellie Bites offer a taste of classic dishes without hours of preparation [1]."
+      }
+    ],
+    "why": "This guide offers fun winter travel inspiration and practical, low-stress hosting ideas that save you time when visiting friends and family.",
+    "tryit": "Plan a festive winter itinerary or look up local pre-prepared gourmet grazing boards for your next gathering.",
+    "qa": [
+      [
+        "What is happening at the Calgary Zoo?",
+        "The Calgary Zoo is celebrating the 30th anniversary of ZOOLIGHTS with illuminated sculptures and colorful installations [1]."
+      ],
+      [
+        "What winter sports can you try at WinSport?",
+        "Visitors can try skiing, snowboarding, ice-skating, and snow tubing at the Servus Tube Park [1]."
+      ],
+      [
+        "What is featured at Spruce Meadows during the holidays?",
+        "Visitors can meet live reindeer, wander through an old-world-inspired Christmas village, and use an indoor roller-skating rink [1]."
+      ],
+      [
+        "How can you simplify bringing appetizers to a party?",
+        "You can bring a ready-to-serve spread on an acacia wood serving board using convenient pre-made bites [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.atlasobscura.com/articles/calgary-holiday-guest-guide",
+        "status": 200,
+        "title": "A Holiday Guest’s Guide to Calgary: What to Do and What to Bring",
+        "domain": "atlasobscura.com"
+      }
+    ],
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T15:40:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/discover-calgary-winter-attractions-and-easy-hol.mp3",
+    "image": {
+      "src": "img/discover-calgary-winter-attractions-and-easy-hol.jpg",
+      "credit": "Atlas Obscura",
+      "license": "© Atlas Obscura, shown with credit",
+      "page": "https://www.atlasobscura.com/articles/calgary-holiday-guest-guide",
+      "from_url": "https://img.atlasobscura.com/UWbsvguWBHluZXhqcN2H4dtDkYwQcYHz0WNZxtlKmPg/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8xMWNmZjNhNS1i/NzU3LTQ4ZmUtOTll/Mi1lYWRkYzJhMjdi/NmY3NDE3YWVjN2Jm/MmVhN2FjNThfM0dB/TUs4Mi5qcGc.jpg"
+    }
+  },
+  {
+    "id": "why-stylish-home-products-often-fail-independent",
+    "cat": "money",
+    "tags": [
+      "money",
+      "business",
+      "negotiation",
+      "economics"
+    ],
+    "title": "Why stylish home products often fail independent lab tests",
+    "snippet": "Independent testing reveals that eye-catching appliances with fancy features often struggle with basic tasks. Lab results show that higher prices and sleek designs do not guarantee good performance.",
+    "bullets": [
+      "Independent lab tests regularly uncover stylish products that struggle with basic tasks [1].",
+      "A stylish kettle priced at around £90 took twice as long to boil water as other models [1].",
+      "An attractive range cooker costing around £1,000 produced unevenly baked cakes during testing [1]."
+    ],
+    "report": [
+      {
+        "h": "Design over performance",
+        "t": "Good-looking products are hard to resist when placed on display in your home. However, a stylish design and a long list of fancy features do not make a product worth buying [1]."
+      },
+      {
+        "h": "Costly kitchen failures",
+        "t": "Independent lab tests highlight appliances like a £90 kettle that takes twice as long to boil water and a £1,000 range cooker that bakes cakes unevenly [1]. Cheaper alternatives often do a far better job [1]."
+      },
+      {
+        "h": "Durability and testing",
+        "t": "Testing exposes hidden flaws, such as mattresses where springs break during durability checks and vacuums that fail to pick up fine dust [1]. Checking independent reviews helps avoid expensive disappointments [1]."
+      }
+    ],
+    "why": "Smart purchasing protects your hard-earned money and ensures you invest in reliable tools rather than expensive marketing.",
+    "tryit": "Check independent product testing reviews before buying major home appliances to find better, cheaper alternatives.",
+    "qa": [
+      [
+        "Why do bad products still look appealing?",
+        "They often feature stylish designs and long lists of fancy features intended to catch your eye [1]."
+      ],
+      [
+        "How much did the faulty range cooker cost?",
+        "It cost around £1,000 [1]."
+      ],
+      [
+        "What was wrong with the stylish kettle?",
+        "It takes twice as long to boil a single cupful of water as other tested kettles and is awkward to fill and pour [1]."
+      ],
+      [
+        "Did all cheap products perform poorly?",
+        "No, testers often find much cheaper alternatives that do a far better job [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.which.co.uk/news/article/these-products-look-great-but-you-probably-shouldnt-buy-them-a1is64Y5DJ1W",
+        "status": 200,
+        "title": "These 8 products look great – but you probably shouldn’t buy them - Which?",
+        "domain": "which.co.uk"
+      }
+    ],
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T00:08:00Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/why-stylish-home-products-often-fail-independent.mp3",
+    "image": {
+      "src": "img/why-stylish-home-products-often-fail-independent.jpg",
+      "credit": "Which?",
+      "license": "© Which?, shown with credit",
+      "page": "https://www.which.co.uk/news/article/these-products-look-great-but-you-probably-shouldnt-buy-them-a1is64Y5DJ1W",
+      "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/04b47657bccc-leaduncomfy-mattress.jpg"
+    }
+  },
+  {
+    "id": "fifteen-festive-uk-television-specials-and-broad",
+    "cat": "news",
+    "tags": [
+      "travel",
+      "calm"
+    ],
+    "title": "Fifteen Festive UK Television Specials And Broadcast Highlights To Enjoy",
+    "snippet": "Discover a selection of fifteen festive television broadcasts across UK channels, including West End musical reunions, comedy specials, and period drama returns for the holiday season.",
+    "bullets": [
+      "Idina Menzel revisits Wicked at the Royal Variety Performance on Sunday 20 December at 6.30pm on ITV1 and ITVX [1].",
+      "Death in Paradise airs a 90-minute Christmas special on Sunday 20 December at 9pm on BBC One and BBC iPlayer [1].",
+      "Ludwig delivers a Boxing Day hotel mystery on Saturday 26 December at 9pm on BBC One and BBC iPlayer [1]."
+    ],
+    "report": [
+      {
+        "h": "Musical And Stage Highlights",
+        "t": "Idina Menzel returns to sing The Wizard & I with composer Stephen Schwartz at the Royal Variety Performance on Sunday 20 December [1]. Delta Goodrem also hosts a Christmas music special featuring guests such as Gary Barlow and Sam Ryder [1]."
+      },
+      {
+        "h": "Drama And Mystery Specials",
+        "t": "Death in Paradise features a 90-minute Christmas special on Sunday 20 December on BBC One and BBC iPlayer [1]. Ludwig offers a country-house murder mystery on Saturday 26 December featuring David Suchet, David Mitchell, and Anna Maxwell Martin [1]."
+      },
+      {
+        "h": "Family And Festive Films",
+        "t": "Mog’s Bad Thing features a hand-drawn Judith Kerr adaptation narrated by Adjoa Andoh with Claire Foy and Benedict Cumberbatch [1]. The Baddies adapts Julia Donaldson and Axel Scheffler’s picture book for BBC One on Friday 25 December [1]."
+      }
+    ],
+    "why": "It is a relaxing way to plan some downtime and unwind over the festive period.",
+    "tryit": "Check the broadcast schedule and add your preferred programmes to your diary or iPlayer watchlist.",
+    "qa": [
+      [
+        "When is the Wicked reunion on television?",
+        "It airs on Sunday 20 December at 6.30pm on ITV1 and ITVX [1]."
+      ],
+      [
+        "Who narrates Mog’s Bad Thing?",
+        "Adjoa Andoh narrates the adaptation [1]."
+      ],
+      [
+        "When does Ludwig air its Christmas special?",
+        "It airs on Saturday 26 December at 9pm on BBC One and BBC iPlayer [1]."
+      ],
+      [
+        "Where can viewers watch The Other Bennet Sister chapters?",
+        "All three chapters are due on iPlayer from Sunday, with two airing on BBC One on Sunday 20 December and the third on Monday at 8pm [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.thepinknews.com/2026/12/20/christmas-tv-specials-2026-uk/",
+        "status": 200,
+        "title": "15 Christmas TV Specials Worth Making Time For, From Wicked To Ludwig",
+        "domain": "thepinknews.com"
+      }
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T10:03:21Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/fifteen-festive-uk-television-specials-and-broad.mp3",
+    "image": {
+      "src": "img/fifteen-festive-uk-television-specials-and-broad.jpg",
+      "credit": "PinkNews",
+      "license": "© PinkNews, shown with credit",
+      "page": "https://www.thepinknews.com/2026/12/20/christmas-tv-specials-2026-uk/",
+      "from_url": "https://www.thepinknews.com/wp-content/uploads/2026/12/christmas-tv-specials-2026-uk-featured.jpg"
+    }
+  },
+  {
+    "id": "grassroots-widows-networks-in-kenya-pioneer-peer",
+    "cat": "money",
+    "tags": [
+      "money",
+      "business",
+      "psychology",
+      "news"
+    ],
+    "title": "Grassroots widows' networks in Kenya pioneer peer support and table banking",
+    "snippet": "Widows in Kenya are fighting property dispossession by building grassroots support groups and using table banking. Organizations like Come Together Widows and Orphans and Jar of Oil offer financial and emotional community.",
+    "bullets": [
+      "Dianah Kamande founded the Come Together Widows and Orphans Organization after losing her home and facing false accusations following her husband's death [1].",
+      "Support groups use a table banking system where members contribute 500 shillings monthly to fund micro-loans for members in need [1].",
+      "A new bill proposed in May 2026 aims to protect widows' property rights, outlaw forced remarriage, and mandate grief counseling in public health facilities [1]."
+    ],
+    "report": [
+      {
+        "h": "Building Grassroots Networks",
+        "t": "After losing her husband and home, Dianah Kamande started a support group that grew into the Come Together Widows and Orphans Organization [1]. Today, her non-profit oversees a network of some 6,000 widows' support groups across Kenya [1]."
+      },
+      {
+        "h": "Table Banking for Resilience",
+        "t": "Support groups like Widows of Excellence practice table banking to help members overcome financial setbacks [1]. Members contribute 500 shillings each month to a shared pool to fund accessible on-the-spot loans [1]."
+      },
+      {
+        "h": "Push for Legal Protections",
+        "t": "A proposed bill in Kenya builds on the 2005 Maputo Protocol to secure ironclad property rights for widows [1]. The legislation also seeks to outlaw forced remarriage and mandate emergency shelter and grief support [1]."
+      }
+    ],
+    "why": "This story shows how grassroots community structures and micro-financing models like table banking can empower marginalized groups to build financial resilience and push for systemic legal reform.",
+    "tryit": "Explore local peer support networks or mutual aid circles in your community to see how collaborative micro-financing concepts like table banking can support small-scale projects.",
+    "qa": [
+      [
+        "What is table banking?",
+        "Members contribute 500 shillings monthly to a shared pool from which they can take out small loans to cover financial needs [1]."
+      ],
+      [
+        "What does the proposed Kenyan bill aim to do?",
+        "It aims to protect widows' property rights, outlaw forced inheritance and harassment, and mandate public grief counseling and legal aid [1]."
+      ],
+      [
+        "Who founded the Come Together Widows and Orphans Organization?",
+        "Dianah Kamande founded the organization after experiencing property loss and false accusations following her husband's death [1]."
+      ],
+      [
+        "How does Esther Wangari support other widows?",
+        "She started the Jar of Oil Foundation after sharing her grief on Instagram and TikTok and organizing community support groups [1]."
+      ]
+    ],
+    "sources": [
+      {
+        "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+        "status": 200,
+        "title": "As in-laws take their property, these widows have no time to mourn",
+        "domain": "npr.org"
+      }
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T11:58:09Z",
+    "addedAt": "2026-12-20T10:45:19Z",
+    "audio": "audio/grassroots-widows-networks-in-kenya-pioneer-peer.mp3",
+    "image": {
+      "src": "img/grassroots-widows-networks-in-kenya-pioneer-peer.jpg",
+      "credit": "NPR",
+      "license": "© NPR, shown with credit",
+      "page": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x3510+0+325/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg"
+    }
+  },
+  {
     "id": "psychologists-analyzed-38-467-songs-and-found-a",
     "cat": "mind",
     "tags": [
@@ -1189,27 +2587,7 @@
       "license": "© Lifehacker, shown with credit",
       "page": "https://lifehacker.com/tech/amazon-last-minute-christmas-sales-super-saturday-sunday-2026",
       "from_url": "https://lifehacker.com/imagery/articles/01M9GX4YVJSG0GDAYSC4X3RG1E/hero-image.fill.size_1200x675.png"
-    },
-    "sides": [
-      {
-        "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
-        "url": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals",
-        "outlet": "Fox News",
-        "domain": "foxnews.com",
-        "lean": "R",
-        "leanLabel": "Right-leaning",
-        "publishedAt": "2026-12-19T09:00:52Z"
-      },
-      {
-        "title": "The best Super Saturday sales: Up to 76% off Ugg, Brooks, Nespresso and more",
-        "url": "https://www.nbcnews.com/select/shopping/super-saturday-sales-2026-rcna615385",
-        "outlet": "NBC News",
-        "domain": "nbcnews.com",
-        "lean": "L",
-        "leanLabel": "Left-leaning",
-        "publishedAt": "2026-12-18T19:40:00Z"
-      }
-    ]
+    }
   },
   {
     "id": "why-throwing-money-at-problems-fails-in-college",
@@ -8398,145 +9776,6 @@
       "license": "© The Verge, shown with credit",
       "page": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "from_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
-    }
-  },
-  {
-    "id": "uk-boss-spends-thousands-on-lavish-staff-christm",
-    "cat": "money",
-    "tags": [
-      "business",
-      "money",
-      "negotiation",
-      "economics"
-    ],
-    "title": "UK Boss Spends Thousands on Lavish Staff Christmas Gifts and Incentives",
-    "snippet": "Englishman Benjy Leslie treats his staff with luxury gifts, a credit card shopping spree, and holiday trips to motivate his team and reward hard work.",
-    "bullets": [
-      "Boss Benjy Leslie spent over a hundred thousand on gifts and a party for his staff [1].",
-      "Prizes include Apple products, spa trips, PlayStations, Dyson air wraps, and a car [1].",
-      "The company also gives away a vacation every month if the team hits their sales target [1]."
-    ],
-    "report": [
-      {
-        "h": "Generous Holiday Giveaways",
-        "t": "Englishman Benjy Leslie spent over a hundred thousand on Christmas gifts and a party for his staff at Connect Management [1]. Employees win items like iPhones, spa trips, and Dyson air wraps through daily lottery drawings [1]."
-      },
-      {
-        "h": "Incentives and Sales Targets",
-        "t": "The holiday giveaway encourages the company's sixty employees to smash their December sales targets and rewards year-round hard work [1]. The business also gives away a monthly vacation like trips to Santorini, Rome, and the Bahamas when targets are met [1]."
-      },
-      {
-        "h": "Unique Grand Prizes",
-        "t": "Prizes this year include a nicer car than last year and an hour-long shopping spree across London using Mr Leslie's credit card [1]. Mr Leslie surveyed staff via a Google form to find out what gifts they wanted to win [1]."
-      }
-    ],
-    "why": "This story offers a creative look at how business owners can use high-impact incentives and clear targets to motivate a team and drive revenue.",
-    "tryit": "Read the article to see how a business owner uses creative incentives, then brainstorm one fun, high-value reward you could use to motivate a team or partner next month.",
-    "qa": [
-      [
-        "How many employees does the company have?",
-        "The company has 60 employees [1]."
-      ],
-      [
-        "What are some of the prizes given away?",
-        "Prizes include Apple products, spa trips, Uber vouchers, PlayStations, Dyson air wraps, and a car [1]."
-      ],
-      [
-        "How are the holiday gifts distributed to staff?",
-        "They are given away through a fun daily lottery drawing during December [1]."
-      ],
-      [
-        "What is the main goal of the holiday giveaway?",
-        "The main goal is to deliver more revenue for clients and give back to the people running the accounts [1]."
-      ]
-    ],
-    "sources": [
-      {
-        "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
-        "status": 200,
-        "title": "UK’s ‘Best Boss’ Stuns Employees with VERY Generous Christmas Gifts (WATCH)",
-        "domain": "goodnewsnetwork.org"
-      }
-    ],
-    "date": "2026-12-05",
-    "publishedAt": "2026-12-05T18:54:20Z",
-    "addedAt": "2026-12-06T10:40:38Z",
-    "audio": "audio/uk-boss-spends-thousands-on-lavish-staff-christm.mp3",
-    "image": {
-      "src": "img/uk-boss-spends-thousands-on-lavish-staff-christm.jpg",
-      "credit": "Good News Network",
-      "license": "© Good News Network, shown with credit",
-      "page": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
-      "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Office-party-from-Benjy-Leslie-by-SWNS.jpeg"
-    }
-  },
-  {
-    "id": "study-reveals-unexpected-day-to-day-links-betwee",
-    "cat": "mind",
-    "tags": [
-      "psychology",
-      "health",
-      "science"
-    ],
-    "title": "Study reveals unexpected day-to-day links between cannabis use and depression",
-    "snippet": "A new daily diary study of military veterans found surprising day-to-day patterns linking cannabis use and depressive moods, challenging standard theories.",
-    "bullets": [
-      "Days with higher depression levels tended to be followed by fewer hours high on cannabis [1].",
-      "Days with more hours spent high tended to be followed by less depressed moods [1].",
-      "The study tracked 74 recently discharged veterans over a three-month period using a smartphone app [1]."
-    ],
-    "report": [
-      {
-        "h": "Daily diary tracking",
-        "t": "Researchers used a smartphone app to collect daily data from 74 veterans over a period of three months [1]. Participants reported their hours spent high and rated their daily depressive moods [1]."
-      },
-      {
-        "h": "Challenging old theories",
-        "t": "The findings ran contrary to both the self-medication hypothesis and the substance-induced pathway theory [1]. More depressed days led to less cannabis use the next day, while more hours high predicted lower depression [1]."
-      },
-      {
-        "h": "PTSD differences",
-        "t": "The patterns varied slightly depending on whether participants screened positive for probable PTSD [1]. Veterans without probable PTSD showed a link where more hours high predicted less depressed moods the following day [1]."
-      }
-    ],
-    "why": "Understanding how daily habits and mental states interact helps build self-compassion and realistic expectations around mood fluctuations.",
-    "tryit": "Reflect on your own daily rhythms and notice how tracking small daily shifts can offer a clearer picture of your well-being.",
-    "qa": [
-      [
-        "How many veterans participated in the study?",
-        "A total of 74 recently discharged veterans took part in the research [1]."
-      ],
-      [
-        "What tool did participants use to report their data?",
-        "Participants used a smartphone app called MAVERICK to complete morning and evening surveys [1]."
-      ],
-      [
-        "What was the average age of the participants?",
-        "The average age of the participants was 33.5 years [1]."
-      ],
-      [
-        "How long did the daily diary tracking last?",
-        "The study tracked participants for about three months [1]."
-      ]
-    ],
-    "sources": [
-      {
-        "url": "https://www.psypost.org/study-of-veterans-finds-cannabis-and-depression-linked-in-unexpected-ways/",
-        "status": 200,
-        "title": "Study of veterans finds cannabis and depression linked in unexpected ways",
-        "domain": "psypost.org"
-      }
-    ],
-    "date": "2026-12-05",
-    "publishedAt": "2026-12-05T15:00:50Z",
-    "addedAt": "2026-12-06T10:40:38Z",
-    "audio": "audio/study-reveals-unexpected-day-to-day-links-betwee.mp3",
-    "image": {
-      "src": "img/study-reveals-unexpected-day-to-day-links-betwee.jpg",
-      "credit": "PsyPost",
-      "license": "© PsyPost, shown with credit",
-      "page": "https://www.psypost.org/study-of-veterans-finds-cannabis-and-depression-linked-in-unexpected-ways/",
-      "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/smoking-cannabis.jpg"
     }
   },
   {
