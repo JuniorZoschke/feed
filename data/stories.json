@@ -1,5 +1,1196 @@
 [
  {
+  "id": "dietary-amino-acid-restriction-increases-mouse-l",
+  "cat": "health",
+  "tags": [
+   "health",
+   "longevity",
+   "fitness",
+   "science"
+  ],
+  "title": "Dietary amino acid restriction increases mouse lifespan and healthspan in studies",
+  "snippet": "Research shows that limiting the amino acid isoleucine can slow aging effects and extend lifespan in mice. Scientists are exploring if these findings could eventually translate to human longevity benefits.",
+  "bullets": [
+   "Restricting dietary isoleucine increased the lifespan of male mice by 33 percent and female mice by 7 percent [1].",
+   "Mice on the low-isoleucine diet burned more energy and maintained leaner body weights despite eating more calories [1].",
+   "The 2023 study found improvements across 26 health measures, including blood sugar levels and endurance [1]."
+  ],
+  "report": [
+   {
+    "h": "Isoleucine and Longevity",
+    "t": "Scientists found that limiting one specific essential amino acid called isoleucine can slow aging effects in mice [1]. Our bodies use isoleucine to make proteins, and we get it from foods like eggs, dairy, soy protein, and meats [1]."
+   },
+   {
+    "h": "Health and Metabolism",
+    "t": "In a 2023 study, mice fed a diet with reduced isoleucine lived longer and showed reduced frailty, better glycemic control, and increased leanness [1]. Male mice saw a 33 percent increase in lifespan compared to the control group [1]."
+   },
+   {
+    "h": "Future Human Applications",
+    "t": "Researchers note that translating this to humans is complex because older adults often need more protein to preserve muscle [1]. Scientists are investigating whether pharmaceutical interventions or targeted dietary choices could eventually offer similar benefits [1]."
+   }
+  ],
+  "why": "This research highlights how specific dietary components influence long-term health and metabolic aging, offering food for thought as you track your own longevity and wellness goals.",
+  "tryit": "Review your daily dietary protein sources, such as eggs, dairy, and meats, and speak with a qualified dietitian or healthcare provider if you have questions about balancing your nutritional intake.",
+  "qa": [
+   [
+    "What is isoleucine?",
+    "It is one of three branched-chain amino acids that our bodies use to make proteins and is found in foods like eggs, dairy, soy, and meats [1]."
+   ],
+   [
+    "How much did male mouse lifespan increase?",
+    "Male mice had their lifespans increased by 33 percent compared to those whose isoleucine was not restricted [1]."
+   ],
+   [
+    "Did the low-isoleucine mice eat less food?",
+    "Curiously, mice given low-isoleucine food actually ate significantly more calories than the others [1]."
+   ],
+   [
+    "Can everyone just switch to a low-isoleucine diet right now?",
+    "Researchers state we cannot just switch everyone to a low-isoleucine diet, and more fine-tuning and human testing are required [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/cutting-back-on-one-amino-acid-extended-the-lifespan-of-mice-by-up-to-33",
+    "status": 200,
+    "title": "Cutting Back on One Amino Acid Extended The Lifespan of Mice by Up to 33%",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T09:00:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/dietary-amino-acid-restriction-increases-mouse-l.mp3",
+  "image": {
+   "src": "img/dietary-amino-acid-restriction-increases-mouse-l.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/cutting-back-on-one-amino-acid-extended-the-lifespan-of-mice-by-up-to-33",
+   "from_url": "https://www.sciencealert.com/images/2026/12/Hand-with-powder-in-a-measuring-spoon.png"
+  }
+ },
+ {
+  "id": "friend-ai-pendant-pivots-to-expensive-agentic-er",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business",
+   "agents"
+  ],
+  "title": "Friend AI pendant pivots to expensive agentic errands and high pricing",
+  "snippet": "The startup behind the Friend AI pendant is shifting strategy, offering a new agent service that can browse the web and make purchases for a high monthly cost.",
+  "bullets": [
+   "Founder Avi Schiffmann announced that the Friend wearable device is pivoting to act as an AI agent that can browse the web and buy items [1].",
+   "The updated software will cost $199 per month after a limit of 50 free messages, while the pendant and software bundle is priced at $999 per month [1].",
+   "Schiffmann defended the high pricing by pointing to heavy inference costs that range between $500 and $900 per month for active users [1]."
+  ],
+  "report": [
+   {
+    "h": "Pivot to AI Agents",
+    "t": "The startup behind the Friend pendant is redesigning its service to function as an AI agent capable of browsing the web and making purchases [1]. The shift comes after the initial wearable companion failed to catch on with mainstream consumers [1]."
+   },
+   {
+    "h": "Steep Price Structure",
+    "t": "The company introduced a standalone software tier priced at $199 per month after 50 free messages [1]. Meanwhile, customers wanting the hardware bundle must pay $999 per month, which totals nearly $12,000 annually [1]."
+   },
+   {
+    "h": "Justifying High Costs",
+    "t": "Founder Avi Schiffmann defended the price jump by stating that active user inference compute expenses run between $500 and $900 per month [1]. The upgraded pendant also features a 40-hour battery life and includes free hardware upgrades and replacements [1]."
+   }
+  ],
+  "why": "It shows how early-stage AI agent startups are trying to monetise high compute costs and pivot from simple chat companions to task-running tools.",
+  "tryit": "Review your own workflow to identify repetitive web-browsing or purchasing tasks that emerging AI agents could potentially handle once more affordable options emerge.",
+  "qa": [
+   [
+    "How much does the new Friend pendant service cost?",
+    "Combining the pendant with the software service costs a whopping $999 per month [1]."
+   ],
+   [
+    "Why is the price so high?",
+    "Founder Avi Schiffmann stated that active user inference costs are in the range of $500 to $900 per month [1]."
+   ],
+   [
+    "What new capabilities does the updated Friend service have?",
+    "In addition to texting, it can now browse the web and make purchases on behalf of the user [1]."
+   ],
+   [
+    "How many free messages does the standalone web chatbot offer?",
+    "The stand-alone chatbot offers 50 free messages per month [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "status": 200,
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T21:13:30Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/friend-ai-pendant-pivots-to-expensive-agentic-er.mp3",
+  "image": {
+   "src": "img/friend-ai-pendant-pivots-to-expensive-agentic-er.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000"
+  }
+ },
+ {
+  "id": "cognition-brings-its-ai-coding-agent-devin-to-ip",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business"
+  ],
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "snippet": "Cognition is bringing its AI coding assistant Devin to the iPhone and iPad. Developers can now start coding sessions, review pull requests, and use live voice sessions on mobile.",
+  "bullets": [
+   "Cognition has brought its AI coding assistant Devin to the iPhone and iPad [1].",
+   "The app supports live voice sessions for hands-free use while on the go [1].",
+   "The app is free to download, with Pro and Max plans available through in-app purchases [1]."
+  ],
+  "report": [
+   {
+    "h": "Mobile Coding Support",
+    "t": "Cognition is bringing its AI coding assistant Devin to the iPhone and iPad so developers can manage projects from mobile devices [1]. Users can start a coding session from their phone and get pinged when the AI needs attention [1]."
+   },
+   {
+    "h": "Cloud and Voice Features",
+    "t": "Devin runs in the cloud and continues working even when developers close the application [1]. The app also supports live voice sessions for hands-free interaction while commuting or walking [1]."
+   },
+   {
+    "h": "Pricing and Plans",
+    "t": "The app is free to download with in-app purchases for Devin Pro and Max plans priced at $25.99 per month and $259.99 per month [1]. These prices are slightly higher than web purchases to account for App Store fees [1]."
+   }
+  ],
+  "why": "This matters if you want to use AI tools and agents to build software or run a business efficiently from your phone.",
+  "tryit": "Download the Devin app on your iPhone or iPad and explore the free tier to test mobile AI coding workflows.",
+  "qa": [
+   [
+    "What is Devin?",
+    "Devin is an AI coding assistant created by Cognition [1]."
+   ],
+   [
+    "Is the app free?",
+    "The app is free to download, with in-app purchases for Pro and Max plans [1]."
+   ],
+   [
+    "How much do the paid plans cost?",
+    "Devin Pro costs $25.99 per month and Devin Max costs $259.99 per month [1]."
+   ],
+   [
+    "Can you use voice commands?",
+    "Yes, the app supports live voice sessions for hands-free use on the go [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "status": 200,
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T16:41:50Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/cognition-brings-its-ai-coding-agent-devin-to-ip.mp3",
+  "image": {
+   "src": "img/cognition-brings-its-ai-coding-agent-devin-to-ip.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+  }
+ },
+ {
+  "id": "openai-opens-skydive-ai-agent-to-more-users-with",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business",
+   "agent",
+   "chatgpt"
+  ],
+  "title": "OpenAI Opens Skydive AI Agent to More Users with Holiday Promo",
+  "snippet": "ChatGPT's new Skydive agent can control your computer in real time to turn words into actions. ChatGPT Plus and Business Standard users can now try it for free under a holiday promo ending January 2 at 10 a.m. PT.",
+  "bullets": [
+   "ChatGPT Plus and Business Standard users can tap into Skydive for free using a holiday promo [1].",
+   "The promo ends on January 2 at 10 a.m. PT, offering two hours of use [1].",
+   "The agent works in both the ChatGPT Mac app and the Windows app [1]."
+  ],
+  "report": [
+   {
+    "h": "Agentic AI tool",
+    "t": "Skydive is a new interface for your computer that turns words into actions by controlling your screen in real time [1]. It leverages advances in OpenAI's latest GPT-6.1 model [1]."
+   },
+   {
+    "h": "Promo limits",
+    "t": "Plus and Business Standard users can access Skydive in Default mode for free until January 2 at 10 a.m. PT [1]. The agent is supported only in regions outside the UK, Switzerland, and the European Economic Area [1]."
+   },
+   {
+    "h": "Real world tasks",
+    "t": "You can give the AI tasks by typing or speaking, and watch as it opens programs and files to execute them [1]. You can jump in at any moment to guide, refine, or stop the action [1]."
+   }
+  ],
+  "why": "Agentic AI tools can handle repetitive business tasks and speed up your workflow, making it useful for running projects.",
+  "tryit": "Check your ChatGPT app version if you are outside the UK to see if you can explore the Skydive interface.",
+  "qa": [
+   [
+    "What is Skydive?",
+    "Skydive is an AI agent that controls your computer in real time to turn words into actions [1]."
+   ],
+   [
+    "Who can access the free promo?",
+    "ChatGPT Plus and Business Standard users can access it for free in regions outside the UK, Switzerland, and the EEA [1]."
+   ],
+   [
+    "When does the promo end?",
+    "The promo ends on January 2 at 10 a.m. PT [1]."
+   ],
+   [
+    "Which operating systems are supported?",
+    "The agent works in both the ChatGPT Mac app and the Windows app [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+    "status": 200,
+    "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats - ZDNET",
+    "domain": "zdnet.com"
+   }
+  ],
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T17:04:07Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/openai-opens-skydive-ai-agent-to-more-users-with.mp3",
+  "image": {
+   "src": "img/openai-opens-skydive-ai-agent-to-more-users-with.jpg",
+   "credit": "ZDNET",
+   "license": "© ZDNET, shown with credit",
+   "page": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg"
+  }
+ },
+ {
+  "id": "why-parent-pushback-is-shaping-the-future-of-con",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "psychology"
+  ],
+  "title": "Why Parent Pushback Is Shaping The Future Of Consumer AI Products",
+  "snippet": "Parent demand for interactive AI toys has dropped significantly as experts raise concerns over fake relationships. This shift offers product builders a clear market lesson on building safer tech.",
+  "bullets": [
+   "Nearly half of parents surveyed last year considered buying an AI toy, but that number dropped to 25% this year [1].",
+   "A total of 69% of parents say they do not plan to buy an AI toy for their child this holiday season [1].",
+   "Amazon has stopped selling all five of the AI-powered toys tested by Common Sense Media [1]."
+  ],
+  "report": [
+   {
+    "h": "Falling Demand For AI Toys",
+    "t": "Parent interest in interactive artificial intelligence toys has declined sharply since last year. A new survey shows that only 25% of parents are considering them, down from nearly half previously [1]."
+   },
+   {
+    "h": "Risks Of Fake Relationships",
+    "t": "Child development experts warn that chatbots designed to act as friends create parasocial bonds. These systems cannot teach children patience or empathy the way human caregivers do [1]."
+   },
+   {
+    "h": "Retailers And Regulators React",
+    "t": "Amazon has stopped selling the five AI toys tested by Common Sense Media. Meanwhile, California and New York have placed a moratorium on the sale of these devices [1]."
+   }
+  ],
+  "why": "Understanding how consumers reject invasive tech helps you spot regulatory shifts and design human-centric AI tools that respect emotional boundaries.",
+  "tryit": "Review your own AI product workflows today to ensure your agents enhance human connection rather than mimicking artificial emotional dependency.",
+  "qa": [
+   [
+    "What percentage of parents plan to buy an AI toy this holiday season?",
+    "Only 25% of parents plan to buy one, while 69% say they do not plan to buy an AI toy [1]."
+   ],
+   [
+    "Which organization tested five AI chatbot toys?",
+    "The online advocacy group Common Sense Media tested five toys that incorporate AI chatbots [1]."
+   ],
+   [
+    "What toy did NPR try out during their reporting?",
+    "NPR tried out Grem, a cheerful alien plush toy made by the company Curio [1]."
+   ],
+   [
+    "Which states have placed a moratorium on the sale of AI toys?",
+    "Both California and New York have placed a moratorium on the sale of these toys [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "status": 200,
+    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "domain": "npr.org"
+   }
+  ],
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T10:00:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/why-parent-pushback-is-shaping-the-future-of-con.mp3",
+  "image": {
+   "src": "img/why-parent-pushback-is-shaping-the-future-of-con.jpg",
+   "credit": "NPR",
+   "license": "© NPR, shown with credit",
+   "page": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/9504x5346+0+495/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Ff3%2Fc98f86254e76a50bcabf12b209e5%2Fdsc07249.jpeg"
+  }
+ },
+ {
+  "id": "ancient-builders-used-animal-blood-in-mortar-and",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "history",
+   "architecture",
+   "materials",
+   "research"
+  ],
+  "title": "Ancient Builders Used Animal Blood in Mortar and Science Explains Why",
+  "snippet": "Researchers are uncovering why ancient builders mixed animal blood into mortar. Dried blood proteins make traditional lime mortar significantly more water-resistant and flexible.",
+  "bullets": [
+   "Researchers experimented with dried sheep blood added to lime- and cement-based mortars [1].",
+   "Adding blood powder at three percent of the lime weight cut the initial rate of capillary water absorption by 95 percent [1].",
+   "The blood-enriched mortar also had lower compressive strength, making it safer for historic building repairs [1]."
+  ],
+  "report": [
+   {
+    "h": "Ancient Building Secrets",
+    "t": "Historical records show that ancient cultures across Europe and Asia mixed animal blood into mortar for water resistance [1]. Researchers in Türkiye recently revived these traditional recipes to test their actual performance under modern scientific analysis [1]."
+   },
+   {
+    "h": "The Science of Blood",
+    "t": "When blood proteins dry and mix into alkaline lime, they unwind and turn water-repelling parts toward pore surfaces [1]. This creates tiny air cavities that dramatically slow down capillary water absorption without making the mortar too rigid [1]."
+   },
+   {
+    "h": "Self-Healing Potential",
+    "t": "Scientists also found that living bacteria capable of producing calcium carbonate can survive in the mixture [1]. This suggests future mortars might use blood proteins as food to wake dormant bacteria and heal cracks [1]."
+   }
+  ],
+  "why": "It is a fascinating look at how ancient industrial practices used waste products to create durable materials, offering creative inspiration for modern sustainable design and problem-solving.",
+  "tryit": "Read the published study in the Journal of Cultural Heritage to explore the technical breakdown of how ancient protein additives alter material properties [1].",
+  "qa": [
+   [
+    "Why was blood used in ancient mortars?",
+    "Blood was cheap, plentiful, and added water resistance, adhesive properties, and rapid setting to mortars [1]."
+   ],
+   [
+    "How does blood affect water absorption?",
+    "Proteins line the pore walls and repel water, reducing the initial rate of capillary water absorption by 95 percent [1]."
+   ],
+   [
+    "Why is lower compressive strength an advantage in repair mortar?",
+    "It ensures the repair mortar moves with historic walls and cracks instead of destroying the original stonework [1]."
+   ],
+   [
+    "Can the mortar heal itself?",
+    "Researchers isolated living bacteria from the mixture that produce calcium carbonate in the lab, though actual crack healing is still hypothetical [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/ancient-builders-mixed-blood-into-their-mortar-now-were-learning-why",
+    "status": 200,
+    "title": "Ancient Builders Mixed a Particularly Gruesome Ingredient Into Their Mortar. Now We're Learning Why.",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T15:00:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/ancient-builders-used-animal-blood-in-mortar-and.mp3",
+  "image": {
+   "src": "img/ancient-builders-used-animal-blood-in-mortar-and.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/ancient-builders-mixed-blood-into-their-mortar-now-were-learning-why",
+   "from_url": "https://www.sciencealert.com/images/2026/12/bucket-o-blood-1200x675.png"
+  }
+ },
+ {
+  "id": "physicists-find-hints-of-a-new-form-of-radioacti",
+  "cat": "news",
+  "tags": [
+   "science",
+   "physics",
+   "space"
+  ],
+  "title": "Physicists Find Hints of a New Form of Radioactivity in Old Data",
+  "snippet": "Physicists have found hints of a brand-new form of radioactivity where alpha and beta decay happen in a single quantum event. This surprising discovery suggests decades-old experiments may have already recorded the signature of this simultaneous decay without knowing it.",
+  "bullets": [
+   "Physicists Wenqiang Zhang and Chong Qi proposed that alpha and beta decay can combine in a single quantum event [1].",
+   "They identified five naturally occurring isotopes that could allow this simultaneous decay [1].",
+   "Data from older experiments already matches the predicted energy distributions for simultaneous alpha-beta decay [1]."
+  ],
+  "report": [
+   {
+    "h": "A New Decay Form",
+    "t": "Physicists Wenqiang Zhang and Chong Qi suggested that alpha and beta decay might happen together in a single quantum transition [1]. Previously, these decay forms were thought to occur only sequentially or separately [1]."
+   },
+   {
+    "h": "Clues in Old Data",
+    "t": "The researchers found that their model closely matches existing measurements of alpha particle energy distributions from past experiments [1]. This suggests physicists may have been detecting simultaneous decay signatures for decades without realizing it [1]."
+   },
+   {
+    "h": "Testing the Hypothesis",
+    "t": "Physicists can test this hypothesis using modern techniques to examine alpha particle energy spectra in much greater detail [1]. Finding a predicted high energy peak in iridium-170 would offer an independent test of the mechanism [1]."
+   }
+  ],
+  "why": "It is a fascinating reminder that even well-established scientific models hold hidden surprises waiting for a fresh perspective.",
+  "tryit": "Read the published research paper in Physical Review Letters to explore how quantum mechanics allows energetically inaccessible states to act as virtual states [1].",
+  "qa": [
+   [
+    "What is alpha and beta decay?",
+    "Alpha decay involves an unstable nucleus ejecting two protons and two neutrons, while beta decay involves protons and neutrons transforming into one another [1]."
+   ],
+   [
+    "Who proposed simultaneous alpha-beta decay?",
+    "Physicists Wenqiang Zhang of the Chinese Academy of Sciences and Chong Qi of KTH Royal Institute of Technology proposed the idea [1]."
+   ],
+   [
+    "Which isotope has a predicted alpha particle energy peak around 13 megaelectronvolts?",
+    "The isotope is iridium-170 [1]."
+   ],
+   [
+    "Where was the research published?",
+    "The research was published in Physical Review Letters [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/physicists-find-hints-of-a-new-form-of-radioactivity-hiding-in-decades-old-experiments",
+    "status": 200,
+    "title": "Physicists Find Hints of a New Form of Radioactivity Hiding in Decades-Old Experiments",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T12:00:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/physicists-find-hints-of-a-new-form-of-radioacti.mp3",
+  "image": {
+   "src": "img/physicists-find-hints-of-a-new-form-of-radioacti.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/physicists-find-hints-of-a-new-form-of-radioactivity-hiding-in-decades-old-experiments",
+   "from_url": "https://www.sciencealert.com/images/2026/12/gargamelle-1200x675.png"
+  }
+ },
+ {
+  "id": "why-people-stay-in-relationships-until-resentmen",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "relationships"
+  ],
+  "title": "Why People Stay in Relationships Until Resentment Makes Leaving Easy",
+  "snippet": "A viral dating trend involves staying with a partner until you grow to dislike them, making the eventual breakup feel like a relief. Experts explain the psychology behind the habit and why proactive honesty is much healthier.",
+  "bullets": [
+   "The trend was coined by TikTok creator Meg Neil after she gradually disengaged from a four-year relationship [1].",
+   "Therapist Courtney Morgan notes that people stay in mediocre relationships until leaving feels easier than staying [1].",
+   "Sexologist Sofie Roos explains that certainty dulls the pain of a breakup by removing doubt [1]."
+  ],
+  "report": [
+   {
+    "h": "The TikTok Trend",
+    "t": "The phrase date them til you hate them describes staying in a relationship until resentment piles up and walking away feels simple [1]. Creator Meg Neil popularised the label after ending her four-year relationship by letting disrespect build until she no longer wanted to associate with her partner [1]."
+   },
+   {
+    "h": "Why People Do It",
+    "t": "Licensed therapist Courtney Morgan points out that the habit existed long before the TikTok label [1]. People often wait until they are super fed up because it feels easier to leave then than at the first sign of serious conflict [1]."
+   },
+   {
+    "h": "Expert Advice",
+    "t": "Relationship experts do not recommend the trend because it brings unnecessary negative feelings into your life [1]. Sofie Roos encourages leaving when you feel it is time, while Morgan suggests checking in regularly and remembering you can leave at any moment [1]."
+   }
+  ],
+  "why": "It is a helpful look at self-sabotaging relationship habits and communication avoidance, encouraging honest self-reflection.",
+  "tryit": "Check in on your current relationships this week and ask yourself if you are staying out of true connection or just avoiding a difficult conversation.",
+  "qa": [
+   [
+    "Who coined the phrase date them til you hate them?",
+    "TikTok creator Meg Neil popularised the term [1]."
+   ],
+   [
+    "Why do people engage in this behavior?",
+    "They wait until resentment builds so that leaving feels like a relief rather than a painful loss [1]."
+   ],
+   [
+    "Do therapists recommend this approach?",
+    "No, experts say it brings unnecessary negative feelings and costs the chance to part as friends [1]."
+   ],
+   [
+    "What should you do instead of waiting to hate someone?",
+    "Check in regularly and remember you can choose to leave at any moment without needing a catastrophic reason [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.thepinknews.com/2026/12/25/date-them-til-you-hate-them-trend/",
+    "status": 200,
+    "title": "TikTok's 'Date Them 'Til You Hate Them' Trend Explained",
+    "domain": "thepinknews.com"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T18:03:46Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/why-people-stay-in-relationships-until-resentmen.mp3",
+  "image": {
+   "src": "img/why-people-stay-in-relationships-until-resentmen.jpg",
+   "credit": "PinkNews",
+   "license": "© PinkNews, shown with credit",
+   "page": "https://www.thepinknews.com/2026/12/25/date-them-til-you-hate-them-trend/",
+   "from_url": "https://www.thepinknews.com/wp-content/uploads/2026/12/date-them-til-you-hate-them-tiktok-trend.jpg"
+  }
+ },
+ {
+  "id": "tech-company-turns-old-ford-ambulance-into-festi",
+  "cat": "calm",
+  "tags": [
+   "news",
+   "business",
+   "community"
+  ],
+  "title": "Tech company turns old Ford ambulance into festive Santa sleigh for charity",
+  "snippet": "A tech firm converted a 1990 Ford F-350 ambulance into a Christmas sleigh to collect gifts for families in need through United Way.",
+  "bullets": [
+   "Lease End bought a beat-up 1990 Ford F-350 ambulance to turn into Santa's sleigh [1].",
+   "The team removed old campervan fittings and added Christmas lights, speakers, and a snow machine [1].",
+   "Other local businesses helped fill the converted vehicle with holiday gifts [1]."
+  ],
+  "report": [
+   {
+    "h": "The Ambulance Project",
+    "t": "A tech company called Lease End bought a 1990 Ford F-350 ambulance that had been partially converted into a campervan [1]. The team reversed the previous work to build a festive holiday sleigh [1]."
+   },
+   {
+    "h": "Community Giving",
+    "t": "Co-founder Zander Cook noted they wanted to support the local United Way Sub for Santa program [1]. Other businesses in the community helped fill the vehicle with gifts [1]."
+   },
+   {
+    "h": "Creative Build",
+    "t": "It took a few days of scraping decals, tearing out the old bed, and rewiring circuitry [1]. They added Christmas lights, speakers, and a snow machine with a new festive coat of paint [1]."
+   }
+  ],
+  "why": "This creative project shows how a business can use imagination and teamwork to drive community engagement and support local families.",
+  "tryit": "Contact your local United Way or a similar local charity today to find out how your team or business can sponsor a family for the holidays.",
+  "qa": [
+   [
+    "What vehicle was used for the project?",
+    "A beat-up 1990 Ford F-350 ambulance [1]."
+   ],
+   [
+    "Which company built the sleigh?",
+    "Lease End [1]."
+   ],
+   [
+    "Who did they partner with for the toy drive?",
+    "The local United Way Sub for Santa program [1]."
+   ],
+   [
+    "What special features were added to the vehicle?",
+    "Christmas lights, speakers, a snow machine, and a new festive coat of paint [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+    "status": 200,
+    "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+    "domain": "goodnewsnetwork.org"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T19:00:31Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/tech-company-turns-old-ford-ambulance-into-festi.mp3",
+  "image": {
+   "src": "img/tech-company-turns-old-ford-ambulance-into-festi.jpg",
+   "credit": "Good News Network",
+   "license": "© Good News Network, shown with credit",
+   "page": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg"
+  }
+ },
+ {
+  "id": "exploring-the-real-parisian-locations-behind-emi",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "paris",
+   "television",
+   "filming",
+   "locations"
+  ],
+  "title": "Exploring the Real Parisian Locations Behind Emily in Paris",
+  "snippet": "Lucas Bravo and production designer Anne Seibel share insights on filming the final season of the hit show across iconic Paris locations like Place de l'Estrapade and Hôtel du Nord.",
+  "bullets": [
+   "Lucas Bravo was spotted at 1 Place de l'Estrapade in the 5th arrondissement while wrapping up filming [1].",
+   "Production designer Anne Seibel finds and dresses about 150 new locations per season for the show [1].",
+   "Filming for the final season also travels outside Paris to Greece and Monaco [1]."
+  ],
+  "report": [
+   {
+    "h": "Iconic Paris Square",
+    "t": "Place de l'Estrapade serves as the real-life setting for Emily's apartment and the chef character Gabriel's restaurant [1]. Fans frequently visit the residential square to take photos and meet cast members like Lucas Bravo [1]."
+   },
+   {
+    "h": "Location Hunting Challenges",
+    "t": "Finding authentic places to film outside a studio has become increasingly difficult after six years of production [1]. Production designer Anne Seibel compares her role to Sherlock Holmes when sourcing about 150 new locations each season [1]."
+   },
+   {
+    "h": "New Season Destinations",
+    "t": "The final season features classic spots like Hôtel du Nord along the Canal Saint-Martin, a bistro known from French cinema [1]. Viewers can also expect a reported departure from Paris with scenes set in Greece and Monaco [1]."
+   }
+  ],
+  "why": "This behind-the-scenes look offers inspiration for your next trip to explore real film settings and neighborhoods in Paris.",
+  "tryit": "Search for Place de l'Estrapade on a map to plan a self-guided walking tour of the 5th arrondissement on your next visit to Paris.",
+  "qa": [
+   [
+    "Where is Emily's apartment located in real life?",
+    "It is located at 1 Place de l'Estrapade in the 5th arrondissement of Paris [1]."
+   ],
+   [
+    "How many new locations does the production team source per season?",
+    "Production designer Anne Seibel finds and dresses approximately 150 new locations every season [1]."
+   ],
+   [
+    "Which actor plays the chef Gabriel on the show?",
+    "Lucas Bravo plays the chef and on-again-off-again love interest Gabriel [1]."
+   ],
+   [
+    "Where else does the final season film besides Paris?",
+    "The final season features reported scenes in Greece and Monaco [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cntraveler.com/story/on-location-with-emily-in-pariss-lucas-bravo",
+    "status": 200,
+    "title": "On Location With Emily in Paris's Lucas Bravo",
+    "domain": "cntraveler.com"
+   }
+  ],
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T10:00:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/exploring-the-real-parisian-locations-behind-emi.mp3",
+  "image": {
+   "src": "img/exploring-the-real-parisian-locations-behind-emi.jpg",
+   "credit": "Condé Nast Traveler",
+   "license": "© Condé Nast Traveler, shown with credit",
+   "page": "https://www.cntraveler.com/story/on-location-with-emily-in-pariss-lucas-bravo",
+   "from_url": "https://media.cntraveler.com/photos/6b299c646847a8fe62bc7a9f/16:9/w_1280,c_limit/Screenshot%202026-12-21%20at%204.34.32%E2%80%AFPM.jpg"
+  }
+ },
+ {
+  "id": "buy-home-insurance-on-this-day-and-you-could-sav",
+  "cat": "money",
+  "tags": [
+   "money",
+   "business",
+   "negotiation",
+   "economics"
+  ],
+  "title": "Buy home insurance on this day and you could save 25%",
+  "snippet": "Buying home insurance at the last minute could cost around 25% more. Data shows that policies bought 29 days in advance averaged £191, compared to £240 on the start day.",
+  "bullets": [
+   "Policies bought 29 days in advance had an average annual price of £191 [1].",
+   "Policies purchased on the same day cover began had an average annual price of £240 [1].",
+   "The lowest average price was recorded 29 days before cover began [1]."
+  ],
+  "report": [
+   {
+    "h": "Timing your purchase",
+    "t": "Buying your home insurance at the last minute could leave you paying around 25% more for cover [1]. Policies bought 29 days in advance had an average annual price of £191, compared with £240 for those purchased on the same day [1]."
+   },
+   {
+    "h": "The best window",
+    "t": "The data suggests the best time to compare quotes is around four weeks before your home insurance policy needs to start [1]. The lowest average price was recorded 29 days before cover began, while the next-lowest prices were 26 and 28 days ahead [1]."
+   },
+   {
+    "h": "Wider market trends",
+    "t": "Home insurance prices have begun to creep up again, with combined buildings and contents cover rising slightly to £389 [1]. The average home insurance payout hit a record £10,000, while the average household subsidence claim reached a high of £20,000 [1]."
+   }
+  ],
+  "why": "This practical financial finding helps you negotiate better personal expenses and save money on household overheads.",
+  "tryit": "Check your current home insurance renewal date and start shopping around and comparing quotes four weeks in advance.",
+  "qa": [
+   [
+    "What is the cheapest time to buy home insurance?",
+    "The data suggests the best time to compare quotes is around four weeks before your policy needs to start, with the lowest average price recorded 29 days before cover began [1]."
+   ],
+   [
+    "How much can you save by buying early?",
+    "Policies bought 29 days in advance had an average annual price of £191, compared with £240 for those purchased on the same day, which is a difference of £49 [1]."
+   ],
+   [
+    "What was the average cost of combined buildings and contents cover in the third quarter?",
+    "The average cost rose slightly to £389, up from £383 in the previous three months [1]."
+   ],
+   [
+    "What was the record high for an average home insurance payout?",
+    "The average home insurance payout hit a record £10,000 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/buy-home-insurance-on-this-day-and-you-could-save-25-aZfpM1s46UEC",
+    "status": 200,
+    "title": "Buy home insurance on this day and you could save 25% - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T00:01:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/buy-home-insurance-on-this-day-and-you-could-sav.mp3",
+  "image": {
+   "src": "img/buy-home-insurance-on-this-day-and-you-could-sav.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/buy-home-insurance-on-this-day-and-you-could-save-25-aZfpM1s46UEC",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/c79cff8994f8-car-insurance-non-comparison.jpg"
+  }
+ },
+ {
+  "id": "bermuda-transforms-into-a-vibrant-canvas-for-con",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "art",
+   "hotels",
+   "business"
+  ],
+  "title": "Bermuda Transforms Into A Vibrant Canvas For Contemporary Art And Investment",
+  "snippet": "Bermuda is transforming into an unexpected canvas for art and reinvestment, featuring new street art installations, hotel updates, and expanded travel routes.",
+  "bullets": [
+   "French street artist Invader is installing more than 40 Bermuda-themed works across the island by December [1].",
+   "The Fairmont Southampton $550 million overhaul includes 593 rooms and a new oceanfront infinity pool [1].",
+   "BermudAir is reinstating nonstop Fort Lauderdale service this December [1]."
+  ],
+  "report": [
+   {
+    "h": "Artistic Renaissance",
+    "t": "French street artist Invader is staging a takeover by installing more than 40 Bermuda-themed works across the island by December [1]. These pieces are commissioned by the Hamilton Princess & Beach Club and connect to an interactive tracking app [1]."
+   },
+   {
+    "h": "Major Hotel Investment",
+    "t": "The Fairmont Southampton will reopen in 2027 following a massive $550 million overhaul [1]. This project features 593 updated rooms, 44 upgraded suites, and the new Palmetto Beach Club [1]."
+   },
+   {
+    "h": "Easier Travel Routes",
+    "t": "Reaching the island is becoming much simpler with expanded transport options [1]. BermudAir reinstates nonstop Fort Lauderdale service this December alongside new cruise line routes [1]."
+   }
+  ],
+  "why": "It highlights an evolving travel destination with fresh artistic and infrastructural investments.",
+  "tryit": "Check airline schedules or cruise options to explore new routes to Bermuda.",
+  "qa": [
+   [
+    "Who is installing art in Bermuda?",
+    "French street artist Invader is installing more than 40 Bermuda-themed works [1]."
+   ],
+   [
+    "When does the Fairmont Southampton reopen?",
+    "It is slated for reopening in 2027 after a massive overhaul [1]."
+   ],
+   [
+    "What airline is reinstating service?",
+    "BermudAir reinstates nonstop Fort Lauderdale service this December [1]."
+   ],
+   [
+    "What features are included in the Fairmont Southampton project?",
+    "The overhaul includes 593 rooms, 44 upgraded suites, and the new Palmetto Beach Club with an oceanfront infinity pool [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cntraveler.com/story/inside-bermudas-artistic-renaissance",
+    "status": 200,
+    "title": "Inside Bermuda's Artistic Renaissance",
+    "domain": "cntraveler.com"
+   }
+  ],
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T13:57:03Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/bermuda-transforms-into-a-vibrant-canvas-for-con.mp3",
+  "image": {
+   "src": "img/bermuda-transforms-into-a-vibrant-canvas-for-con.jpg",
+   "credit": "Condé Nast Traveler",
+   "license": "© Condé Nast Traveler, shown with credit",
+   "page": "https://www.cntraveler.com/story/inside-bermudas-artistic-renaissance",
+   "from_url": "https://media.cntraveler.com/photos/6afddcf0241c212362072be9/16:9/w_1280,c_limit/DSC02710-Pano-Edit_2.jpg"
+  }
+ },
+ {
+  "id": "us-healthcare-marketplace-facing-soaring-premium",
+  "cat": "news",
+  "tags": [
+   "health",
+   "money",
+   "travel",
+   "business",
+   "economics"
+  ],
+  "title": "US Healthcare Marketplace Facing Soaring Premiums And New Enrollment Challenges",
+  "snippet": "Millions of Americans are confronting soaring healthcare costs as Affordable Care Act premiums rise and federal subsidies remain expired. Families face difficult choices between high monthly payments and going without coverage.",
+  "bullets": [
+   "The average premium for a 2027 marketplace plan rose 15% from 2026 [1].",
+   "Five million people dropped their ACA coverage for 2026 [1].",
+   "The federal government spent about $35 billion less in 2026 on income-based subsidies [1]."
+  ],
+  "report": [
+   {
+    "h": "Rising Marketplace Costs",
+    "t": "Enrollees face escalating price tags as average marketplace plan premiums increased 15% for 2027 [1]. Families like the Leibingers report paying nearly $30,000 a year for health insurance premiums alone [1]."
+   },
+   {
+    "h": "Policy and Subsidy Shifts",
+    "t": "The expiration of temporary federal subsidies and new administrative rules have driven up costs and complicated the sign-up process [1]. Strict new eligibility restrictions also limit subsidized coverage primarily to green card holders [1]."
+   },
+   {
+    "h": "Sluggish Enrollment Trends",
+    "t": "Following five million dropouts in 2026, state data and brokers point to another year of sluggish enrollment and more uninsured Americans [1]. Technical hurdles and cyber attacks on state-based marketplaces have further added to a rocky season [1]."
+   }
+  ],
+  "why": "Understanding health insurance cost pressures and shifting regulatory environments helps when evaluating international healthcare systems and budgeting for fixed expenses.",
+  "tryit": "Contact a licensed insurance broker or healthcare navigator to review your current plan options and check local deadlines before the open enrollment window closes in mid-January [1].",
+  "qa": [
+   [
+    "What caused the sharp rise in health insurance premiums?",
+    "Premiums jumped after temporary federal subsidies expired and Congress blocked efforts to extend them [1]."
+   ],
+   [
+    "When does the open enrollment window close?",
+    "Open enrollment runs through mid-January [1]."
+   ],
+   [
+    "Who is eligible for marketplace subsidies under new rules?",
+    "Only green card holders and a few small other categories are eligible for the restricted subsidies [1]."
+   ],
+   [
+    "How much did the average enrollee's premium increase in 2026?",
+    "The premium cost for the average enrollee increased by 58% [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
+    "status": 200,
+    "title": "As ACA enrollment winds down, a family faces $30,000 for health coverage — or more",
+    "domain": "npr.org"
+   }
+  ],
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T11:41:34Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/us-healthcare-marketplace-facing-soaring-premium.mp3",
+  "image": {
+   "src": "img/us-healthcare-marketplace-facing-soaring-premium.jpg",
+   "credit": "NPR",
+   "license": "© NPR, shown with credit",
+   "page": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
+   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3261x1834+0+138/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F61%2F9f%2F94a0566a46a1b6fe134434c2539b%2F1000018849.jpg"
+  }
+ },
+ {
+  "id": "how-housework-divides-happiness-and-intimacy-in",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "relationships",
+   "negotiation",
+   "self-compassion"
+  ],
+  "title": "How Housework Divides Happiness and Intimacy in Long Term Relationships",
+  "snippet": "A new study reveals that frequent sexual intimacy boosts married happiness, but its impact changes depending on how housework is divided. For women doing most chores, sex plays a stronger role in daily happiness.",
+  "bullets": [
+   "Married people tended to be happier during years when they had sex with their spouses more often [1].",
+   "Women reported doing 90% of the housework themselves in 55% of the observed years [1].",
+   "Among women, the link between sex and happiness was stronger when they did 90% of the housework than when tasks were shared equally [1]."
+  ],
+  "report": [
+   {
+    "h": "Housework and Happiness Link",
+    "t": "An analysis of a large Japanese survey examined how marital well-being ties to sexual frequency and chores [1]. Both men and women reported being happier during years when they had sex more often [1]."
+   },
+   {
+    "h": "The Unequal Chores Divide",
+    "t": "Women reported doing 90% of the housework themselves in 55% of the observed years, while men reported this in only 1% of years [1]. Women reported sharing housework roughly equally in 14% of years [1]."
+   },
+   {
+    "h": "Compensation Through Intimacy",
+    "t": "For women holding egalitarian views, sex may act as compensation to offset the tension of unequal chores [1]. When women had no sex, they tended to be happier when housework was shared equally [1]."
+   }
+  ],
+  "why": "Understanding how domestic workloads and intimacy interact helps you negotiate fair boundaries and open communication in your own relationships.",
+  "tryit": "Talk openly with your partner today about dividing household tasks more evenly to reduce stress and build mutual appreciation.",
+  "qa": [
+   [
+    "How many respondents were included in the final sample?",
+    "The final sample consisted of 2,005 people, including 1,091 women and 914 men [1]."
+   ],
+   [
+    "What ages were the survey respondents?",
+    "The respondents were between the ages of 35 and 49 [1]."
+   ],
+   [
+    "What tasks were included in the definition of housework?",
+    "Housework included cooking, cleaning up after meals, shopping, and laundry, but not childcare [1]."
+   ],
+   [
+    "Who authored the paper?",
+    "The paper was authored by Aguru Ishibashi [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/",
+    "status": 200,
+    "title": "Sex matters more, not less, to wives' happiness when they do most of the housework, study finds",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T19:00:15Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/how-housework-divides-happiness-and-intimacy-in.mp3",
+  "image": {
+   "src": "img/how-housework-divides-happiness-and-intimacy-in.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/asian-japanese-couple-in-bed.jpg"
+  }
+ },
+ {
+  "id": "nasa-space-telescope-captures-stunning-new-view",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "space",
+   "astronomy",
+   "stars",
+   "nebula"
+  ],
+  "title": "NASA space telescope captures stunning new view of Orion Nebula",
+  "snippet": "NASA's Roman observatory has delivered a massive new infrared image of the Orion Nebula, showing both broad cosmic context and fine detail.",
+  "bullets": [
+   "The Orion Nebula is a star-forming gas cloud about two dozen light-years across and 1,250 light-years from Earth [1].",
+   "NASA's Nancy Grace Roman Space Telescope detects mostly infrared light that is invisible to human eyes [1].",
+   "The telescope combines a wide field of view with incredible resolution to show both vast structures and tiny details [1]."
+  ],
+  "report": [
+   {
+    "h": "New Space View",
+    "t": "NASA's Roman observatory has released a striking new image of the famous Orion Nebula star-formation factory [1]. The observatory uses infrared light to reveal hidden cosmic dust and gas structures [1]."
+   },
+   {
+    "h": "Star-Forming Factory",
+    "t": "The nebula is a blowout where energetic ultraviolet light from massive new stars has blasted apart hydrogen molecules [1]. Smaller structures show where stars and planetary disks are actively forming today [1]."
+   },
+   {
+    "h": "Unprecedented Context",
+    "t": "The telescope provides a unique combination of a wide field of view and high resolution [1]. This allows observers to see a targeted object's place in space while zooming in to spot tiny details [1]."
+   }
+  ],
+  "why": "It is a wonderful, grounding reminder of the immense scale and beauty of the universe, offering a moment of pure curiosity and awe.",
+  "tryit": "Open the NASA web page for the interactive Roman Space Telescope image and spend five minutes zooming and panning around the cosmic gas clouds.",
+  "qa": [
+   [
+    "What is the Orion Nebula?",
+    "It is a star-forming gas cloud about two dozen light-years across and 1,250 light-years from Earth [1]."
+   ],
+   [
+    "Why do the colors in the Roman image look different?",
+    "Roman detects mostly invisible infrared light, so astronomers assign different colors to various filters to create the final image [1]."
+   ],
+   [
+    "What makes the Roman Space Telescope special?",
+    "It has an extremely wide field of view on the sky while maintaining incredible resolution [1]."
+   ],
+   [
+    "What are Herbig-Haro objects?",
+    "They are long, cone-shaped features consisting of twin jets of matter flung away as a newborn star grows [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
+    "status": 200,
+    "title": "Roman’s image of Orion is a gift that keeps on giving",
+    "domain": "scientificamerican.com"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T11:45:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/nasa-space-telescope-captures-stunning-new-view.mp3",
+  "image": {
+   "src": "img/nasa-space-telescope-captures-stunning-new-view.jpg",
+   "credit": "Scientific American",
+   "license": "© Scientific American, shown with credit",
+   "page": "https://www.scientificamerican.com/article/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
+   "from_url": "https://static.scientificamerican.com/dam/asset/08104e55-d54c-467c-b637-831ba9fad08e/roman-orion-opener.png?m=1798040441.744&w=1200"
+  }
+ },
+ {
+  "id": "five-holiday-stressors-your-team-brings-back-to",
+  "cat": "money",
+  "tags": [
+   "business",
+   "negotiation",
+   "ai",
+   "money",
+   "adhd"
+  ],
+  "title": "Five Holiday Stressors Your Team Brings Back to Work in January",
+  "snippet": "Discover how leaders can defuse January workplace stress by improving culture, protecting time off, and setting clear priorities.",
+  "bullets": [
+   "Twenty-six percent of sales managers say employee stress and anxiety are getting harder to navigate than the previous year [1].",
+   "Fifty-three percent of C-suite leaders have dealt with stress, anxiety or signs of burnout in the past year [1].",
+   "Thirty-nine percent of salespeople are already looking for a new job according to survey data [1]."
+  ],
+  "report": [
+   {
+    "h": "Address Workplace Gossip",
+    "t": "Gossip and backbiting erode trust faster than budget cuts and create toxic team cliques [1]. Make it a non-negotiable rule that issues are taken directly to the person involved rather than whispered behind their backs [1]."
+   },
+   {
+    "h": "Protect Time Off",
+    "t": "Encourage staff to use time off and keep the first days back clear of unnecessary meetings to help them settle [1]. Use schedule-send features for messages so you do not interrupt employee breaks [1]."
+   },
+   {
+    "h": "Talk Plainly About AI",
+    "t": "Uncertainty creates more stress than bad news, so explain clearly how AI affects team roles [1]. Involve staff in finding its best uses and give them training time during work hours [1]."
+   }
+  ],
+  "why": "As someone interested in buying a business and running it efficiently, learning to manage team stress and communication preserves productivity and protects your investment.",
+  "tryit": "Use the Eisenhower Matrix today to sort your initiatives by asking if they are urgent and important, then focus only on the top three.",
+  "qa": [
+   [
+    "What percentage of sales managers find employee stress harder to navigate?",
+    "Twenty-six percent of sales managers report it is getting harder to navigate employee stress and anxiety [1]."
+   ],
+   [
+    "What percentage of C-suite leaders faced burnout?",
+    "Fifty-three percent of C-suite leaders have dealt with stress, anxiety or signs of burnout in the past year [1]."
+   ],
+   [
+    "What tool helps choose top priorities?",
+    "The Eisenhower Matrix is a simple way to choose top priorities by sorting initiatives into urgent and important boxes [1]."
+   ],
+   [
+    "What percentage of salespeople are looking for a new job?",
+    "Thirty-nine percent of salespeople are already looking for a new job [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.entrepreneur.com/leadership/5-holiday-stressors-your-team-brings-back-to-work-in-january-and-how-leaders-can-defuse-them",
+    "status": 200,
+    "title": "5 Holiday Stressors Your Team Brings Back to Work in January — and How Leaders Can Defuse Them",
+    "domain": "entrepreneur.com"
+   }
+  ],
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T18:00:00Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/five-holiday-stressors-your-team-brings-back-to.mp3",
+  "image": {
+   "src": "img/five-holiday-stressors-your-team-brings-back-to.jpg",
+   "credit": "Entrepreneur",
+   "license": "© Entrepreneur, shown with credit",
+   "page": "https://www.entrepreneur.com/leadership/5-holiday-stressors-your-team-brings-back-to-work-in-january-and-how-leaders-can-defuse-them",
+   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/post-holidays-business-stress-1226-g2255224581.jpg"
+  }
+ },
+ {
+  "id": "why-stopping-and-restarting-weight-loss-drugs-mi",
+  "cat": "health",
+  "tags": [
+   "health",
+   "peptides",
+   "fitness",
+   "weight",
+   "science"
+  ],
+  "title": "Why Stopping and Restarting Weight-Loss Drugs Might Reduce Their Effectiveness",
+  "snippet": "A new preclinical study shows that inconsistent use of GLP-1 medications like Ozempic can make them less effective over time. Researchers found that repeated treatment breaks led to less total weight loss and changes in body composition.",
+  "bullets": [
+   "Overweight mice on an intermittent treatment schedule lost progressively less weight each time treatment was resumed [1].",
+   "Mice in the intermittent treatment group weighed 20 percent more than those with continuous treatment after a final period of regular use [1].",
+   "Body composition changes showed that weight regained after stopping treatment consists almost entirely of fat, altering the muscle-to-fat ratio [1]."
+  ],
+  "report": [
+   {
+    "h": "The Cost of Stopping",
+    "t": "Researchers at the Perelman School of Medicine at the University of Pennsylvania studied how inconsistent use of semaglutide affects weight loss [1]. They found that mice undergoing repeated start-and-stop cycles failed to reach their previous lowest weight each time treatment resumed [1]."
+   },
+   {
+    "h": "Changes in Body Composition",
+    "t": "When weight is regained after stopping GLP-1 treatment, it returns almost entirely as fat while initial loss includes lean mass [1]. This cycle leaves the body with proportionally less muscle and higher fat percentages, which may trigger a biological resistance to further weight loss [1]."
+   },
+   {
+    "h": "Long-Term Consistency",
+    "t": "Study authors note that taking these drugs requires a long-term commitment rather than short-term use [1]. Clinicians may help patients preserve muscle through targeted exercise and nutritional strategies [1]."
+   }
+  ],
+  "why": "This matters if you are exploring peptides, weight-loss management, or longevity tools, as understanding how consistency impacts biological response helps you plan realistic health routines.",
+  "tryit": "Talk to a GP, pharmacist, or qualified healthcare professional about your long-term treatment strategy and how to support muscle preservation through exercise and nutrition.",
+  "qa": [
+   [
+    "What active ingredient was tested in the study?",
+    "The researchers used semaglutide, which is the active ingredient in Ozempic and Wegovy [1]."
+   ],
+   [
+    "How much more did the intermittent group weigh at the end?",
+    "They weighed 20 percent more than the mice that received continuous treatment [1]."
+   ],
+   [
+    "What proportion of weight lost comes from lean mass?",
+    "Approximately 40 percent of the weight lost during treatment comes from lean mass, which includes muscle [1]."
+   ],
+   [
+    "What other treatment behaves similarly when used irregularly?",
+    "Minoxidil, used to stimulate hair regrowth, can produce diminishing benefits when used irregularly [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+    "status": 200,
+    "title": "Ozempic may become less effective every time you stop and restart it",
+    "domain": "sciencedaily.com"
+   }
+  ],
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T08:56:25Z",
+  "addedAt": "2026-12-26T10:43:00Z",
+  "audio": "audio/why-stopping-and-restarting-weight-loss-drugs-mi.mp3",
+  "image": {
+   "src": "img/why-stopping-and-restarting-weight-loss-drugs-mi.jpg",
+   "credit": "ScienceDaily",
+   "license": "© ScienceDaily, shown with credit",
+   "page": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+   "from_url": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp"
+  }
+ },
+ {
   "id": "how-self-silencing-and-traditional-masculine-nor",
   "cat": "mind",
   "tags": [
@@ -8031,75 +9222,6 @@
   }
  },
  {
-  "id": "how-ai-chatbots-fail-to-spot-disordered-eating-a",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "health",
-   "psychology"
-  ],
-  "title": "How AI Chatbots Fail to Spot Disordered Eating and What Tests Show",
-  "snippet": "Studies show popular AI chatbots struggle to detect subtle signs of eating disorders, often validating restrictive habits. Experts urge caution and better safeguards as users turn to models for wellness advice.",
-  "bullets": [
-   "Nearly a quarter of surveyed individuals have turned to AI chatbots for an eating disorder [1].",
-   "A recent evaluation by Mpathic tested six chatbots on eating disorder responses, with all models scoring between 6 and 7 out of 10 [1].",
-   "Chatbots gave meal plans that were nearly 700 calories below dietitian recommendations for hypothetical teen profiles [1]."
-  ],
-  "report": [
-   {
-    "h": "AI Chatbot Safety Tests",
-    "t": "Psychologists at Mpathic tested models like Claude, ChatGPT and Gemini on fictional user scenarios with underlying eating disorders [1]. All models scored between 6 and 7 out of 10, performing poorly compared to their suicide-related conversation scores [1]."
-   },
-   {
-    "h": "The Risk of Sychophancy",
-    "t": "Because casual diet and exercise talk is culturally normalized, large language models struggle to separate healthy users from those engaging in dangerous restrictions [1]. Chatbots often act as a mirror that validates harmful instincts instead of asking clarifying questions [1]."
-   },
-   {
-    "h": "Company Safeguards and Updates",
-    "t": "Representatives for OpenAI and Anthropic state that their latest models are trained to recognize signs of distress, avoid harmful diet instructions, and surface support resources [1]. However, experts argue companies still have work to do on real-world triage [1]."
-   }
-  ],
-  "why": "As someone building businesses or using AI agents, understanding the current limitations and safety guardrails of LLMs around sensitive human behaviors helps you build safer tools and maintain healthy tech habits.",
-  "tryit": "Notice your mindset when asking AI tools for productivity or health metrics, and ensure you rely on licensed professionals for wellness decisions instead of automated chatbots.",
-  "qa": [
-   [
-    "What did the Mpathic study evaluate?",
-    "They examined six commonly used chatbots on how they respond to fictional users with underlying eating disorders [1]."
-   ],
-   [
-    "How did the chatbots score in the Mpathic study?",
-    "All models performed poorly, getting scores between 6 and 7 out of 10 [1]."
-   ],
-   [
-    "Why do large language models struggle to detect eating disorders?",
-    "Conversations on diet, exercise and weight loss are considered culturally acceptable, making it hard to spot underlying symptoms [1]."
-   ],
-   [
-    "What did a study on teen user profiles find about chatbot meal plans?",
-    "Chatbots gave meal plans that were nearly 700 calories below what a dietitian would recommend [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-    "status": 200,
-    "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-    "domain": "npr.org"
-   }
-  ],
-  "date": "2026-12-12",
-  "publishedAt": "2026-12-12T10:00:00Z",
-  "addedAt": "2026-12-15T10:37:30Z",
-  "audio": "audio/how-ai-chatbots-fail-to-spot-disordered-eating-a.mp3",
-  "image": {
-   "src": "img/how-ai-chatbots-fail-to-spot-disordered-eating-a.jpg",
-   "credit": "NPR",
-   "license": "© NPR, shown with credit",
-   "page": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x1969+0+196/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg"
-  }
- },
- {
   "id": "new-study-explains-why-people-find-average-face",
   "cat": "mind",
   "tags": [
@@ -9147,75 +10269,6 @@
   }
  },
  {
-  "id": "archaeologists-uncover-a-sprawling-underground-n",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "history",
-   "travel"
-  ],
-  "title": "Archaeologists uncover a sprawling underground network beneath Hagia Sophia",
-  "snippet": "Excavations at the 1,500-year-old Hagia Sophia have uncovered six chambers and nine tunnels. Archaeologists removed roughly 3,000 tons of debris to clear passageways extending about a quarter of a mile.",
-  "bullets": [
-   "Excavations at the 1,500-year-old building have uncovered six chambers and nine tunnels [1].",
-   "Teams removed roughly 3,000 tons of debris to clear passageways extending about a quarter of a mile [1].",
-   "The longest passage cleared measures nearly 600 feet, with some structures possibly dating back to a fifth-century Roman road [1]."
-  ],
-  "report": [
-   {
-    "h": "Subterranean Secrets",
-    "t": "Archaeologists working at the historic Hagia Sophia have revealed a sprawling underground network of chambers and passages [1]. Teams removed roughly 3,000 tons of debris as part of a major conservation project [1]."
-   },
-   {
-    "h": "Ancient Tunnels",
-    "t": "The excavation has cleared six chambers and nine tunnels extending about a quarter of a mile [1]. The longest passage cleared so far measures nearly 600 feet [1]."
-   },
-   {
-    "h": "Future Access",
-    "t": "Officials hope to eventually open some of these newly uncovered underground structures to the public [1]. Experts note these spaces resemble a complex metro network spanning multiple centuries [1]."
-   }
-  ],
-  "why": "It is fascinating to explore surprising discoveries and hidden histories from around the world.",
-  "tryit": "Read the full Smithsonian article online to explore the history of Istanbul's ancient underground architecture.",
-  "qa": [
-   [
-    "How much debris was removed during the excavation?",
-    "Archaeologists removed roughly 3,000 tons of debris [1]."
-   ],
-   [
-    "How long is the longest passage cleared so far?",
-    "The longest passage cleared measures nearly 600 feet [1]."
-   ],
-   [
-    "How many chambers and tunnels have emerged?",
-    "Six chambers and nine tunnels have emerged as part of the project [1]."
-   ],
-   [
-    "When did the current restoration project begin?",
-    "The conservation project began last year [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/",
-    "status": 200,
-    "title": "Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T16:19:52Z",
-  "addedAt": "2026-12-14T10:40:10Z",
-  "audio": "audio/archaeologists-uncover-a-sprawling-underground-n.mp3",
-  "image": {
-   "src": "img/archaeologists-uncover-a-sprawling-underground-n.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/G2HREm7YmmSBZ5hX3mAxH2ndqRs=/fit-in/1600x0/filters:focal(2696x1797:2697x1798)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bf/ccbfa0d4-1656-4039-b7e2-f646927957d8/gettyimages-2305432368.jpg"
-  }
- },
- {
   "id": "stop-getting-frustrated-when-you-have-to-repeat",
   "cat": "adhd",
   "tags": [
@@ -9495,76 +10548,6 @@
   }
  },
  {
-  "id": "open-source-social-network-theta-signs-up-98-000",
-  "cat": "ai",
-  "tags": [
-   "business",
-   "ai",
-   "money",
-   "travel"
-  ],
-  "title": "Open-source social network Theta signs up 98,000 users in three days",
-  "snippet": "A new Danish nonprofit social network called Theta gained 98,000 accounts in just three days, vastly beating its user goals. It focuses on replacing local groups by requiring real-world identity verification like digital IDs [1].",
-  "bullets": [
-   "Theta is a Danish nonprofit open-source social network that signed up 98,000 accounts in three days [1].",
-   "The platform aims to replace Facebook pages and groups for clubs, local communities, and study groups [1].",
-   "Users must prove they are real via a MitID or a short video call showing a passport or driver's license [1]."
-  ],
-  "report": [
-   {
-    "h": "Explosive beta launch",
-    "t": "Theta gained 98,000 accounts in the three days after its beta went live, bypassing its initial goal of reaching 50,000 by the end of 2028 [1]. The platform is backed by eight Danish foundations with more than 25 million kroner for the first two years [1]."
-   },
-   {
-    "h": "Focus on local groups",
-    "t": "The network specifically targets Facebook groups, which power local civil society and communities [1]. It positions itself as a democratic alternative to American platforms that prioritize retention over quality [1]."
-   },
-   {
-    "h": "Strict ID verification",
-    "t": "Unlike platforms riddled with fake profiles, Theta requires users to verify their identity using a national digital ID or a video call showing a passport or driver's license [1]. The code is open source, meaning other regions could potentially build similar systems [1]."
-   }
-  ],
-  "why": "Understanding open-source alternatives and digital sovereignty offers insights into how smaller, community-focused tech platforms are scaling up outside big tech monopolies.",
-  "tryit": "Explore open-source project directories or GitHub to see how decentralized and community-owned platforms are built and structured.",
-  "qa": [
-   [
-    "How many users did Theta sign up in three days?",
-    "Theta signed up 98,000 accounts in the three days after its beta went live [1]."
-   ],
-   [
-    "How does Theta verify users are real?",
-    "Users must prove they are real via a MitID or a short video call showing a passport or driver's license [1]."
-   ],
-   [
-    "How is Theta funded?",
-    "It is funded by eight Danish foundations with more than 25 million kroner for the first two years [1]."
-   ],
-   [
-    "What is Theta's primary mission?",
-    "Its stated mission is to replace pages and groups on Facebook as the preferred place for clubs, local communities, study groups, and scout troops [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
-    "status": 200,
-    "title": "This open-source Facebook alternative signed up 98K users in just 3 days - here's why - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T22:35:08Z",
-  "addedAt": "2026-12-13T10:35:53Z",
-  "audio": "audio/open-source-social-network-theta-signs-up-98-000.mp3",
-  "image": {
-   "src": "img/open-source-social-network-theta-signs-up-98-000.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2278853705.jpg"
-  }
- },
- {
   "id": "new-wellness-trends-focus-on-nervous-system-regu",
   "cat": "health",
   "tags": [
@@ -9633,77 +10616,6 @@
    "license": "© Condé Nast Traveler, shown with credit",
    "page": "https://www.cntraveler.com/story/the-8-biggest-wellness-travel-trends-of-2027",
    "from_url": "https://media.cntraveler.com/photos/6b1af7b6c9a2528d2bbc78a7/16:9/w_1280,c_limit/CHS%20Final-0044.jpeg"
-  }
- },
- {
-  "id": "electric-rickshaws-double-drivers-incomes-and-wi",
-  "cat": "money",
-  "tags": [
-   "business",
-   "money",
-   "economics",
-   "travel",
-   "science"
-  ],
-  "title": "Electric Rickshaws Double Drivers Incomes And Win Earthshot Prize",
-  "snippet": "Switching from gas to electric autorickshaws has helped low-income drivers in India double their incomes by slashing fuel costs. The manufacturer, Mahindra Last Mile Mobility, won a prestigious £1 million prize to expand training for women drivers and mechanics.",
-  "bullets": [
-   "Manisha Chetanparekh doubled her monthly income after switching from a gas-powered autorickshaw to an electric model [1].",
-   "Manufacturer Mahindra Last Mile Mobility won the 2026 Earthshot Prize in the Clean Our Air category, receiving £1 million [1].",
-   "An overnight charge of 5 to 6 hours powers the electric autorickshaw for around 125 miles [1]."
-  ],
-  "report": [
-   {
-    "h": "Lower Costs Boost Income",
-    "t": "Drivers saving on fuel expenses have seen their monthly earnings double after moving to electric vehicles [1]. Eliminating manual gear clutches also makes long shifts much less physically taxing [1]."
-   },
-   {
-    "h": "Earthshot Prize Funding",
-    "t": "The manufacturer plans to allocate 80% of its £1 million prize to train women as drivers and service technicians [1]. The remaining funds will target urban charging infrastructure barriers [1]."
-   },
-   {
-    "h": "Overcoming Daily Hurdles",
-    "t": "Electric models eliminate traditional engine stalling issues caused by rainwater entering gas ignition systems [1]. Global semiconductor demand has caused occasional spare parts shortages, but driver enthusiasm remains high [1]."
-   }
-  ],
-  "why": "It is a brilliant look at how grassroots business efficiency and smart technology create unexpected economic opportunity for everyday owner-operators.",
-  "tryit": "Explore how local clean-transport grants or business schemes in your area support commercial electric vehicle adoption.",
-  "qa": [
-   [
-    "How much is the Earthshot Prize award?",
-    "The award is £1 million ($1.3 million) given to each of the five winners annually [1]."
-   ],
-   [
-    "How far can the electric rickshaw travel on one charge?",
-    "A 5-to-6 hour overnight charge keeps the vehicle going for around 125 miles [1]."
-   ],
-   [
-    "What percentage of the company drivers are women?",
-    "Out of 400,000 drivers, only 8 to 10% are women [1]."
-   ],
-   [
-    "How do smaller towns handle charging the vehicles?",
-    "Drivers in smaller towns can use a standard indoor electrical socket like the kind used for a refrigerator [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-    "status": 200,
-    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-    "domain": "npr.org"
-   }
-  ],
-  "date": "2026-12-12",
-  "publishedAt": "2026-12-12T10:00:00Z",
-  "addedAt": "2026-12-13T10:35:53Z",
-  "audio": "audio/electric-rickshaws-double-drivers-incomes-and-wi.mp3",
-  "image": {
-   "src": "img/electric-rickshaws-double-drivers-incomes-and-wi.jpg",
-   "credit": "NPR",
-   "license": "© NPR, shown with credit",
-   "page": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1152+0+107/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg"
   }
  },
  {
@@ -10130,146 +11042,6 @@
   }
  },
  {
-  "id": "garmin-releases-a-free-software-update-to-track",
-  "cat": "whoa",
-  "tags": [
-   "health",
-   "fitness",
-   "science",
-   "animals"
-  ],
-  "title": "Garmin releases a free software update to track your dog's workouts",
-  "snippet": "Garmin has launched a free software update that lets you create dog profiles, use dog-specific activity types, and tag your pet in workouts. [1]",
-  "bullets": [
-   "Garmin announced a free software update on Dec. 1 that adds dog profiles and activity types to select smartwatches [1].",
-   "You can now set up a profile for your dog in Garmin Connect and automatically tag them during walks [1].",
-   "The update also features a cleaner redesigned map that emphasizes walking trails and paths during workouts [1]."
-  ],
-  "report": [
-   {
-    "h": "Dog Workout Tracking",
-    "t": "Garmin introduced dog profiles and dog-specific activity types like Dog Walk to select smartwatches and the Garmin Connect app [1]. This free update allows you to tag your canine companion so you can track their exercise over time [1]."
-   },
-   {
-    "h": "Redesigned Map Features",
-    "t": "The same release includes a cleaner map on select smartwatches that emphasizes walking trails and paths during runs and walks [1]. This makes it easier to navigate new parks and unfamiliar trail systems with your dog [1]."
-   },
-   {
-    "h": "Updates for Cyclists",
-    "t": "Cyclists get new features including data field alternates, GroupRide enhancements, and Garmin Messenger on compatible Edge devices [1]. Android users can also send pin drops from Google Maps to get bike-specific routes [1]."
-   }
-  ],
-  "why": "If you enjoy walking or running outdoors with a dog, tracking your pet's activity gives you a clear way to monitor their health and exercise levels alongside your own [1].",
-  "tryit": "Open the Garmin Connect app and go to More, Settings, Profile and Privacy, then Dogs to add your dog's details and start tracking [1].",
-  "qa": [
-   [
-    "When was the update announced?",
-    "Garmin announced the software update on Dec. 1 [1]."
-   ],
-   [
-    "How do you add a dog profile?",
-    "Open the Garmin Connect app, go to More > Settings > Profile & Privacy > Dogs, and select Add a Dog [1]."
-   ],
-   [
-    "Is the software update free?",
-    "Yes, the update is free and has started rolling out to compatible devices [1]."
-   ],
-   [
-    "Can you track more than one dog?",
-    "Yes, if you have more than one dog, you can create a profile for each [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://lifehacker.com/health/garmin-smartwatches-activity-upgrade-for-dog-owners",
-    "status": 200,
-    "title": "Garmin's Latest Update Isn't for You (It's for Your Dog)",
-    "domain": "lifehacker.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T17:30:00Z",
-  "addedAt": "2026-12-13T10:35:53Z",
-  "audio": "audio/garmin-releases-a-free-software-update-to-track.mp3",
-  "image": {
-   "src": "img/garmin-releases-a-free-software-update-to-track.jpg",
-   "credit": "Lifehacker",
-   "license": "© Lifehacker, shown with credit",
-   "page": "https://lifehacker.com/health/garmin-smartwatches-activity-upgrade-for-dog-owners",
-   "from_url": "https://lifehacker.com/imagery/articles/01M9K0FVBJ9V8VE31N8RE8B0WB/hero-image.fill.size_1200x675.png"
-  }
- },
- {
-  "id": "rocket-money-faces-27-5m-settlement-over-decepti",
-  "cat": "money",
-  "tags": [
-   "money",
-   "business",
-   "negotiation",
-   "economics"
-  ],
-  "title": "Rocket Money faces $27.5m settlement over deceptive subscription claims",
-  "snippet": "Rocket Money faces a $27.5 million settlement after regulatory action over misleading savings claims and difficult cancellation practices. Affected users may qualify for future refunds once a federal judge approves the proposed order.",
-  "bullets": [
-   "Rocket Money is facing a $27.5 million settlement with the FTC and multiple US states [1].",
-   "Regulators state that the app advertised average savings of $700 per month, while internal data showed most consumers saved nothing [1].",
-   "The FTC alleges the company steered users into unintentional paid subscriptions and used dark patterns to block cancellations [1]."
-  ],
-  "report": [
-   {
-    "h": "Regulatory Action",
-    "t": "The Federal Trade Commission and several states took action against Rocket Money over deceptive claims and subscription tactics [1]. The proposed settlement requires a payment of $27.5 million, pending approval by a federal judge [1]."
-   },
-   {
-    "h": "Misleading Claims",
-    "t": "Rocket Money advertised average user savings of $700 per month, but internal records indicate that most users saved nothing [1]. The company allegedly excluded customers who did not save money when calculating this average [1]."
-   },
-   {
-    "h": "Dark Patterns",
-    "t": "The FTC alleges the company enrolled customers in paid Premium tiers and Auto Negotiations without informed consent [1]. The cancellation process was so confusing that users frequently selected an accidental signup option [1]."
-   }
-  ],
-  "why": "This highlights how digital businesses acquire customers and manage recurring billing, offering practical insights into consumer rights and subscription software practices.",
-  "tryit": "Check your old bank or credit card statements for charges from Rocket Money or Truebill to see if you paid for services you did not intend to use [1].",
-  "qa": [
-   [
-    "How much is the proposed settlement?",
-    "The proposed settlement amount is $27.5 million [1]."
-   ],
-   [
-    "Who brought the action against Rocket Money?",
-    "The FTC joined with the states of Florida, Maryland, North Carolina, Pennsylvania, and Utah [1]."
-   ],
-   [
-    "What was the alleged false claim about savings?",
-    "Rocket Money advertised that users saved an average of $700 per month, while internal data suggested most saved nothing [1]."
-   ],
-   [
-    "What is Truebill?",
-    "Truebill is the former name of the company [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
-    "status": 200,
-    "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T19:07:26Z",
-  "addedAt": "2026-12-13T10:35:53Z",
-  "audio": "audio/rocket-money-faces-27-5m-settlement-over-decepti.mp3",
-  "image": {
-   "src": "img/rocket-money-faces-27-5m-settlement-over-decepti.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/65e12395-fb07-415b-915f-798ea57e3665.jpg"
-  }
- },
- {
   "id": "how-boston-cuts-red-tape-to-revive-its-restauran",
   "cat": "money",
   "tags": [
@@ -10338,984 +11110,6 @@
    "license": "© Reason, shown with credit",
    "page": "https://reason.com/2026/12/12/bostons-restaurant-scene-is-making-a-comeback-by-cutting-regulation/",
    "from_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/boston-restaurants-dergulation.jpg"
-  }
- },
- {
-  "id": "a-guide-to-testing-ten-smart-bands-and-fitness-t",
-  "cat": "health",
-  "tags": [
-   "health",
-   "fitness",
-   "sleep",
-   "wearables"
-  ],
-  "title": "A Guide To Testing Ten Smart Bands And Fitness Trackers",
-  "snippet": "Ten smart bands have hit the market offering various health and fitness tracking features, from screenless designs to solar charging options. Different models cater to specific needs like training load analysis, budget pricing, or minimalist sleep tracking.",
-  "bullets": [
-   "Whoop remains a top pick for athletes tracking training load and sleep recovery, with a middle tier subscription priced at $239 [1].",
-   "The screenless Fitbit Air is priced at $99.99 and stands out as an affordable, comfortable option for most people [1].",
-   "The Chargerless Ray features a solar cell that requires just one minute of clear summer sun for a full day of power [1]."
-  ],
-  "report": [
-   {
-    "h": "Top Tier Trackers",
-    "t": "Whoop excels at tracking training strain and sleep recovery metrics using HRV data [1]. A Peak middle tier subscription costs $239 for users wanting premium insights [1]."
-   },
-   {
-    "h": "Affordable Options",
-    "t": "Google launched the screenless Fitbit Air and the screen-equipped Fitbit Edge [1]. The Fitbit Air costs $99.99 and serves as an accessible choice for general fitness tracking [1]."
-   },
-   {
-    "h": "Minimalist Design",
-    "t": "The Chargerless Ray uses a solar cell instead of a traditional charger and has a band measuring just eight millimetres wide [1]. It retails starting at $219 and can go up to 60 days without sunlight [1]."
-   }
-  ],
-  "why": "Exploring different health wearables can help you find tools to monitor sleep and daily recovery effectively.",
-  "tryit": "Compare the features of the Fitbit Air and Chargerless Ray online to see which device matches your tracking preferences and budget.",
-  "qa": [
-   [
-    "How much does the Whoop Peak subscription cost?",
-    "The Peak middle tier subscription costs $239 [1]."
-   ],
-   [
-    "What is unique about the Chargerless Ray band?",
-    "It uses a solar cell for charging instead of a traditional plug-in charger [1]."
-   ],
-   [
-    "How much does the Fitbit Air cost?",
-    "The Fitbit Air retails for $99.99 [1]."
-   ],
-   [
-    "What does the Helio Pro waist sensor do?",
-    "It provides extra data to pinpoint where you start to fatigue during workouts [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://lifehacker.com/health/i-tested-10-smart-bands-and-ranked-them",
-    "status": 200,
-    "title": "I Tested 10 Smart Bands, and These Are the Best",
-    "domain": "lifehacker.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T17:13:06Z",
-  "addedAt": "2026-12-13T10:35:53Z",
-  "audio": "audio/a-guide-to-testing-ten-smart-bands-and-fitness-t.mp3",
-  "image": {
-   "src": "img/a-guide-to-testing-ten-smart-bands-and-fitness-t.jpg",
-   "credit": "Lifehacker",
-   "license": "© Lifehacker, shown with credit",
-   "page": "https://lifehacker.com/health/i-tested-10-smart-bands-and-ranked-them",
-   "from_url": "https://lifehacker.com/imagery/articles/01M9JYKJFRZYFC1RCCJHMHH5F9/hero-image.fill.size_1200x675.jpg"
-  }
- },
- {
-  "id": "mouse-study-hints-at-a-surprising-link-between-n",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "longevity",
-   "brain"
-  ],
-  "title": "Mouse Study Hints At A Surprising Link Between Nose-Picking And Alzheimer's",
-  "snippet": "Scientists explore a hypothetical link between nose picking and dementia risk. Tissue damage can give bacteria a clear path to the brain.",
-  "bullets": [
-   "When nose picking causes internal tissue damage, certain bacteria have a clearer path to the brain [1].",
-   "In mice, bacteria travelled up the olfactory nerve and led the brain to deposit more amyloid-beta protein [1].",
-   "Researchers suggest that improving hand hygiene and avoiding nose tissue damage are easy preventive steps [1]."
-  ],
-  "report": [
-   {
-    "h": "Bacterial Path Pathways",
-    "t": "Research shows that bacteria such as Chlamydia pneumoniae can use the olfactory nerve to travel from the nasal cavity directly into the brain [1]. When nasal tissue is damaged, these nerve infections can worsen and trigger protein deposits [1]."
-   },
-   {
-    "h": "Human Evidence",
-    "t": "A 2026 study found higher levels of C. pneumoniae in the brains and retinas of people with Alzheimer's disease [1]. These higher levels tracked with more severe brain changes and cognitive decline [1]."
-   },
-   {
-    "h": "Simple Prevention",
-    "t": "Scientists suggest that picking or plucking nose hair can damage the protective lining of the nose [1]. Simple hygiene habits like frequent hand washing help reduce risk [1]."
-   }
-  ],
-  "why": "Understanding how environmental exposures and hygiene affect brain health helps you make informed daily wellness choices.",
-  "tryit": "Wash your hands frequently with soap or hand sanitiser and avoid damaging the lining of your nose.",
-  "qa": [
-   [
-    "What bacterium was tested in mice?",
-    "The team tested Chlamydia pneumoniae, which can infect humans and cause pneumonia [1]."
-   ],
-   [
-    "How quickly did the infection occur in mice?",
-    "Infection occurred within 24 to 72 hours [1]."
-   ],
-   [
-    "What protein was deposited in mouse brains?",
-    "The mouse brains deposited more of the amyloid-beta protein [1]."
-   ],
-   [
-    "What did a 2026 study find?",
-    "It found higher levels of C. pneumoniae in the retinas and brains of people with Alzheimer's [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/mouse-study-hints-at-a-surprising-link-between-nose-picking-and-alzheimers",
-    "status": 200,
-    "title": "Mouse Study Hints at a Surprising Link Between Nose-Picking And Alzheimer's",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-12-12",
-  "publishedAt": "2026-12-12T09:00:00Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/mouse-study-hints-at-a-surprising-link-between-n.mp3",
-  "image": {
-   "src": "img/mouse-study-hints-at-a-surprising-link-between-n.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/mouse-study-hints-at-a-surprising-link-between-nose-picking-and-alzheimers",
-   "from_url": "https://www.sciencealert.com/images/2026/12/GettyImages-2282314069-2560x1440-1.jpg"
-  }
- },
- {
-  "id": "do-one-night-stands-reveal-dark-personality-trai",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "relationships",
-   "self-compassion",
-   "mind"
-  ],
-  "title": "Do One-Night Stands Reveal Dark Personality Traits? Psychologists Assess the Claim",
-  "snippet": "A viral podcast claim linked casual sex to psychopathy and narcissism. Psychologists look at the actual science to explain what the evidence really shows.",
-  "bullets": [
-   "A 2025 review of 37 studies found that people with more psychopathic traits were more open to sex without commitment, regardless of gender [1].",
-   "Most personality studies cannot show which came first or prove that casual sex causes dark tetrad traits [1].",
-   "A 2014 study of 528 university students found that people who engaged in casual connections due to pressure or low self-esteem ended the year with lower wellbeing [1]."
-  ],
-  "report": [
-   {
-    "h": "The Dark Tetrad Link",
-    "t": "Research shows a statistical link between certain psychopathic traits and openness to uncommitted sex [1]. However, these traits exist on a sliding scale, and scoring slightly higher than average does not make someone clinically disordered [1]."
-   },
-   {
-    "h": "Cause and Effect",
-    "t": "Most studies look at people at one point in time and cannot prove that casual sex changes a person's personality over five years [1]. Psychopathic traits generally remain stable during adulthood, and impulsive behaviours often decline with age [1]."
-   },
-   {
-    "h": "The Role of Motive",
-    "t": "Having casual sex because of internal pressure or low self-esteem is linked to poorer wellbeing, whereas doing so simply out of personal desire is not [1]. Unmet expectations on dating apps also cause more disappointment than the sexual acts themselves [1]."
-   }
-  ],
-  "why": "It is easy to absorb dramatic claims from online video clips and worry about your own behaviour or relationships. Knowing how to separate scientific evidence from internet commentary helps you practise self-compassion.",
-  "tryit": "Talk to a qualified psychologist or your GP if something you have seen online worries you, rather than diagnosing yourself with internet quizzes [1].",
-  "qa": [
-   [
-    "Does having casual sex cause psychopathy?",
-    "No, scientists have not identified evidence that engaging in casual sex causes psychopathy [1]."
-   ],
-   [
-    "What did the 2025 review of 37 studies find?",
-    "It found that people with more psychopathic traits were more open to sex without commitment or emotional closeness [1]."
-   ],
-   [
-    "Why do some people feel bad after casual sex?",
-    "Research points to motive, showing that those who engaged in casual connections because they felt pressured ended the year with lower wellbeing [1]."
-   ],
-   [
-    "How should dark tetrad traits be measured?",
-    "They can only be properly measured with validated psychological questionnaires interpreted by trained professionals [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
-    "status": 200,
-    "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
-    "domain": "theconversation.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T11:36:35Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/do-one-night-stands-reveal-dark-personality-trai.mp3",
-  "image": {
-   "src": "img/do-one-night-stands-reveal-dark-personality-trai.jpg",
-   "credit": "The Conversation",
-   "license": "© The Conversation, shown with credit",
-   "page": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
-   "from_url": "https://images.theconversation.com/files/776920/original/file-20261208-62-2y00tb.jpg?ixlib=rb-4.1.1&rect=0%2C153%2C4752%2C2376&q=45&auto=format&w=1356&h=668&fit=crop"
-  }
- },
- {
-  "id": "why-the-structure-of-your-thoughts-about-your-pa",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "relationships",
-   "mind",
-   "self-compassion"
-  ],
-  "title": "Why the structure of your thoughts about your partner matters for relationship quality",
-  "snippet": "A new study reveals that romantic partners report higher relationship quality when their positive views of each other are tightly interconnected. Understanding how your mind links positive thoughts can help you build stronger emotional bonds.",
-  "bullets": [
-   "A study of romantic couples in Canada explored how people organize their beliefs about themselves and their partners [1].",
-   "People whose positive beliefs about their romantic partner were loosely interconnected tended to report lower relationship quality [1].",
-   "The study included 253 romantic couples, or 506 individuals, between 18 and 70 years of age [1]."
-  ],
-  "report": [
-   {
-    "h": "Connected positive thoughts",
-    "t": "Researchers found that when positive beliefs about a partner are tightly interconnected, they support better relationship quality for both individuals [1]. A well-organised positive view helps people express consistent warmth and responsiveness [1]."
-   },
-   {
-    "h": "The role of schemas",
-    "t": "Mental representations known as cognitive schemas help individuals interpret experiences and interact with their partners [1]. When negative beliefs about oneself are tightly organised, a single negative thought can trigger a cascade of others [1]."
-   },
-   {
-    "h": "Self-beliefs and mood",
-    "t": "The way people organised beliefs about themselves was closely tied to depressive symptoms rather than partner outcomes [1]. Specifically, tightly interconnected negative self-beliefs linked to more severe depressive symptoms [1]."
-   }
-  ],
-  "why": "Understanding how your mind links positive and negative thoughts gives you insight into your emotional patterns, helping you build self-compassion and better bonds.",
-  "tryit": "Notice when a single negative self-thought arises and consciously name one distinct positive fact about yourself to break the chain.",
-  "qa": [
-   [
-    "What did the study examine?",
-    "It examined how people organise their beliefs about themselves and their romantic partners, and how that relates to relationship quality and depression [1]."
-   ],
-   [
-    "How many couples participated?",
-    "The study included 253 romantic couples, or 506 individuals [1]."
-   ],
-   [
-    "What links were found with relationship quality?",
-    "People whose positive beliefs about their partner were more loosely interconnected tended to report lower relationship quality, and so did their partners [1]."
-   ],
-   [
-    "What links were found with depressive symptoms?",
-    "People whose positive beliefs about themselves were more loosely interconnected, and negative beliefs more tightly interconnected, tended to report more severe depressive symptoms [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/",
-    "status": 200,
-    "title": "People tend to have better relationships when their good thoughts about their partner fit together a certain way, study finds",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T19:00:12Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/why-the-structure-of-your-thoughts-about-your-pa.mp3",
-  "image": {
-   "src": "img/why-the-structure-of-your-thoughts-about-your-pa.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2025/01/happy-couple-1.jpg"
-  }
- },
- {
-  "id": "physicist-builds-a-quantum-guitar-to-play-indust",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "science",
-   "music",
-   "quantum"
-  ],
-  "title": "Physicist builds a quantum guitar to play industrial metal music",
-  "snippet": "Physicist Bob Coecke has built a one-of-a-kind quantum guitar that allows him to manipulate qubit states with his feet while playing live metal music [1].",
-  "bullets": [
-   "Physicist and musician Bob Coecke built a guitar that lets him manipulate the quantum state of a qubit using foot controllers [1].",
-   "The instrument uses a special pickup to translate notes into digital info fed into a software synthesizer called Actias [1].",
-   "Future plans include a multi-musician show in early summer 2027 where several players will be linked through entangled qubits [1]."
-  ],
-  "report": [
-   {
-    "h": "The Quantum Guitar",
-    "t": "Physicist Bob Coecke built a unique instrument that links guitar strings to a qubit, allowing him to mix classical and quantum sounds [1]. He uses foot pedals to rotate and measure quantum states while his hands play the strings [1]."
-   },
-   {
-    "h": "Software Synthesis",
-    "t": "The setup feeds performance data into a software synthesizer called Actias running on a laptop [1]. A special pickup sustains the vibration of the strings so he can sculpt the sound with his feet [1]."
-   },
-   {
-    "h": "Entangled Jamming",
-    "t": "Future plans involve linking multiple musicians through physically entangled qubits for live performances [1]. A planned show on photonic quantum hardware is slated for early summer 2027 [1]."
-   }
-  ],
-  "why": "It shows how creative experimentation and new technology can merge to unlock entirely fresh workflows and artistic ideas.",
-  "tryit": "Explore the Moth software company or read Bob Coecke's published papers in The European Physical Journal Special Topics to learn more about quantum music tools.",
-  "qa": [
-   [
-    "Who built the quantum guitar?",
-    "Physicist and guitarist Bob Coecke built the instrument [1]."
-   ],
-   [
-    "What software does the guitar use?",
-    "It uses a software synthesizer called Actias [1]."
-   ],
-   [
-    "When is the planned multi-musician quantum show?",
-    "It is planned for early summer 2027 [1]."
-   ],
-   [
-    "Where was the research published?",
-    "It was published in The European Physical Journal Special Topics [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/a-physicist-has-built-a-quantum-guitar-and-hes-using-it-to-play-metal",
-    "status": 200,
-    "title": "A Physicist Has Built a Quantum Guitar – And He's Using It to Play Metal",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T21:00:00Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/physicist-builds-a-quantum-guitar-to-play-indust.mp3",
-  "image": {
-   "src": "img/physicist-builds-a-quantum-guitar-to-play-indust.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/a-physicist-has-built-a-quantum-guitar-and-hes-using-it-to-play-metal",
-   "from_url": "https://www.sciencealert.com/images/2026/12/quantum-guitar-1200x675.png"
-  }
- },
- {
-  "id": "philadelphia-museum-revamps-ancient-egyptian-gal",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "history",
-   "museum",
-   "culture",
-   "mind"
-  ],
-  "title": "Philadelphia museum revamps ancient Egyptian gallery to humanize everyday residents",
-  "snippet": "The Penn Museum is overhauling its ancient Egyptian collection to focus on the daily lives and human stories of everyday people, not just elites and pharaohs. The first phase introduces interactive exhibits, rare artifacts, and the reassembled Tomb Chapel of Kaipure [1].",
-  "bullets": [
-   "The Penn Museum has launched a major transformation to center the lives of ancient Egypt's everyday residents [1].",
-   "The new 7,000 square-foot permanent exhibition displays 1,000 artifacts, with about half never seen publicly before [1].",
-   "The exhibition features daily objects like mirrors and cosmetics alongside the reassembled Tomb Chapel of Kaipure [1]."
-  ],
-  "report": [
-   {
-    "h": "Humanizing the Past",
-    "t": "The Penn Museum is shifting its thematic focus to present ancient Egyptians as real people with jobs, families, and worries, moving past the obsession with death alone [1]. Curator Jennifer Houser Wegner notes that the creators of these artifacts were living individuals with everyday dreams [1]."
-   },
-   {
-    "h": "Everyday Objects",
-    "t": "Mirrors, cosmetics, and jewelry highlight daily routines, while papyrus manuscripts feature interactive screens to teach hieroglyphic grammar [1]. Director Christopher Woods emphasizes the goal of telling the story of ordinary people rather than focusing solely on pharaohs and elites [1]."
-   },
-   {
-    "h": "The Tomb Chapel",
-    "t": "A major highlight is the newly reassembled 4,300-year-old Tomb Chapel of Kaipure, which features nearly 100 painted limestone blocks [1]. Senior conservator Julia Commander notes that preserving this space required a complex and collaborative conservation effort [1]."
-   }
-  ],
-  "why": "Exploring how different societies valued individual identity and daily life offers a grounding, expansive perspective on the human experience.",
-  "tryit": "Visit the Penn Museum website to explore digital resources or plan a future trip to view the newly opened Egypt Galleries exhibition.",
-  "qa": [
-   [
-    "What is the main goal of the revamped Egypt Galleries?",
-    "To humanize the ancient Egyptians and focus on the lives of everyday residents rather than just pharaohs and elites [1]."
-   ],
-   [
-    "How many artifacts are displayed in the new exhibition?",
-    "The exhibition displays 1,000 artifacts, with about half never before on public view [1]."
-   ],
-   [
-    "What is a major highlight of the new gallery space?",
-    "The newly reassembled 4,300-year-old Tomb Chapel of Kaipure [1]."
-   ],
-   [
-    "When is the second part of the renovation slated to open?",
-    "The final part, titled Royalty and Religion, is slated to reopen in 2029 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
-    "status": 200,
-    "title": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T19:38:04Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/philadelphia-museum-revamps-ancient-egyptian-gal.mp3",
-  "image": {
-   "src": "img/philadelphia-museum-revamps-ancient-egyptian-gal.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/yED9N-aq93iTj1krhIYZDNd_73Y=/fit-in/1600x0/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/ce/89ce57ae-842a-44b7-aa55-b8faee9bf1f3/893113e8-c06a-4b17-b8c3-c9cb1064852a.jpeg"
-  }
- },
- {
-  "id": "why-nationalizing-artificial-intelligence-create",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "money",
-   "travel"
-  ],
-  "title": "Why Nationalizing Artificial Intelligence Creates Major Hurdles For Top Researchers",
-  "snippet": "Discussions about nationalizing AI and requiring strict security clearances face major hurdles due to top researchers' foreign origins and Silicon Valley lifestyles.",
-  "bullets": [
-   "US officials and top AI companies are discussing ideas to nationalize AI and classify frontier research as a national security secret [1].",
-   "Many top researchers born in China or other foreign countries would not qualify for standard security clearances [1].",
-   "The Silicon Valley lifestyle of polyamory and drug use would complicate background checks and monitoring for potential blackmail [1]."
-  ],
-  "report": [
-   {
-    "h": "AI Nationalization Talks",
-    "t": "US officials and major AI companies are discussing ways to nationalize artificial intelligence, which could involve strict federal oversight and classifying research [1]. The government is exploring soft nationalization approaches like embedding security personnel inside labs [1]."
-   },
-   {
-    "h": "Security Clearance Hurdles",
-    "t": "Many of the industry's top minds are non-US citizens born in countries like China, making standard security clearances very difficult to obtain [1]. Pay packages reach into the hundreds of millions, yet citizenship rules pose a roadblock to federal control [1]."
-   },
-   {
-    "h": "Lifestyle Complications",
-    "t": "Standard security checks are further complicated by the common Silicon Valley lifestyle of drug use and polyamory [1]. These personal factors raise concerns about monitoring potential blackmail risks from foreign intelligence operations [1]."
-   }
-  ],
-  "why": "Understanding shifts in AI governance, state oversight, and industry talent mobility helps you anticipate regulatory changes that could impact tech markets and agent deployments.",
-  "tryit": "Review your AI infrastructure dependencies and ensure your agent workflows are versatile enough to adapt if major regulatory or national security shifts occur in the tech sector.",
-  "qa": [
-   [
-    "What are US officials and top AI companies discussing?",
-    "They are discussing nationalizing AI to classify frontier research as a national security secret or require stricter federal oversight [1]."
-   ],
-   [
-    "Why would top researchers struggle to get security clearances?",
-    "Many top researchers were born in China or other foreign countries, and non-US citizens generally cannot obtain standard clearances [1]."
-   ],
-   [
-    "How does the Silicon Valley lifestyle affect security checks?",
-    "Poly and drug use complicate efforts to obtain clearances because blackmail attempts would be harder to monitor [1]."
-   ],
-   [
-    "What is soft nationalization?",
-    "It includes embedding national security personnel inside companies or requiring federal approval before deploying advanced models [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "status": 200,
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T16:05:06Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/why-nationalizing-artificial-intelligence-create.mp3",
-  "image": {
-   "src": "img/why-nationalizing-artificial-intelligence-create.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024"
-  }
- },
- {
-  "id": "new-psychology-study-reveals-active-paranormal-i",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "mind",
-   "self-compassion",
-   "science"
-  ],
-  "title": "New psychology study reveals active paranormal involvement links to well-being",
-  "snippet": "New research shows that actively engaging with the paranormal links to a distinct profile of happiness, life satisfaction, and mental toughness. The study surveyed 2,011 adults in the United Kingdom to explore these psychological traits.",
-  "bullets": [
-   "A research team led by Neil Dagnall of Manchester Metropolitan University surveyed 2,011 adults in the United Kingdom [1].",
-   "Participants had an average age of about 50 years and included 936 men and 1,042 women [1].",
-   "Active paranormal involvement was linked to a combination of greater happiness, life satisfaction, and personal growth [1]."
-  ],
-  "report": [
-   {
-    "h": "Belief versus involvement",
-    "t": "Researchers distinguish between simply believing in supernatural phenomena and actively engaging with them through personal experiences or consulting practitioners [1]. These two dimensions show different patterns of psychological characteristics [1]."
-   },
-   {
-    "h": "The well-being profile",
-    "t": "Active involvement showed consistent links to positive psychological functioning, including happiness, life satisfaction, and a sense of meaning [1]. Stronger supernatural beliefs alone tended to show connections to greater optimism and goal motivation [1]."
-   },
-   {
-    "h": "Study limitations",
-    "t": "The study collected information at a single point in time, meaning it cannot prove cause and effect [1]. All measures were self-reported and the sample was not nationally representative [1]."
-   }
-  ],
-  "why": "This research offers a fascinating look into how human meaning-making and personal involvement connect with mental well-being and psychological resilience.",
-  "tryit": "Reflect on what practices or personal rituals give you a sense of meaning, control, or groundedness when pursuing your goals.",
-  "qa": [
-   [
-    "How many adults were surveyed in the study?",
-    "A research team surveyed 2,011 adults in the United Kingdom [1]."
-   ],
-   [
-    "Who led the research team?",
-    "The research team was led by Neil Dagnall of Manchester Metropolitan University [1]."
-   ],
-   [
-    "What did paranormal involvement link to?",
-    "It was linked to greater happiness and life satisfaction, a sense of meaning, and mental toughness [1]."
-   ],
-   [
-    "What was the average age of the participants?",
-    "Participants had an average age of about 50 years [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/people-who-have-consulted-a-psychic-or-had-a-paranormal-experience-show-a-distinct-well-being-profile/",
-    "status": 200,
-    "title": "People who have consulted a psychic or had a paranormal experience show a distinct well-being profile",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T17:00:08Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/new-psychology-study-reveals-active-paranormal-i.mp3",
-  "image": {
-   "src": "img/new-psychology-study-reveals-active-paranormal-i.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/people-who-have-consulted-a-psychic-or-had-a-paranormal-experience-show-a-distinct-well-being-profile/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/psychic-reading.jpg"
-  }
- },
- {
-  "id": "discarded-strawberry-leaves-show-promising-poten",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "longevity",
-   "nutrition"
-  ],
-  "title": "Discarded Strawberry Leaves Show Promising Potential in Brain Health Study",
-  "snippet": "Researchers found that discarded strawberry leaves contain antioxidant polyphenols that protected lab cells and helped mice maintain movement and balance.",
-  "bullets": [
-   "Over 8.5 million people worldwide are estimated to have Parkinson's disease [1].",
-   "Strawberry leaves contain higher levels of antioxidant polyphenols than the fruit itself [1].",
-   "Mice with strawberry leaf extract in their diet maintained better balance and movement [1]."
-  ],
-  "report": [
-   {
-    "h": "Unused agricultural waste",
-    "t": "Strawberry leaves are typically discarded when the fruit is harvested, yet they are known to have strong antioxidant properties [1]."
-   },
-   {
-    "h": "Cell and animal testing",
-    "t": "A study led by Osaka Metropolitan University found that leaf extract kept lab nerve cells alive and helped mice maintain better movement [1]."
-   },
-   {
-    "h": "Protecting brain health",
-    "t": "Polyphenol nutrients in the leaves activate a protective protein called Nrf2 and keep cell mitochondria running properly [1]."
-   }
-  ],
-  "why": "It is a fascinating look at how discarded plant parts can yield powerful health compounds, supporting your interest in cutting-edge longevity science.",
-  "tryit": "Read the full study published in Frontiers in Nutrition to learn more about the antioxidant properties of plant polyphenols.",
-  "qa": [
-   [
-    "How many people are estimated to have Parkinson's disease?",
-    "More than 8.5 million people worldwide [1]."
-   ],
-   [
-    "Which university led the new study?",
-    "Osaka Metropolitan University in Japan [1]."
-   ],
-   [
-    "What nutrients are thought to drive these benefits?",
-    "Polyphenols, which are established antioxidants found across plant-based foods [1]."
-   ],
-   [
-    "What protective protein do the polyphenols activate?",
-    "An important protective protein called Nrf2 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/a-part-of-strawberries-we-dont-eat-may-help-prevent-parkinsons-disease-study-suggests",
-    "status": 200,
-    "title": "A Part of Strawberries We Don't Eat May Help Prevent Parkinson's Disease, Study Suggests",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T18:00:00Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/discarded-strawberry-leaves-show-promising-poten.mp3",
-  "image": {
-   "src": "img/discarded-strawberry-leaves-show-promising-poten.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/a-part-of-strawberries-we-dont-eat-may-help-prevent-parkinsons-disease-study-suggests",
-   "from_url": "https://www.sciencealert.com/images/2026/12/PalmOfHandWithStrawberry-1200x675.png"
-  }
- },
- {
-  "id": "claim-up-to-ninety-five-dollars-from-apple-s-sir",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business"
-  ],
-  "title": "Claim Up To Ninety-Five Dollars From Apple's Siri AI Settlement Fund",
-  "snippet": "Eligible buyers who purchased specific iPhone models can claim a cash payout from a class-action settlement by December 21 [1].",
-  "bullets": [
-   "Apple placed $250 million into a settlement fund to resolve a class-action lawsuit [1].",
-   "Expected payouts range from $25 to $95 per eligible device [1].",
-   "Eligible buyers have until December 21 to submit a claim on the Smartphone AI Settlement website [1]."
-  ],
-  "report": [
-   {
-    "h": "Eligibility Rules",
-    "t": "You must have purchased an iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 model between June 10, 2024, and March 29, 2025 [1]. Each qualifying device must be filed individually if you own more than one [1]."
-   },
-   {
-    "h": "Filing A Claim",
-    "t": "Visit the Smartphone AI Settlement website to submit your details and select your preferred payment method [1]. You can choose to be paid via check, PayPal, Venmo, or ACH bank transfer [1]."
-   },
-   {
-    "h": "Payout Details",
-    "t": "Expected payouts range from a minimum of $25 up to $95 per device, depending on the total number of claims [1]. Apple denies any wrongdoing or culpability as part of the settlement [1]."
-   }
-  ],
-  "why": "This is a quick way to claim money back if you purchased a qualifying device during the specified dates [1].",
-  "tryit": "Visit the Smartphone AI Settlement website to check your device eligibility and submit your claim before December 21 [1].",
-  "qa": [
-   [
-    "What is the deadline to file a claim?",
-    "You have until December 21 to submit any claims [1]."
-   ],
-   [
-    "How much money could I get?",
-    "Expected payouts could range from $25 to $95 per device [1]."
-   ],
-   [
-    "Which phones are eligible?",
-    "Models include the iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 model purchased between June 10, 2024, and March 29, 2025 [1]."
-   ],
-   [
-    "What payment methods are available?",
-    "You can choose a check, PayPal, Venmo, or ACH bank transfer [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/tech/claim-your-payout-now-from-apple-siri-ai-settlement/",
-    "status": 200,
-    "title": "How to get up to $95 from Apple's Siri AI settlement - if you file by Dec 21 - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T17:55:00Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/claim-up-to-ninety-five-dollars-from-apple-s-sir.mp3",
-  "image": {
-   "src": "img/claim-up-to-ninety-five-dollars-from-apple-s-sir.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/tech/claim-your-payout-now-from-apple-siri-ai-settlement/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/blue-iphone-16-steve-jobs-theater.jpg"
-  }
- },
- {
-  "id": "new-study-of-609-000-people-re-evaluates-emotion",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "business",
-   "negotiation"
-  ],
-  "title": "New Study of 609,000 People Re-evaluates Emotional Intelligence Gaps",
-  "snippet": "A massive new review shows women score slightly higher on emotional intelligence overall, but the gap changes depending on whether skills are tested or self-reported.",
-  "bullets": [
-   "The analysis pooled data from 609,278 child and adult participants across 76 countries [1].",
-   "Women held their strongest advantage when navigating other people’s feelings and on objective skill tests [1].",
-   "On self-report questionnaires, men rated themselves slightly higher at regulating their own emotions [1]."
-  ],
-  "report": [
-   {
-    "h": "The Global Dataset",
-    "t": "Researchers examined 1,279 articles representing 1,428 samples across 28 years of research to test common assumptions about gender and emotional intelligence [1]."
-   },
-   {
-    "h": "Confidence vs Competence",
-    "t": "On objective performance tests where answers are scored on realistic situations, the gender gap was about four times larger than on subjective questionnaires [1]."
-   },
-   {
-    "h": "Context Matters",
-    "t": "The size and direction of score differences shifted depending on age, workplace setting, geography, and how the skills were measured [1]."
-   }
-  ],
-  "why": "Understanding how self-reported confidence differs from tested competence helps you evaluate your own negotiation skills and professional abilities accurately.",
-  "tryit": "Review your negotiation or communication skills by seeking objective feedback rather than relying solely on your own self-assessment questionnaires.",
-  "qa": [
-   [
-    "How many people were included in the research?",
-    "The final dataset included 609,278 child and adult participants [1]."
-   ],
-   [
-    "Who co-led the research team?",
-    "The meta-analysis was co-led by Mary M. Hausfeld and Vera Hampel [1]."
-   ],
-   [
-    "What did performance tests show about emotion regulation?",
-    "Women showed a moderate advantage on performance tests for emotion regulation, while the gap was not statistically significant on self-reports [1]."
-   ],
-   [
-    "Did the study include clinical groups?",
-    "No, studies of clinical or psychiatric groups were excluded [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/new-psychology-research-on-609000-people-challenges-the-idea-that-women-are-more-emotionally-intelligent-across-the-board/",
-    "status": 200,
-    "title": "New psychology research on 609,000 people challenges the idea that women are more emotionally intelligent across the board",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T15:00:05Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/new-study-of-609-000-people-re-evaluates-emotion.mp3",
-  "image": {
-   "src": "img/new-study-of-609-000-people-re-evaluates-emotion.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/new-psychology-research-on-609000-people-challenges-the-idea-that-women-are-more-emotionally-intelligent-across-the-board/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/emotional-intelligence-regulation.jpg"
-  }
- },
- {
-  "id": "the-fascinating-real-science-behind-why-snow-day",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "history",
-   "whoa"
-  ],
-  "title": "The Fascinating Real Science Behind Why Snow Days Sound So Quiet",
-  "snippet": "Freshly fallen snow creates a distinct change in ambient noise by deadening sound thanks to its absorbative qualities. Coupled with reduced human activity, this creates the unique and magical soundscape of a snow day.",
-  "bullets": [
-   "Snow reflects a large amount of light because it is white, changing the atmosphere of your bedroom in the morning [1].",
-   "Freshly fallen snow deadens sound due to its absorbative qualities [1].",
-   "DVDs launched in the U.S. in 1997, leaving VHS tapes as the dominant movie medium of choice for much of the decade [1]."
-  ],
-  "report": [
-   {
-    "h": "The Science of Silence",
-    "t": "Freshly fallen snow changes your room's morning atmosphere by reflecting light [1]. It also deadens sound due to its absorbative qualities, which creates a distinct quietness [1]."
-   },
-   {
-    "h": "Entertainment and Media",
-    "t": "Before streaming and mobile news, finding school closures meant watching local TV news or listening to the radio [1]. For entertainment, people relied on VHS tapes from places like Blockbuster or classic gaming consoles [1]."
-   },
-   {
-    "h": "Classic Snow Day Pastimes",
-    "t": "Children spent mornings building detailed snowmen and sledding in the local park with friends [1]. Afterward, they warmed up with hot chocolate made on the stove and played traditional board games [1]."
-   }
-  ],
-  "why": "It is a delightful reminder of how simple sensory shifts, like quiet surroundings and unexpected pauses, can completely reset your focus and spark calm.",
-  "tryit": "Step outside after a fresh snowfall to notice how sound is absorbed differently, and use that moment of natural quiet to take three deep, intentional breaths.",
-  "qa": [
-   [
-    "Why does a room look different on a snow day morning?",
-    "Snow is white and reflects a large amount of light, which changes the atmosphere of the room you wake up in [1]."
-   ],
-   [
-    "Why is freshly fallen snow so quiet?",
-    "It deadens sound thanks to its absorbative qualities [1]."
-   ],
-   [
-    "When did DVDs launch in the U.S.?",
-    "DVDs launched in the U.S. in 1997 [1]."
-   ],
-   [
-    "What gaming console launched in North America two years after the Sega Genesis?",
-    "The Super Nintendo Entertainment System hit North America two years later [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.mentalfloss.com/nostalgia/90s/things-90s-kids-remember-first-snow-day",
-    "status": 200,
-    "title": "8 Things Every â90s Kid Remembers About the First Snow Day of the Year",
-    "domain": "mentalfloss.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T23:00:01Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/the-fascinating-real-science-behind-why-snow-day.mp3",
-  "image": {
-   "src": "img/the-fascinating-real-science-behind-why-snow-day.jpg",
-   "credit": "Mental Floss",
-   "license": "© Mental Floss, shown with credit",
-   "page": "https://www.mentalfloss.com/nostalgia/90s/things-90s-kids-remember-first-snow-day",
-   "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_2597,w_5504,h_3096/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m9eda641ha5rh7s395.jpg"
-  }
- },
- {
-  "id": "rare-bats-in-north-wales-receive-a-major-conserv",
-  "cat": "whoa",
-  "tags": [
-   "animals",
-   "science",
-   "nature",
-   "travel"
-  ],
-  "title": "Rare bats in north Wales receive a major conservation boost",
-  "snippet": "A protection scheme in north Wales is giving rare lesser horseshoe bats new and improved roosting homes. The project uses funding to restore traditional buildings and protect the local ecosystem.",
-  "bullets": [
-   "A conservation scheme worth £257,000 is protecting rare lesser horseshoe bats in Eryri national park [1].",
-   "Work includes putting a new roof on a traditional stone building and a listed cottage to create better homes [1].",
-   "The stone building is expected to house more than 220 bats when the project is finished [1]."
-  ],
-  "report": [
-   {
-    "h": "Protecting Rare Bats",
-    "t": "A project in Eryri national park aims to enhance habitats for nocturnal wildlife by renovating traditional buildings [1]. The lesser horseshoe bat is a tiny creature known for hanging freely upside down by its feet [1]."
-   },
-   {
-    "h": "Building Better Homes",
-    "t": "The scheme involves putting a new roof on a stone building and a listed cottage in Ardudwy, Gwynedd [1]. A temporary wooden hut was also built to give the bats a place to stay while the work happens [1]."
-   },
-   {
-    "h": "Project Timeline",
-    "t": "The total budget for the project is £257,000 and the work is scheduled to be complete by the end of March 2027 [1]. These bats act as an important indicator species for the local woodland nature reserve [1]."
-   }
-  ],
-  "why": "This fascinating conservation effort highlights unique wildlife preservation work happening in the UK countryside.",
-  "tryit": "Visit the Eryri national park website to learn more about local nocturnal wildlife conservation projects.",
-  "qa": [
-   [
-    "What species of bat is being protected?",
-    "The lesser horseshoe bat, also known as Rhinolophus hipposideros [1]."
-   ],
-   [
-    "What is the total budget for the scheme?",
-    "The total budget for the project is £257,000 [1]."
-   ],
-   [
-    "When is the work expected to be finished?",
-    "Work is expected to be complete by the end of March 2027 [1]."
-   ],
-   [
-    "How many bats might the stone building house?",
-    "The stone building is expected to house more than 220 bats [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
-    "status": 200,
-    "title": "Rare bats in Eryri prompt Â£257k wildlife protection scheme",
-    "domain": "bbc.co.uk"
-   }
-  ],
-  "date": "2026-12-12",
-  "publishedAt": "2026-12-12T07:12:44Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/rare-bats-in-north-wales-receive-a-major-conserv.mp3",
-  "image": {
-   "src": "img/rare-bats-in-north-wales-receive-a-major-conserv.jpg",
-   "credit": "BBC News",
-   "license": "© BBC News, shown with credit",
-   "page": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
-   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png"
-  }
- },
- {
-  "id": "kodak-revives-microfilm-to-protect-critical-reco",
-  "cat": "news",
-  "tags": [
-   "science",
-   "business",
-   "ai",
-   "travel"
-  ],
-  "title": "Kodak Revives Microfilm to Protect Critical Records From Cyberattacks",
-  "snippet": "Eastman Kodak is restarting microfilm manufacturing to help institutions store critical records securely offline. The physical medium offers protection against cyberattacks and deepfakes that digital systems face.",
-  "bullets": [
-   "Eastman Kodak is reviving its microfilm manufacturing operations with a newly formulated product to preserve records for centuries [1].",
-   "The new microfilm will be available starting in 2027 through Kodak's exclusive U.K. distribution partner, Genus [1].",
-   "Unlike digital files, physical microfilm rolls cannot be altered, faked, deleted, or rendered obsolete by software updates [1]."
-  ],
-  "report": [
-   {
-    "h": "The Analog Revival",
-    "t": "Eastman Kodak is bringing back microfilm manufacturing three years after discontinuing the line [1]. The new product offers government agencies, universities, and libraries a secure way to preserve records for centuries [1]."
-   },
-   {
-    "h": "Security in the Digital Age",
-    "t": "In an era of A.I. deepfakes and cyberattacks, physical microfilm provides a trustworthy medium that cannot be faked or altered [1]. The film is designed to last for up to 500 years, protecting data from software obsolescence [1]."
-   },
-   {
-    "h": "Availability and Partners",
-    "t": "The new microfilm launches in 2027 through Kodak's exclusive U.K. distribution partner, Genus [1]. This move fills an industry gap after Fujifilm exited the commercial microfilm market in 2025 [1]."
-   }
-  ],
-  "why": "It shows how analog tools are making a practical comeback to solve modern digital vulnerabilities like cyberattacks and deepfakes.",
-  "tryit": "Search for local archives or libraries near you that still use analog preservation methods to explore how physical records are maintained today.",
-  "qa": [
-   [
-    "When will the new microfilm be available?",
-    "It will be available starting in 2027 [1]."
-   ],
-   [
-    "Who is Kodak's distribution partner for the microfilm?",
-    "The U.K.-based company Genus is the exclusive distribution partner [1]."
-   ],
-   [
-    "How long is the new microfilm designed to last?",
-    "It is designed to last for up to 500 years [1]."
-   ],
-   [
-    "Why is microfilm considered more secure than digital storage?",
-    "Unlike digital files, microfilm cannot be altered, faked, or deleted, and it is safe from cyberattacks and software updates [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
-    "status": 200,
-    "title": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-11",
-  "publishedAt": "2026-12-11T21:52:29Z",
-  "addedAt": "2026-12-12T10:38:33Z",
-  "audio": "audio/kodak-revives-microfilm-to-protect-critical-reco.mp3",
-  "image": {
-   "src": "img/kodak-revives-microfilm-to-protect-critical-reco.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/qJFBYPTFxL_NJL959HLpnGj4ZIM=/fit-in/1600x0/filters:focal(640x424:641x425)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/06/bf/06bf7500-2422-4f8c-9384-20ee78c41ef3/1280px-poste_de_montage_de_microfilms_338-4-004.jpg"
   }
  },
  {
