@@ -1,5 +1,635 @@
 [
  {
+  "id": "private-meta-ai-comments-reveal-bold-predictions",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "money",
+   "economics"
+  ],
+  "title": "Private Meta AI comments reveal bold predictions on future automation",
+  "snippet": "Private remarks by Meta's chief AI officer offer a stark look at how automation could reshape business and the broader economy.",
+  "bullets": [
+   "Alexandr Wang spoke about AI capabilities at an event hosted by investment firm Greenoaks [1].",
+   "He suggested that AI could become better than humans at building businesses [1].",
+   "Greenoaks founder Neil Mehta stated he challenged Wang to explore provocative scenarios [1]."
+  ],
+  "report": [
+   {
+    "h": "Private AI Remarks",
+    "t": "Private remarks made by Alexandr Wang at a Greenoaks event offer a different perspective on automation than public narratives [1]. The discussion lasted about 45 minutes [1]."
+   },
+   {
+    "h": "Business and Economy",
+    "t": "Wang predicted that AI could outperform humans in building businesses and potentially alter economic structures [1]. He joined Meta partly out of concern that a few giants might drain the rest of the economy [1]."
+   },
+   {
+    "h": "Context and Debate",
+    "t": "Wang later apologized on X for offensive language used during the talk [1]. Interviewer Neil Mehta noted the conversation was designed to be provocative and explore uncomfortable scenarios [1]."
+   }
+  ],
+  "why": "This matters if you are exploring how AI agents and automation will impact future business models and market dynamics.",
+  "tryit": "Read the article source details to understand how venture investors and tech leaders discuss long-term automation trends.",
+  "qa": [
+   [
+    "Who made the private remarks about AI?",
+    "Alexandr Wang, Meta's 29-year-old chief AI officer [1]."
+   ],
+   [
+    "Where did the discussion take place?",
+    "At an event hosted by the investment firm Greenoaks [1]."
+   ],
+   [
+    "How long did the discussion run?",
+    "About 45 minutes [1]."
+   ],
+   [
+    "What did Wang apologize for on X?",
+    "For his language during the private discussion [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "status": 200,
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T00:02:26Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/private-meta-ai-comments-reveal-bold-predictions.mp3",
+  "image": {
+   "src": "img/private-meta-ai-comments-reveal-bold-predictions.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+  }
+ },
+ {
+  "id": "how-speaking-speed-shapes-first-impressions-and",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "mind",
+   "business",
+   "negotiation",
+   "ai"
+  ],
+  "title": "How Speaking Speed Shapes First Impressions and Career Opportunities",
+  "snippet": "New psychology research reveals that people who talk faster are perceived as more extraverted. However, context matters greatly, as fast speech is only read as social comfort when people already seem relaxed.",
+  "bullets": [
+   "Researchers found that listeners hear quick speech as a sign of social comfort and high extraversion [1].",
+   "In a mock hiring task, a faster voice made a job candidate more appealing for sales work but not for a solitary office job [1].",
+   "Combining all studies, researchers expressed the overall link as a correlation where zero means no relationship and one means a perfect one [1]."
+  ],
+  "report": [
+   {
+    "h": "The Speed of Speech",
+    "t": "Studies show that speaking tempo shapes how listeners judge personality traits like extraversion [1]. Faster talkers consistently receive higher extraversion ratings from listeners [1]."
+   },
+   {
+    "h": "Context Changes Meaning",
+    "t": "Quick speech can be read as either social energy or nervousness depending on the situation [1]. When a speaker was described as socially uneasy, talking faster made almost no difference to perceived extraversion [1]."
+   },
+   {
+    "h": "Hiring and Job Roles",
+    "t": "A faster voice increased a candidate's appeal for a social sales job but made no significant difference for a solitary administrative role [1]. Hiring managers may quietly favor faster talkers for public-facing roles using the exact same words [1]."
+   }
+  ],
+  "why": "Understanding how vocal delivery influences perception can help you adjust your communication style during negotiations, sales pitches, or job interviews.",
+  "tryit": "Practice adjusting your speaking pace during your next low-stakes phone call or voice note to notice how delivery affects engagement.",
+  "qa": [
+   [
+    "Does talking faster make people seem more extraverted?",
+    "Yes, research published in Personality and Social Psychology Bulletin found that people who talk faster tend to come across as more extraverted [1]."
+   ],
+   [
+    "Did speaking speed affect hiring decisions?",
+    "Yes, a faster version of a job interview made a candidate seem more extraverted and raised interest in hiring her for a social sales job [1]."
+   ],
+   [
+    "Does context change how fast speech is perceived?",
+    "Yes, fast speech is interpreted as social comfort when someone seems relaxed, but it can register as nervous tension if the speaker is uneasy [1]."
+   ],
+   [
+    "What was the average extraversion score for the faster computer-generated voice?",
+    "Those who heard the faster voice gave higher extraversion scores, averaging 5.80 compared with 5.29 for the slower clip [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/how-fast-you-talk-shapes-whether-others-see-you-as-extraverted-new-psychology-research-finds-but-context-matters/",
+    "status": 200,
+    "title": "How fast you talk shapes whether others see you as extraverted, new psychology research finds, but context matters",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T17:00:34Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/how-speaking-speed-shapes-first-impressions-and.mp3",
+  "image": {
+   "src": "img/how-speaking-speed-shapes-first-impressions-and.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/how-fast-you-talk-shapes-whether-others-see-you-as-extraverted-new-psychology-research-finds-but-context-matters/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/man-talking.jpg"
+  }
+ },
+ {
+  "id": "local-surroundings-change-how-relationships-impa",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "relationships",
+   "science"
+  ],
+  "title": "Local Surroundings Change How Relationships Impact Your Overall Life Satisfaction",
+  "snippet": "New research shows that having a romantic partner matters less to life satisfaction in areas with more single people. Regional norms shape how we evaluate our happiness.",
+  "bullets": [
+   "Psychologists analyzed data from more than 380,000 adults in Great Britain [1].",
+   "The life satisfaction gap between partnered and single people was smaller in regions with lower relationship rates [1].",
+   "Single individuals faced lower satisfaction in regions with stronger conservative beliefs and religious affiliation [1]."
+  ],
+  "report": [
+   {
+    "h": "Large Scale Analysis",
+    "t": "Researchers examined a dataset from over 380,000 adults in Great Britain to understand how relationship status affects well-being [1]. On average, partnered individuals reported higher life satisfaction than single counterparts by about half a standard deviation [1]."
+   },
+   {
+    "h": "The Regional Match",
+    "t": "The team found that the satisfaction gap changes depending on the area [1]. Specifically, the gap was larger in regions with higher relationship rates and smaller in regions with lower relationship rates [1]."
+   },
+   {
+    "h": "Social Contexts Matter",
+    "t": "In regions with stronger conservative beliefs and religious affiliation, single individuals reported lower satisfaction [1]. The authors note that regional norms and social expectations influence how people evaluate their life situations [1]."
+   }
+  ],
+  "why": "Understanding how local environments and social expectations shape well-being offers useful self-compassion regarding your own life choices and surroundings.",
+  "tryit": "Reflect on how your local community or social circles influence your daily perspective, and consider seeking out peer groups whose lifestyle matches your own values.",
+  "qa": [
+   [
+    "How many adults were included in the study?",
+    "More than 380,000 adults in Great Britain were analyzed [1]."
+   ],
+   [
+    "Who led the research team?",
+    "The study was led by psychologist Tita Gonzalez Avilés from Otto Friedrich University in Germany [1]."
+   ],
+   [
+    "Where were the findings published?",
+    "The research has been published in Psychological Science [1]."
+   ],
+   [
+    "Did the findings hold up in smaller areas?",
+    "Yes, the effect stood up when researchers replicated their analysis across neighborhoods in London [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/one-factor-could-mean-having-a-romantic-partner-matters-less-to-your-life-satisfaction",
+    "status": 200,
+    "title": "Are People in Relationships Happier? A Study of 382,000 Adults Reveals a Surprising Pattern",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T14:00:00Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/local-surroundings-change-how-relationships-impa.mp3",
+  "image": {
+   "src": "img/local-surroundings-change-how-relationships-impa.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/one-factor-could-mean-having-a-romantic-partner-matters-less-to-your-life-satisfaction",
+   "from_url": "https://www.sciencealert.com/images/2026/12/GettyImages-569569553-1-2560x1440-1.jpg"
+  }
+ },
+ {
+  "id": "inside-nvidia-s-massive-ai-startup-investments-a",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business",
+   "negotiation",
+   "economics"
+  ],
+  "title": "Inside Nvidia's Massive AI Startup Investments and Venture Deals",
+  "snippet": "Nvidia has fueled the artificial intelligence boom through hundreds of startup investments and strategic partnerships. The chipmaker has backed major labs, robotics firms, and data center developers globally.",
+  "bullets": [
+   "Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024 [1].",
+   "The chipmaker joined a $30 billion funding round for OpenAI in March 2026 [1].",
+   "Nvidia acquired AI developer platform Hugging Face for $12.93 billion in September 2026 [1]."
+  ],
+  "report": [
+   {
+    "h": "Active AI Investing",
+    "t": "Nvidia has become one of the busiest investors in the tech industry, backing foundational AI labs, coding assistants, and robotics companies [1]. Its corporate fund, NVentures, has also significantly increased its investment pace [1]."
+   },
+   {
+    "h": "Mega Funding Rounds",
+    "t": "The chipmaker has participated in colossal funding rounds exceeding $100 million, including massive investments in OpenAI, Anthropic, and xAI [1]. Startups are raising massive early rounds so frequently that industry observers have dubbed them coconut rounds [1]."
+   },
+   {
+    "h": "Infrastructure and Robotics",
+    "t": "Beyond software, Nvidia backs physical AI, humanoid robotics makers like Figure AI, and critical data center developers such as Crusoe [1]. These strategic bets help secure the expansive infrastructure required to run modern AI workloads [1]."
+   }
+  ],
+  "why": "Understanding where major market makers like Nvidia deploy capital highlights emerging commercial opportunities and growth sectors in the AI ecosystem.",
+  "tryit": "Review the list of backed startups in the article to identify potential software tools, coding assistants like Cursor, or platform APIs you can leverage in your own projects this week.",
+  "qa": [
+   [
+    "How many investment deals did Nvidia participate in during 2026?",
+    "Nvidia participated in 139 investment deals in 2026 [1]."
+   ],
+   [
+    "When did Nvidia acquire Hugging Face?",
+    "Nvidia acquired Hugging Face for $12.93 billion in September 2026 [1]."
+   ],
+   [
+    "How much was OpenAI valued at when Nvidia backed its $122 billion round?",
+    "Nvidia invested $30 billion into OpenAI's mammoth $122 billion funding round in March 2026 [1]."
+   ],
+   [
+    "What is a coconut round?",
+    "It is a new term for seed rounds worth over a billion dollars or Series A companies less than one year old [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "status": 200,
+    "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T16:05:00Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/inside-nvidia-s-massive-ai-startup-investments-a.mp3",
+  "image": {
+   "src": "img/inside-nvidia-s-massive-ai-startup-investments-a.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+  }
+ },
+ {
+  "id": "anthropic-disables-system-scanning-module-after",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business",
+   "tech"
+  ],
+  "title": "Anthropic Disables System-Scanning Module After Privacy Backlash Over Claude Apps",
+  "snippet": "Anthropic deactivated a data-collection module called Umber Finch across its desktop and mobile apps after a developer exposed its system-scanning capabilities. The company apologized for the overreach, stating that fewer than 10% of users were affected.",
+  "bullets": [
+   "Anthropic disabled a data-collection module named Umber Finch following user backlash on X [1].",
+   "The software was able to scan for 136 different types of system information [1].",
+   "The company stated that the test ran from Dec. 15 to Dec. 27 and affected fewer than 10% of accounts [1]."
+  ],
+  "report": [
+   {
+    "h": "Privacy Overreach Revealed",
+    "t": "Anthropic issued an apology after a developer discovered code in the Claude desktop app that scanned for system information [1]. The software, called Umber Finch, was also present in Claude's iOS and Android apps [1]."
+   },
+   {
+    "h": "Scope of the Scan",
+    "t": "The module could scan for 136 different types of information, including IP addresses, Windows license statuses, and disk encryption details [1]. Anthropic explained the test was meant to detect fake accounts created to bypass region limits [1]."
+   },
+   {
+    "h": "Data Purged and Apology Issued",
+    "t": "The company stated that the collected test information has been purged and that chat contents or keystrokes were not accessed [1]. Cybersecurity experts noted that companies should use caution when trusting third-party AI tools with system access [1]."
+   }
+  ],
+  "why": "Understanding how AI tools interact with local systems helps you maintain secure operations when building businesses with AI.",
+  "tryit": "Review the permissions and access levels of any AI tools installed on your desktop or mobile devices today.",
+  "qa": [
+   [
+    "What was the name of the data-collection module?",
+    "It was called Umber Finch [1]."
+   ],
+   [
+    "How many types of information could it scan for?",
+    "It could scan for 136 different types of information [1]."
+   ],
+   [
+    "Were enterprise accounts affected?",
+    "No enterprise accounts were affected [1]."
+   ],
+   [
+    "What did Anthropic say the test was designed to do?",
+    "It was designed to help identify fake accounts created to circumvent region limits or bans [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/",
+    "status": 200,
+    "title": "Anthropic Disables System-Scanning Software on Claude Apps - CNET",
+    "domain": "cnet.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T22:15:22Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/anthropic-disables-system-scanning-module-after.mp3",
+  "image": {
+   "src": "img/anthropic-disables-system-scanning-module-after.jpg",
+   "credit": "CNET",
+   "license": "© CNET, shown with credit",
+   "page": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/",
+   "from_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2261973888.jpeg"
+  }
+ },
+ {
+  "id": "mathematicians-unlock-how-cats-purr-with-new-mod",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "science",
+   "animals",
+   "robotics",
+   "mathematics"
+  ],
+  "title": "Mathematicians Unlock How Cats Purr With New Model",
+  "snippet": "Scientists at the University of Sussex have built a mathematical model explaining how cats keep purring after petting stops. The findings could help improve robotics and veterinary checks.",
+  "bullets": [
+   "Mathematicians Konstantin Blyuss and Yuliya Kyrychko from the University of Sussex proposed a new hypothesis about cat purrs [1].",
+   "Their mathematical model shows how brain signals and airflow can work together to create and sustain purring [1].",
+   "The underlying ideas from this research could be useful for robotics and low-maintenance mechanical systems [1]."
+  ],
+  "report": [
+   {
+    "h": "Solving A Feline Mystery",
+    "t": "Researchers at the University of Sussex proposed a new mathematical model to explain cat purring [1]. Their study shows how airflow can keep vocal folds vibrating while the brain helps start them [1]."
+   },
+   {
+    "h": "The Science Of Hysteresis",
+    "t": "Simulations suggest petting triggers two brain signals, with the second signal lasting longer than the first [1]. This temporary memory bias is a scientific concept known as hysteresis [1]."
+   },
+   {
+    "h": "Wider Uses In Robotics",
+    "t": "The underlying idea that a controller can steer a body doing the work itself could help robotics [1]. It also suggests ways to manage loud purrs during veterinary heartbeat readings [1]."
+   }
+  ],
+  "why": "This research shows how mathematical modelling and control systems can solve complex biological puzzles, offering interesting parallels for autonomous agent design and robotics.",
+  "tryit": "Read the study published in Physical Review E to understand how simple control inputs can sustain complex repetitive actions in mechanical or digital systems [1].",
+  "qa": [
+   [
+    "Who developed the mathematical model?",
+    "Mathematicians Konstantin Blyuss and Yuliya Kyrychko from the University of Sussex in the UK proposed the hypothesis [1]."
+   ],
+   [
+    "Where was the study published?",
+    "The study detailing the hypothesis was published in Physical Review E [1]."
+   ],
+   [
+    "What scientific concept explains the extended purring?",
+    "It is called hysteresis, which is a temporary memory biased towards recent activity [1]."
+   ],
+   [
+    "What practical use do the researchers suggest for veterinary clinics?",
+    "The findings could point to an easy way of getting purring to stop when it interferes with heartbeat readings [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/scientists-have-developed-a-mathematical-model-of-how-cats-purr",
+    "status": 200,
+    "title": "Scientists Have Developed a Mathematical Model of How Cats Purr",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T13:00:00Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/mathematicians-unlock-how-cats-purr-with-new-mod.mp3",
+  "image": {
+   "src": "img/mathematicians-unlock-how-cats-purr-with-new-mod.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/scientists-have-developed-a-mathematical-model-of-how-cats-purr",
+   "from_url": "https://www.sciencealert.com/images/2026/12/Close-Up-Of-Black-And-White-Cat-Purring-While-Being-Held-1200x675.png"
+  }
+ },
+ {
+  "id": "sony-updates-privacy-policy-to-train-ai-models-o",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business"
+  ],
+  "title": "Sony Updates Privacy Policy To Train AI Models On Player Data",
+  "snippet": "Sony updated its privacy policy to allow personal information and gameplay data to train artificial intelligence and machine-learning models. Players received email notices months after the updates officially took effect.",
+  "bullets": [
+   "Sony updated its global privacy policy to state that personal information could be used for developing and training artificial intelligence models [1].",
+   "The policy changes quietly took effect on Sept. 29, though emails informing players were sent out months later [1].",
+   "The data collected includes account details, information about games played, and details from linked third-party companies [1]."
+  ],
+  "report": [
+   {
+    "h": "Policy Update Details",
+    "t": "Sony sent emails to players detailing an update to its global privacy policy allowing personal info to train AI [1]. The changes officially took effect on Sept. 29, but users were only notified months later [1]."
+   },
+   {
+    "h": "Data Being Used",
+    "t": "The collected information covers account details, specific game data, and records received from linked third-party companies [1]. Sony stated this data helps develop and optimize new AI tools and user interfaces [1]."
+   },
+   {
+    "h": "Industry AI Push",
+    "t": "Sony and AMD have collaborated on Project Amethyst since 2024 to improve game performance using machine learning [1]. Other tech giants like Microsoft and Google are also integrating generative AI into gaming systems [1]."
+   }
+  ],
+  "why": "Understanding how major tech companies utilize user data for artificial intelligence helps you navigate data privacy terms when building products or using platforms.",
+  "tryit": "Review the privacy policies and data collection settings of the digital accounts and gaming platforms you use regularly.",
+  "qa": [
+   [
+    "When did the policy changes take effect?",
+    "The changes took effect on Sept. 29 [1]."
+   ],
+   [
+    "What data can Sony collect for AI training?",
+    "It can include account information, data about games played, and details from linked third-party companies [1]."
+   ],
+   [
+    "When did Sony and AMD start collaborating on Project Amethyst?",
+    "They have collaborated on Project Amethyst since 2024 [1]."
+   ],
+   [
+    "Do users need to take action for the policy changes?",
+    "No action is needed from players for these changes to take effect [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/",
+    "status": 200,
+    "title": "Your PlayStation Data May Be Training Sony’s AI - CNET",
+    "domain": "cnet.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T21:02:38Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/sony-updates-privacy-policy-to-train-ai-models-o.mp3",
+  "image": {
+   "src": "img/sony-updates-privacy-policy-to-train-ai-models-o.jpg",
+   "credit": "CNET",
+   "license": "© CNET, shown with credit",
+   "page": "https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/",
+   "from_url": "https://www.cnet.com/wp-content/uploads/sites/2/004bfb4a-6adf-4a3c-a275-8824378c32a1.jpg"
+  }
+ },
+ {
+  "id": "rare-all-white-giant-panda-tracked-into-adulthoo",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "animals",
+   "whoa"
+  ],
+  "title": "Rare all-white giant panda tracked into adulthood by researchers",
+  "snippet": "Researchers in China tracked a rare all-white giant panda for seven years as it grew into an adult. The male bear, which has pink eyes and nose hinting at albinism, is thriving despite lacking traditional camouflage [1].",
+  "bullets": [
+   "An approximately 9-year-old all-white panda in China has surprisingly survived into adulthood [1].",
+   "Researchers deployed 135 motion-activated infrared cameras to capture 466 photos and videos of the bear [1].",
+   "Scientists plan to gather material from the white pandas' feces for genetic testing [1]."
+  ],
+  "report": [
+   {
+    "h": "Tracking an albino panda",
+    "t": "Scientists published findings from a seven-year monitoring effort studying a rare all-white giant panda in China's Giant Panda National Park [1]. The alabaster animal was first spotted in 2019 when it was about 2 years old [1]."
+   },
+   {
+    "h": "Cameras capture growth",
+    "t": "A total of 135 motion-activated infrared cameras captured 466 photos and videos of the bear growing up from April 2019 to April 2026 [1]. The male bear successfully reached adulthood at around 5 or 6 years old [1]."
+   },
+   {
+    "h": "Genetic testing plans",
+    "t": "Researchers noted the adult bear has a pink nose and irises, hinting at albinism, a rare genetic condition [1]. Scientists plan to gather material from the white pandas' feces for genetic testing to learn more about the trait [1]."
+   }
+  ],
+  "why": "It is a fascinating natural discovery that showcases wildlife resilience and ongoing scientific tracking methods [1].",
+  "tryit": "Read the published findings in the journal Ecology and Evolution to learn more about wildlife monitoring techniques [1].",
+  "qa": [
+   [
+    "How old is the white panda?",
+    "It is approximately 9 years old [1]."
+   ],
+   [
+    "Where does the panda live?",
+    "It lives in Giant Panda National Park in central China [1]."
+   ],
+   [
+    "What features suggest albinism?",
+    "It has a pink nose and irises [1]."
+   ],
+   [
+    "How many all-white pandas are known?",
+    "It is one of just two known all-white pandas [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+    "status": 200,
+    "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T20:00:54Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/rare-all-white-giant-panda-tracked-into-adulthoo.mp3",
+  "image": {
+   "src": "img/rare-all-white-giant-panda-tracked-into-adulthoo.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/Z1AJhk8xxLs2aTxLaGmcqM57dhU=/fit-in/1600x0/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg"
+  }
+ },
+ {
+  "id": "lincolnshire-woodland-project-on-track-for-half",
+  "cat": "calm",
+  "tags": [
+   "nature",
+   "calm",
+   "science",
+   "uk"
+  ],
+  "title": "Lincolnshire woodland project on track for half a million trees",
+  "snippet": "A major tree planting project in Lincolnshire aims to reach 500,000 trees soon, helping boost low local woodland coverage.",
+  "bullets": [
+   "A project aiming to plant 750,000 trees in Lincolnshire is on course to reach 500,000 in the ground during the next planting season [1].",
+   "Tree coverage in Lincolnshire is one of the lowest in the UK at 4%, compared to a national average of 13% [1].",
+   "Forestry England has planted three million trees since 2021 over a total area of 2,000 hectares, with half of that area in Lincolnshire [1]."
+  ],
+  "report": [
+   {
+    "h": "Reaching a Milestone",
+    "t": "A project in Lincolnshire aiming to plant 750,000 trees is expected to hit 500,000 planted trees during the next planting season [1]. Local authorities are working alongside the government, landowners and the Woodland Trust to achieve this goal [1]."
+   },
+   {
+    "h": "Boosting Low Coverage",
+    "t": "Lincolnshire currently has one of the lowest tree coverage rates in the UK at 4%, well below the national average of 13% [1]. Forestry England statistics show that half of the new woodland area developed by the government in the last five years is located in the county [1]."
+   },
+   {
+    "h": "Creating New Habitats",
+    "t": "Recent planting efforts include 1,500 trees added near a veteran Oak tree in Biscathorpe in the Lincolnshire Wolds [1]. Project officers note that these new broadleaf and native habitats help improve biodiversity and create resilient landscapes [1]."
+   }
+  ],
+  "why": "This inspiring environmental project shows how large-scale, long-term planning can systematically improve local ecosystems and natural spaces.",
+  "tryit": "Visit a local woodland or park this week to appreciate natural habitats and take a calm, restorative break outdoors.",
+  "qa": [
+   [
+    "How many total trees does the Lincolnshire project aim to plant?",
+    "The project aims to plant 750,000 trees, which is around one for every person in Lincolnshire [1]."
+   ],
+   [
+    "What is the current tree coverage in Lincolnshire?",
+    "Tree coverage in Lincolnshire is 4%, which is one of the lowest rates in the UK [1]."
+   ],
+   [
+    "How many trees has Forestry England planted since 2021?",
+    "Forestry England has planted three million trees since 2021 over a total area of 2,000 hectares [1]."
+   ],
+   [
+    "Where were 1,500 trees recently planted?",
+    "The 1,500 trees were planted in early December near a veteran Oak tree in Biscathorpe in the Lincolnshire Wolds [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
+    "status": 200,
+    "title": "New Lincolnshire woodland on course for half a million trees",
+    "domain": "bbc.co.uk"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T10:19:59Z",
+  "addedAt": "2026-12-30T10:35:53Z",
+  "audio": "audio/lincolnshire-woodland-project-on-track-for-half.mp3",
+  "image": {
+   "src": "img/lincolnshire-woodland-project-on-track-for-half.jpg",
+   "credit": "BBC News",
+   "license": "© BBC News, shown with credit",
+   "page": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
+   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e73a/live/1b46d3a0-fb09-11f1-a65e-c357c97eeb8b.jpg"
+  }
+ },
+ {
   "id": "how-two-creators-turned-childhood-ideas-into-a-c",
   "cat": "adhd",
   "tags": [
@@ -11329,629 +11959,6 @@
    "license": "© The Conversation, shown with credit",
    "page": "https://theconversation.com/christmas-lights-could-be-turned-down-and-used-differently-to-help-protect-night-skies-298413",
    "from_url": "https://images.theconversation.com/files/778043/original/file-20261211-62-3d3zqd.jpg?ixlib=rb-4.1.1&rect=0%2C60%2C1000%2C500&q=45&auto=format&w=1356&h=668&fit=crop"
-  }
- },
- {
-  "id": "fish-linked-to-lower-risk-of-depression-in-new-s",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "psychology"
-  ],
-  "title": "Fish Linked to Lower Risk of Depression in New Study",
-  "snippet": "Researchers examined how meat consumption relates to mental health and found fish linked to a lower risk of depression.",
-  "bullets": [
-   "Researchers examined existing research on how meat consumption relates to depression and anxiety [1].",
-   "One analysis found that people who consumed more fish had a 17% lower risk of depression [1].",
-   "The review team evaluated 22 previous studies to understand these dietary links [1]."
-  ],
-  "report": [
-   {
-    "h": "Fish and Depression",
-    "t": "Researchers at George Mason University examined existing studies on meat consumption and mental health [1]. Fish emerged as the food most consistently linked to a lower risk of depression [1]."
-   },
-   {
-    "h": "Nutrients and Brain Health",
-    "t": "Meat and fish supply nutrients like protein, iron, zinc, and vitamin B12 that support brain health [1]. Fish also provides omega-3 fatty acids, which may support brain function and help regulate inflammation [1]."
-   },
-   {
-    "h": "Need for Caution",
-    "t": "Scientists caution that current evidence is not strong enough to guide dietary recommendations or replace mental health care [1]. Many studies rely on participant memory and capture diet at just one point in time [1]."
-   }
-  ],
-  "why": "This matters because understanding the links between diet, brain health, and mood helps you make informed choices about your daily nutrition.",
-  "tryit": "Talk to a GP or registered dietitian if you want to discuss how nutritional choices fit into your overall health and well-being.",
-  "qa": [
-   [
-    "What did the research find about fish?",
-    "One analysis found that people who consumed more fish had a 17% lower risk of depression [1]."
-   ],
-   [
-    "How many studies were reviewed?",
-    "The team reviewed 22 previous studies [1]."
-   ],
-   [
-    "Can diet replace mental health care?",
-    "No, the researchers note that dietary choices should not be viewed as a replacement for mental health care [1]."
-   ],
-   [
-    "Who led the review?",
-    "Esther Park served as the review's lead author [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-    "status": 200,
-    "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
-    "domain": "sciencedaily.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T04:25:00Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/fish-linked-to-lower-risk-of-depression-in-new-s.mp3",
-  "image": {
-   "src": "img/fish-linked-to-lower-risk-of-depression-in-new-s.jpg",
-   "credit": "ScienceDaily",
-   "license": "© ScienceDaily, shown with credit",
-   "page": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-   "from_url": "https://www.sciencedaily.com/images/1920/raw-meat-and-fish-salmon-beef-pork-chicken.webp"
-  }
- },
- {
-  "id": "scientists-engineered-a-fabric-that-cools-skin-b",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "fitness",
-   "skin"
-  ],
-  "title": "Scientists Engineered a Fabric That Cools Skin by Up to 12 Degrees",
-  "snippet": "Researchers have designed a new textile called Anti-B that uses radiative cooling and chitosan to keep skin significantly cooler than cotton while suppressing bacteria.",
-  "bullets": [
-   "The new fabric is called Anti-B and helps keep the human body dramatically cooler than cotton [1].",
-   "Anti-B achieves a high solar reflectance of 95.6 percent, compared to 65.9 percent for cotton [1].",
-   "In tests, Anti-B made artificial skin 12.3 degrees Celsius cooler than artificial skin covered by cotton [1]."
-  ],
-  "report": [
-   {
-    "h": "Cooling Through Radiation",
-    "t": "The new textile works by reflecting incoming sunlight while releasing body heat in the form of invisible infrared radiation [1]. It combines the low-cost polymer polyoxymethylene with chitosan derived from discarded shrimp and crab shells [1]."
-   },
-   {
-    "h": "Dramatic Temperature Drops",
-    "t": "Outdoor tests showed the material made artificial skin 12.3 degrees Celsius cooler than cotton and 6.2 degrees Celsius cooler than Tyvek [1]. A human volunteer wearing a shirt modified with an Anti-B patch found the skin underneath was up to 5.1 degrees Celsius cooler than the rest of the shirt [1]."
-   },
-   {
-    "h": "Antibacterial Protection",
-    "t": "The material suppresses bacteria to handle sweat and maintain hygiene during use [1]. Tests showed Anti-B substantially reduced viable bacterial counts across four tested species compared to cotton [1]."
-   }
-  ],
-  "why": "Understanding new developments in advanced textiles helps you spot emerging cooling gear and materials for high-heat environments or outdoor travel.",
-  "tryit": "Read the study in Microsystems and Nanoengineering to learn more about how radiative cooling and chitosan are combined in advanced textiles.",
-  "qa": [
-   [
-    "What is the new fabric called?",
-    "The fabric is called Anti-B [1]."
-   ],
-   [
-    "How does Anti-B cool the body?",
-    "It exploits radiative cooling by reflecting incoming sunlight and releasing body heat as invisible infrared radiation [1]."
-   ],
-   [
-    "What natural material is used in Anti-B?",
-    "It incorporates chitosan derived from discarded shrimp and crab shells to suppress bacteria [1]."
-   ],
-   [
-    "How much cooler was artificial skin under Anti-B compared to cotton?",
-    "It was 12.3 degrees Celsius cooler [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/scientists-engineered-a-fabric-that-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-    "status": 200,
-    "title": "Scientists Engineered a Fabric That Cools Skin by Up to 12 Degrees Celsius in Extreme Heat",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T09:00:00Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/scientists-engineered-a-fabric-that-cools-skin-b.mp3",
-  "image": {
-   "src": "img/scientists-engineered-a-fabric-that-cools-skin-b.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/scientists-engineered-a-fabric-that-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-   "from_url": "https://www.sciencealert.com/images/2026/12/cooling-textile.jpg"
-  }
- },
- {
-  "id": "restoring-a-frank-lloyd-wright-masterpiece-damag",
-  "cat": "news",
-  "tags": [
-   "science",
-   "history",
-   "architecture",
-   "design",
-   "travel"
-  ],
-  "title": "Restoring a Frank Lloyd Wright Masterpiece Damaged by Expansive Clay",
-  "snippet": "The last remaining Frank Lloyd Wright home in Mississippi is undergoing a major restoration to open to the public by late 2028 after decades of shifting clay caused structural damage.",
-  "bullets": [
-   "The 1954 residence known as Fountainhead is managed by the Mississippi Museum of Art [1].",
-   "Shifting Yazoo clay beneath the property caused cracks across floors, walls and the copper roof [1].",
-   "The 3,558-square-foot house was built without right angles using a grid of 60- and 120-degree angles [1]."
-  ],
-  "report": [
-   {
-    "h": "Historic Home Restoration",
-    "t": "The single-level Usonian home in Jackson, Mississippi, is set to open for public tours in late 2028 [1]. Preservation architect Belinda Stewart is leading the complex repair project [1]."
-   },
-   {
-    "h": "Unique Architectural Design",
-    "t": "Frank Lloyd Wright designed the four-bedroom house in 1948 to follow the contours of a sloping lot [1]. The interior features Heart Tidewater Red Cypress wood walls and built-in furniture instead of conventional sheetrock or paint [1]."
-   },
-   {
-    "h": "Battling Expansive Clay",
-    "t": "The structure suffered damage due to Yazoo clay, which expands up to twice its size when wet and contracts when dry [1]. Repair teams plan to complete assessments by the end of 2026 and overhaul drainage systems [1]."
-   }
-  ],
-  "why": "This fascinating architectural recovery highlights creative problem-solving in engineering and heritage preservation.",
-  "tryit": "Explore architectural case studies online to see how modern engineers stabilise historic buildings on difficult soils.",
-  "qa": [
-   [
-    "When is Fountainhead expected to open to the public?",
-    "It is aiming to open for public tours in late 2028 [1]."
-   ],
-   [
-    "What caused the structural damage to the house?",
-    "An expansive soil known as Yazoo clay caused the house to shift and crack over decades [1]."
-   ],
-   [
-    "Who designed the residence?",
-    "Frank Lloyd Wright designed the house in 1948 for oilman J. Willis Hughes [1]."
-   ],
-   [
-    "When is construction scheduled to begin?",
-    "Construction is scheduled to begin in summer 2027 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
-    "status": 200,
-    "title": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-15",
-  "publishedAt": "2026-12-15T21:23:18Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/restoring-a-frank-lloyd-wright-masterpiece-damag.mp3",
-  "image": {
-   "src": "img/restoring-a-frank-lloyd-wright-masterpiece-damag.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/FtL1qwgmyQjP8a1pAnBvpfix6W8=/fit-in/1600x0/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3f/29/3f29f306-4c88-4004-aa44-f3c50d5af44f/f1.jpg"
-  }
- },
- {
-  "id": "new-british-sign-language-signs-created-for-one",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "science"
-  ],
-  "title": "New British Sign Language signs created for one hundred key artificial intelligence terms",
-  "snippet": "Deaf students, scientists, and teachers have developed one hundred new British Sign Language signs for artificial intelligence terms. This new shared vocabulary helps clear communication and removes barriers in technical fields.",
-  "bullets": [
-   "One hundred artificial intelligence terms now have dedicated signs in British Sign Language [1].",
-   "A team of Deaf teachers, sign linguists, and computer experts created the glossary with support from the Royal Society and the University of Edinburgh [1].",
-   "A video glossary demonstrating and explaining each sign is available on the Scottish Sensory Centre website [1]."
-  ],
-  "report": [
-   {
-    "h": "New BSL Terms",
-    "t": "Terms like deepfakes and machine learning now have dedicated signs in British Sign Language [1]. Until now, people had to fingerspell technical words letter by letter [1]."
-   },
-   {
-    "h": "Clearing Communication",
-    "t": "A group of Deaf teachers and computer experts developed these signs with the University of Edinburgh and the Royal Society [1]. The update helps engineers and interpreters focus on discussions rather than translation [1]."
-   },
-   {
-    "h": "Accessing Resources",
-    "t": "A video glossary showing each sign and its meaning is hosted on the Scottish Sensory Centre website [1]. This project aims to encourage more deaf people to enter careers in data and technology [1]."
-   }
-  ],
-  "why": "This matters if you follow technological advancements and want to see how clear communication tools improve access across technical industries.",
-  "tryit": "Visit the Scottish Sensory Centre website to view the video glossary and explore the new signs.",
-  "qa": [
-   [
-    "How many new artificial intelligence terms were given signs?",
-    "One hundred terms were given new dedicated signs [1]."
-   ],
-   [
-    "Which organisations supported the development of the glossary?",
-    "The Royal Society and the University of Edinburgh supported the project [1]."
-   ],
-   [
-    "Where can the video glossary be found?",
-    "It can be found on the Scottish Sensory Centre website [1]."
-   ],
-   [
-    "Why was the new glossary created?",
-    "It was created to give BSL users a greater voice in debates about artificial intelligence and to make abstract technical ideas clearer [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
-    "status": 200,
-    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-    "domain": "bbc.co.uk"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T06:21:05Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/new-british-sign-language-signs-created-for-one.mp3",
-  "image": {
-   "src": "img/new-british-sign-language-signs-created-for-one.jpg",
-   "credit": "BBC News",
-   "license": "© BBC News, shown with credit",
-   "page": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
-   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg"
-  }
- },
- {
-  "id": "smart-holiday-alternatives-for-2027-beyond-the-u",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "business",
-   "money"
-  ],
-  "title": "Smart Holiday Alternatives For 2027 Beyond The Usual Med Getaways",
-  "snippet": "Looking to switch off in 2027 without the usual stress, flight disruption, or crowded tourist traps? Discover expert-backed holiday options ranging from scenic rail journeys and river cruises to boutique UK spa breaks.",
-  "bullets": [
-   "Exodus Adventure Travels offers trips ranging from challenging treks to gentle wildlife spotting in Costa Rica [1].",
-   "Scenic river cruises average £710 a night for two people on the Rhine in June 2027 including transport [1].",
-   "Darwin Escapes offers grown-up UK woodland retreats for an average of £50 per person per night [1]."
-  ],
-  "report": [
-   {
-    "h": "Adventure And Rail Trips",
-    "t": "Tour operators like Exodus Adventure Travels take care of logistics for complex long-haul trips and Arctic expeditions [1]. Rail packages with providers like Audley and Byway help travellers avoid airport queues while offering relaxed scenic journeys through Europe or Canada [1]."
-   },
-   {
-    "h": "River Cruises And Parks",
-    "t": "River cruises provide smaller boats that dock closer to city centres compared to massive ocean liners [1]. Meanwhile, top-rated UK holiday parks such as Darwin Escapes offer luxury lodges and treehouses for around £50 per person per night [1]."
-   },
-   {
-    "h": "Booking Tools And Spas",
-    "t": "Independent booking tools like Skyscanner and Google Hotels help compare flight and accommodation prices efficiently [1]. For weekend relaxation, spa hotels like the Brend Collection include full pool and sauna access with standard room-only stays [1]."
-   }
-  ],
-  "why": "Planning breaks efficiently helps clear mental bandwidth for your business goals and ensures your downtime is genuinely restorative.",
-  "tryit": "Check Skyscanner with its price comparison filters or Google Hotels to research upcoming travel dates and track price drops.",
-  "qa": [
-   [
-    "What do top-rated rail providers offer?",
-    "Providers like Audley and Byway offer package rail trips that let you slow down and avoid the hassle of reservation systems [1]."
-   ],
-   [
-    "How much do top UK holiday parks cost?",
-    "Couples in a survey reported costs averaging less than £90 per person per night, with providers like Darwin Escapes averaging £50 [1]."
-   ],
-   [
-    "Which flight comparison tool is recommended?",
-    "Skyscanner is recommended as a flight-comparison site with useful filters and price indicators [1]."
-   ],
-   [
-    "Do spa hotels always include pool access?",
-    "Not always, as some mega-brands like Hilton charge extra, whereas recommended providers like Brend Collection include it in room-only stays [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/5-holidays-to-try-in-2027-aNNw55V3JhHz",
-    "status": 200,
-    "title": "5 holidays to try in 2027 - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T07:01:00Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/smart-holiday-alternatives-for-2027-beyond-the-u.mp3",
-  "image": {
-   "src": "img/smart-holiday-alternatives-for-2027-beyond-the-u.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/5-holidays-to-try-in-2027-aNNw55V3JhHz",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/2f2a853cae7e-which-shortstravel.jpg"
-  }
- },
- {
-  "id": "new-study-links-educational-chatbot-use-to-lower",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "adhd",
-   "science",
-   "psychology"
-  ],
-  "title": "New study links educational chatbot use to lower teen cognitive scores",
-  "snippet": "Teens using homework-focused AI apps scored lower on memory and vocabulary tests than peers. Researchers note this could reflect cognitive offloading or that struggling students seek out help [1].",
-  "bullets": [
-   "Teens using educational chatbot apps scored nearly 9 points lower on an overall cognitive index than nonusers [1].",
-   "Differences were most pronounced in vocabulary comprehension and episodic memory [1].",
-   "General-purpose and social companion chatbot apps showed no statistically significant connection to lower cognitive scores [1]."
-  ],
-  "report": [
-   {
-    "h": "Tracking Teen AI Apps",
-    "t": "Researchers analyzed smartphone data from 780 adolescents to examine how different types of AI apps relate to thinking skills [1]. They sorted generative AI apps into general-purpose, educational, or social companion categories [1]."
-   },
-   {
-    "h": "Cognitive Score Differences",
-    "t": "Teens using educational AI chatbots averaged 100.3 on an overall composite measure, compared with 109.1 among nonusers [1]. The study points out that teens who already face academic challenges may simply be more drawn to these apps for support [1]."
-   },
-   {
-    "h": "The Offloading Question",
-    "t": "Scientists suggest that using chatbots to generate immediate answers might reduce independent mental practice like recall and reasoning [1]. However, the cross-sectional design cannot determine whether AI use precedes lower scores or follows pre-existing struggles [1]."
-   }
-  ],
-  "why": "Understanding how AI alters problem-solving and focus helps you design better agent prompts that guide you through tasks rather than doing all the thinking for you.",
-  "tryit": "Set your AI agent or chatbot prompts to act as a Socratic tutor that asks guiding questions instead of giving direct answers.",
-  "qa": [
-   [
-    "Did general-purpose chatbots show lower cognitive scores?",
-    "No, associations between cognitive performance and general-purpose or companion chatbots were not statistically significant [1]."
-   ],
-   [
-    "What specific thinking skills stood out in the findings?",
-    "Differences were most pronounced in vocabulary comprehension and episodic memory [1]."
-   ],
-   [
-    "What is cognitive offloading?",
-    "It involves outsourcing mental work like recall and reasoning to tools instead of practicing it independently [1]."
-   ],
-   [
-    "Does this prove AI makes teens less intelligent?",
-    "No, researchers emphasize the study does not show AI makes teenagers less intelligent, as teens with pre-existing difficulties may be more likely to seek help [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-    "status": 200,
-    "title": "Teens using educational AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
-    "domain": "psypost.org"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T01:00:48Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/new-study-links-educational-chatbot-use-to-lower.mp3",
-  "image": {
-   "src": "img/new-study-links-educational-chatbot-use-to-lower.jpg",
-   "credit": "PsyPost",
-   "license": "© PsyPost, shown with credit",
-   "page": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/teen-using-laptop-for-homework.jpg"
-  }
- },
- {
-  "id": "massive-global-health-study-reveals-almost-every",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "nutrition"
-  ],
-  "title": "Massive Global Health Study Reveals Almost Everyone Eats Too Little Fruit",
-  "snippet": "A huge global analysis reveals that fewer than 1 percent of adults worldwide eat enough fruit daily. Not eating enough fruit ranks as the top dietary cause of lost healthy years.",
-  "bullets": [
-   "Fewer than 1 percent of adults globally consume at least 345 grams of fruit a day [1].",
-   "Inadequate fruit intake topped the list of dietary factors contributing to lost healthy life years [1].",
-   "Poor diet was linked to an estimated 7.34 million deaths globally among adults aged 25 and older in 2023 [1]."
-  ],
-  "report": [
-   {
-    "h": "Global Fruit Shortfall",
-    "t": "A major study published in The Lancet Public Health reviewed diets across 204 countries and territories from 1990 to 2023 [1]. It found that fewer than 1 percent of adults reach the intake level associated with the lowest disease risk [1]."
-   },
-   {
-    "h": "Impact on Health",
-    "t": "Eating too little fruit accounted for 47.9 million lost years of healthy life, ranking ahead of high sodium and low whole grains [1]. Cardiovascular disease took the heaviest toll, contributing to 5.9 million diet-linked deaths [1]."
-   },
-   {
-    "h": "Daily Benchmarks",
-    "t": "The benchmark intake of 345 grams translates to about 2 to 2.5 cups of fruit per day [1]. This amount can be met by eating a large apple and a medium banana, or an orange, a kiwi, and a cup of strawberries [1]."
-   }
-  ],
-  "why": "Understanding global dietary data helps you focus on simple, high-impact nutritional adjustments like adding an extra piece of fruit to your daily routine.",
-  "tryit": "Add one piece of fresh fruit, such as an apple or a banana, to your daily routine today to help close your personal nutritional gap.",
-  "qa": [
-   [
-    "How much fruit is recommended for the lowest disease risk?",
-    "The study uses a reference level of 345 grams of fruit per day [1]."
-   ],
-   [
-    "What is the main dietary cause of lost years of healthy life?",
-    "A diet low in fruit topped the list of dietary factors contributing to that burden [1]."
-   ],
-   [
-    "How many deaths were linked to poor diet in 2023?",
-    "Poor diet was linked to an estimated 7.34 million deaths among adults 25 and older [1]."
-   ],
-   [
-    "What was the average daily fruit intake in the Caribbean?",
-    "The average daily fruit intake in the Caribbean was 219.9 grams [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
-    "status": 200,
-    "title": "There's One Thing Almost All of Us Should Be Eating More Of, Massive Global Health Study Reveals",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T06:38:20Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/massive-global-health-study-reveals-almost-every.mp3",
-  "image": {
-   "src": "img/massive-global-health-study-reveals-almost-every.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
-   "from_url": "https://www.sciencealert.com/images/2026/10/Woman_Wearing_Green_Eating_And_Looking_Content.jpg"
-  }
- },
- {
-  "id": "sustainably-eating-your-way-across-florida-s-low",
-  "cat": "travel",
-  "tags": [
-   "travel"
-  ],
-  "title": "Sustainably Eating Your Way Across Florida’s Lower Keys",
-  "snippet": "Explore the vibrant local food scene along the Overseas Highway, where working marinas double as dining rooms and restaurants serve fresh, sustainably sourced seafood [1].",
-  "bullets": [
-   "Working marinas along the Overseas Highway double as dining rooms with menus that change with the tide [1].",
-   "Many local spots offer to cook your day's catch for dinner if you have spent the day fishing [1].",
-   "Several venues focus on sustainably sourced seafood, including stone crab claws where the crabs are returned to the water to grow new ones [1]."
-  ],
-  "report": [
-   {
-    "h": "Harbor Dining",
-    "t": "Stretches of open water give way to smaller islands where working marinas double as dining rooms and tiki bars overlook harbors [1]. Visitors can enjoy peel-and-eat shrimp, ceviche, and seasonal stone crab claws [1]."
-   },
-   {
-    "h": "Sustainable Catch",
-    "t": "Fishing boats return stone crabs to the water after harvesting claws, giving them a chance to grow them back [1]. Restaurants like the Bent Prop pledge to serve only sustainably sourced seafood [1]."
-   },
-   {
-    "h": "Local Specialties",
-    "t": "Venues across Stock Island, Cudjoe Key, and Summerland Key offer inventive dishes like hogfish sandwiches and local lobster mac and cheese [1]. Some spots even invite you to bring in your own day's catch to be cooked for dinner [1]."
-   }
-  ],
-  "why": "It is a great travel inspiration piece for discovering unique culinary spots and sustainable local dining experiences.",
-  "tryit": "Research local sustainable dining spots and regional seafood specialties when planning your next coastal trip.",
-  "qa": [
-   [
-    "What happens to stone crab crabs after harvesting?",
-    "Fishing boats return the crabs to the water after harvesting the claws, giving them a chance to grow them back [1]."
-   ],
-   [
-    "Can you bring your own fish to be cooked?",
-    "Yes, if you have spent the day fishing, you can find a restaurant that will cook up your catch for dinner [1]."
-   ],
-   [
-    "What is a specialty at Safe Harbor Marina?",
-    "The house specialty is the Killer Hogfish Sandwich, with hogfish, Swiss cheese, onions, and mushrooms piled on Cuban bread [1]."
-   ],
-   [
-    "Where is Square Grouper located?",
-    "It is located at mile marker 22.5 on Cudjoe Key [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.atlasobscura.com/articles/sustainably-eating-your-way-across-the-lower-keys",
-    "status": 200,
-    "title": "Sustainably Eating Your Way Across Florida’s Lower Keys",
-    "domain": "atlasobscura.com"
-   }
-  ],
-  "date": "2026-12-15",
-  "publishedAt": "2026-12-15T20:22:00Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/sustainably-eating-your-way-across-florida-s-low.mp3",
-  "image": {
-   "src": "img/sustainably-eating-your-way-across-florida-s-low.jpg",
-   "credit": "Atlas Obscura",
-   "license": "© Atlas Obscura, shown with credit",
-   "page": "https://www.atlasobscura.com/articles/sustainably-eating-your-way-across-the-lower-keys",
-   "from_url": "https://img.atlasobscura.com/F2M2VV4cjM9zT-XFvbCzMpKz1ghpSSVyYzOtW7dtWoc/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy85N2IwZGVlNC1k/ZTEyLTRmMWQtYTlm/YS0yZGY5ZTBkMTc5/NDZlZWNkMTU3ODBi/MmNkMmZmNmFfVkZL/LVNxdWFyZS1Hcm91/cGVyLTAyLmpwZw.jpg"
-  }
- },
- {
-  "id": "discover-the-top-scoring-tech-products-tested-by",
-  "cat": "ai",
-  "tags": [
-   "business",
-   "money",
-   "negotiation"
-  ],
-  "title": "Discover the top-scoring tech products tested by experts in 2026",
-  "snippet": "Expert testers have put hundreds of tech products through their paces. Discover top-scoring laptops, phones, and budget-friendly alternatives.",
-  "bullets": [
-   "Experts tested hundreds of products including smartphones, laptops, and party speakers [1].",
-   "Highlights include headphones lasting almost 86 hours on a single charge and a printer costing as little as £1 a year in ink [1].",
-   "Great Value alternatives offer high performance at a fraction of the price [1]."
-  ],
-  "report": [
-   {
-    "h": "Top tech tested",
-    "t": "Experts evaluated hundreds of products this year to find the highest-scoring items [1]. The results feature powerful laptops, premium smartwatches, and impressive smartphones [1]."
-   },
-   {
-    "h": "Value alternatives",
-    "t": "Great Value picks give major brands a run for their money at a fraction of the price [1]. Buyers willing to skip minor features can secure high-performing tech for less [1]."
-   },
-   {
-    "h": "Standout discoveries",
-    "t": "Standouts include a lightweight 1.2kg laptop and a printer costing just £1 a year in ink for 30 pages a month [1]. An action camera even survived four hours in a freezer [1]."
-   }
-  ],
-  "why": "Knowing which tech delivers high performance without top-tier prices helps you run your business efficiently and negotiate better deals on equipment.",
-  "tryit": "Review the Which? site to compare high-scoring gadgets and find Great Value alternatives for your next hardware upgrade.",
-  "qa": [
-   [
-    "How long did the top smartphone battery last?",
-    "The top-scoring smartphone lasted more than 51 hours in battery tests with the screen dimmed [1]."
-   ],
-   [
-    "How much does the top printer cost in ink?",
-    "Based on printing 30 pages a month, experts calculated you would spend just £1 a year on ink [1]."
-   ],
-   [
-    "How much does the lightweight laptop weigh?",
-    "The highest-scoring laptop of 2026 weighs just 1.2kg [1]."
-   ],
-   [
-    "When were these reviews published?",
-    "The reviews were first published in 2026 and live on which.co.uk on 14 December 2026 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/the-best-tech-products-of-2026-aPlPE6u2sjlk",
-    "status": 200,
-    "title": "The best tech products of 2026 - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-12-15",
-  "publishedAt": "2026-12-15T15:38:56Z",
-  "addedAt": "2026-12-16T10:44:45Z",
-  "audio": "audio/discover-the-top-scoring-tech-products-tested-by.mp3",
-  "image": {
-   "src": "img/discover-the-top-scoring-tech-products-tested-by.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/the-best-tech-products-of-2026-aPlPE6u2sjlk",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/7d38b5ec72e9-top-scoring-tech-tvlead.jpg"
   }
  },
  {
