@@ -1,5 +1,1475 @@
 [
  {
+  "id": "why-family-weight-teasing-leaves-a-mark-15-years",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "family",
+   "body-image",
+   "eating",
+   "self-compassion"
+  ],
+  "title": "Why family weight teasing leaves a mark 15 years later",
+  "snippet": "New psychology research shows family weight teasing during teenage years is linked to emotional eating and body dissatisfaction decades later. Understanding how offhand jokes land can help build self-compassion.",
+  "bullets": [
+   "A 15-year study found family weight teasing in teen girls was linked to emotional eating and higher obesity odds later [1].",
+   "Direct parental comments showed a stronger link to body dissatisfaction than indirect habits like parents dieting [1].",
+   "Researchers note most parents who make these remarks do not mean to be hurtful [1]."
+  ],
+  "report": [
+   {
+    "h": "The Long-Term Impact",
+    "t": "Long-running studies show that offhand weight remarks from family members during adolescence can linger for over a decade. For women, this teasing was tied to lower body satisfaction, emotional eating, and higher odds of obesity 15 years later [1]."
+   },
+   {
+    "h": "Direct Words Versus Habits",
+    "t": "When researchers compared direct parental criticism with indirect actions like watching parents diet, direct remarks stood out. Once direct comments were counted, a parent's own dieting had no statistically significant link to body dissatisfaction [1]."
+   },
+   {
+    "h": "Why Jokes Misfire",
+    "t": "Reviews suggest family jokes misfire because teasing mixes criticism with playful signals like a smirk. Children and teens may take adult humor literally, leaving parents unaware that the comment caused hurt [1]."
+   }
+  ],
+  "why": "Understanding how past family remarks affect self-image supports deeper self-compassion and emotional regulation today.",
+  "tryit": "Reflect on any old self-critical thoughts about your body and practice treating yourself with the same kindness you would offer a friend.",
+  "qa": [
+   [
+    "Was family weight teasing linked to later obesity for women?",
+    "Yes, women who had been teased only by family had more than twice the odds of obesity 15 years later [1]."
+   ],
+   [
+    "Did parents' own dieting matter as much as direct comments?",
+    "Direct remarks showed a clear link, whereas a parent's own dieting or body complaints had no statistically significant link once direct remarks were counted [1]."
+   ],
+   [
+    "Did the pattern look the same for boys?",
+    "No, teasing from family was not linked to later weight or eating habits for men in the long-term study [1]."
+   ],
+   [
+    "Did parents usually mean to cause harm?",
+    "Researchers note that most parents who tease do not mean to be hurtful and may mix criticism with playful signals [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/psychology-says-family-weight-teasing-in-teen-girls-is-linked-to-emotional-eating-and-higher-obesity-odds-15-years-later/",
+    "status": 200,
+    "title": "Psychology says family weight teasing in teen girls is linked to emotional eating and higher obesity odds 15 years later",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T23:00:08Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/why-family-weight-teasing-leaves-a-mark-15-years.mp3",
+  "image": {
+   "src": "img/why-family-weight-teasing-leaves-a-mark-15-years.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/psychology-says-family-weight-teasing-in-teen-girls-is-linked-to-emotional-eating-and-higher-obesity-odds-15-years-later/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/sad-girl-in-bedroom.jpg"
+  }
+ },
+ {
+  "id": "computer-model-shows-outward-composure-can-hide",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "mind",
+   "emotions",
+   "stress",
+   "resilience"
+  ],
+  "title": "Computer model shows outward composure can hide huge internal costs",
+  "snippet": "A new computer simulation of emotion suggests that standing firm under pressure can mask very different internal costs. The study reveals how two people with identical outward behavior can experience vastly different stress levels underneath.",
+  "bullets": [
+   "A virtual agent that lost its preference for inner calm never backed away from an encounter, but its stress score was more than 37 times that of the complete model [1].",
+   "The complete model held its ground about 78 percent of the time and backed away about 32 times per run [1].",
+   "Weakening the line between self and others made the agent back away about 83 times per run [1]."
+  ],
+  "report": [
+   {
+    "h": "Simulating Emotional Costs",
+    "t": "A computer model called PESAM tested how virtual agents regulate emotions under pressure [1]. The study involved no human participants and reanalyzed saved simulation results [1]."
+   },
+   {
+    "h": "Hidden Stress Levels",
+    "t": "Removing the preference for inner calm meant the agent never backed away, but its stress score averaged about 830, which is more than 37 times that of the complete model [1]. Outward composure does not reveal internal costs [1]."
+   },
+   {
+    "h": "Redefining Success",
+    "t": "Changing how heavily stress counted compared with avoidance cost reversed the ranking of two model conditions without changing a single recorded observation [1]."
+   }
+  ],
+  "why": "This research offers a helpful self-compassion tool, reminding you that enduring a difficult situation does not mean it is healthy for you.",
+  "tryit": "Pause today to check in with your actual internal stress levels rather than just looking at how much you are managing to get done.",
+  "qa": [
+   [
+    "What is the name of the computer model?",
+    "It is called the Predictive Emotional Selfhood Active-Inference Model, or PESAM [1]."
+   ],
+   [
+    "Did human participants take part in the study?",
+    "No people took part, and the study reanalyzed saved results from an earlier simulation [1]."
+   ],
+   [
+    "Who authored the research?",
+    "The study was authored by Ryan SangBaek Kim [1]."
+   ],
+   [
+    "How often did the complete model hold its ground?",
+    "The complete model held its ground about 78 percent of the time [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/a-computer-model-of-emotion-suggests-outward-composure-can-mask-very-different-internal-costs/",
+    "status": 200,
+    "title": "A computer model of emotion suggests outward composure can mask very different internal costs",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T21:00:06Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/computer-model-shows-outward-composure-can-hide.mp3",
+  "image": {
+   "src": "img/computer-model-shows-outward-composure-can-hide.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/a-computer-model-of-emotion-suggests-outward-composure-can-mask-very-different-internal-costs/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/stoic-woman.jpg"
+  }
+ },
+ {
+  "id": "new-ai-speech-algorithm-predicts-early-signs-of",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "science",
+   "health"
+  ],
+  "title": "New AI Speech Algorithm Predicts Early Signs of Cognitive Decline",
+  "snippet": "Boston University scientists developed a new AI algorithm that analyzes speech patterns. It can predict a progression from mild cognitive impairment to Alzheimer's within six years.",
+  "bullets": [
+   "Scientists from Boston University developed a new AI algorithm that analyzes speech patterns of individuals with mild cognitive impairment [1].",
+   "The model can predict a progression to Alzheimer's within six years with an accuracy of 78.5 percent [1].",
+   "Other factors like age, self-reported sex, and education level were added to produce a final predictive score [1]."
+  ],
+  "report": [
+   {
+    "h": "AI Speech Analysis",
+    "t": "Researchers at Boston University built an algorithm to analyze transcribed audio recordings from 166 individuals with mild cognitive impairment [1]. The tool predicts future cognitive decline using speech patterns combined with age, sex, and education level [1]."
+   },
+   {
+    "h": "High Accuracy Rate",
+    "t": "The machine learning model predicted the transition to Alzheimer's within six years with an accuracy of 78.5 percent [1]. Scientists noted the system showed significant predictive ability using rough audio recordings [1]."
+   },
+   {
+    "h": "Simple Testing Method",
+    "t": "This approach requires no needles, biological samples, or specialist lab equipment, meaning it could eventually run via a smartphone app [1]. Early detection provides a wider window for medical intervention and clinical trial participation [1]."
+   }
+  ],
+  "why": "This research shows how practical AI applications can analyze everyday data like voice recordings to create accessible health screening tools.",
+  "tryit": "Read about current developments in AI audio analysis tools by searching for academic papers from Boston University on speech biomarkers.",
+  "qa": [
+   [
+    "What does the new AI algorithm analyze?",
+    "It analyzes the speech patterns of individuals with mild cognitive impairment [1]."
+   ],
+   [
+    "What is the accuracy rate of the prediction?",
+    "It can predict progression to Alzheimer's within six years with an accuracy of 78.5 percent [1]."
+   ],
+   [
+    "What factors are added to the final predictive score?",
+    "Age, self-reported sex, and education level are added to produce the final score [1]."
+   ],
+   [
+    "Why is early detection beneficial according to the study?",
+    "Newer drugs can modestly slow the disease, and early detection gives more time to intervene and join clinical trials [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/an-early-signal-of-alzheimers-may-be-hidden-in-the-way-you-speak",
+    "status": 200,
+    "title": "An Early Signal of Alzheimer's May Be Hidden in The Way You Speak",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T18:00:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/new-ai-speech-algorithm-predicts-early-signs-of.mp3",
+  "image": {
+   "src": "img/new-ai-speech-algorithm-predicts-early-signs-of.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/an-early-signal-of-alzheimers-may-be-hidden-in-the-way-you-speak",
+   "from_url": "https://www.sciencealert.com/images/2026/12/open-mouth-extreme-close-up-in-black-and-white-1200x675.png"
+  }
+ },
+ {
+  "id": "why-humans-automatically-act-polite-and-social-t",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "mind",
+   "behaviour",
+   "science"
+  ],
+  "title": "Why Humans Automatically Act Polite And Social Towards Computers",
+  "snippet": "Psychology research shows that people often treat computers with unexpected politeness and social habits, even while knowing machines have no feelings. Experiments reveal this mindless habit happens because devices use words and do human jobs.",
+  "bullets": [
+   "Thousands of adults in past studies gave kinder ratings when a computer asked for feedback itself compared to a paper form [1].",
+   "Unpredictable gadgets like a freezing laptop are more likely to be seen as having intentions, beliefs, or desires [1].",
+   "Brain scans showed volunteers felt worse after watching violent clips of a toy robot than friendly ones [1]."
+  ],
+  "report": [
+   {
+    "h": "Automatic Politeness",
+    "t": "Experiments show people return favors to computers and give them kinder ratings directly when asked by the machine itself [1]. Participants were adamant they would never act that way toward a machine, yet they just had [1]."
+   },
+   {
+    "h": "Unpredictable Gadgets",
+    "t": "People see human qualities in things because we know humans best, want to explain what is unpredictable, and want company [1]. Gadgets described as unpredictable or that malfunction often are rated as having more of a mind of their own [1]."
+   },
+   {
+    "h": "Empathy For Machines",
+    "t": "Brain imaging studies tested adults watching short clips of a woman, a toy robot, or a green box being stroked or hit [1]. Volunteers reported feeling worse after violent clips than friendly ones regardless of whether the victim was the robot or the woman [1]."
+   }
+  ],
+  "why": "It is a fascinating look into how your brain runs automatic social habits without you consciously deciding to do so [1].",
+  "tryit": "Notice the next time you say please or thank you to a chatbot or voice assistant, and observe your own automatic social habits with curiosity.",
+  "qa": [
+   [
+    "Did people genuinely believe computers have feelings?",
+    "Not one participant in the cited reviews said a computer should be treated like a person or had feelings to hurt [1]."
+   ],
+   [
+    "Why do people treat machines politely?",
+    "Researchers call this mindlessness, where people follow social habits without stopping to ask whether they fit because computers use words and respond [1]."
+   ],
+   [
+    "What makes people see a mind in a gadget?",
+    "We know humans best, want to explain unpredictable things, and want company, which makes glitchy or erratic machines seem spiteful [1]."
+   ],
+   [
+    "Did brain scans show differences between a woman and a robot?",
+    "Violent clips of the woman were rated as more disturbing and came with more activity in the right putamen than those of the robot [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/not-one-of-thousands-of-people-said-computers-deserve-human-treatment-but-psychology-researchers-caught-them-being-polite-anyway/",
+    "status": 200,
+    "title": "Not one of thousands of people said computers deserve human treatment, but psychology researchers caught them being polite anyway",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T17:00:03Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/why-humans-automatically-act-polite-and-social-t.mp3",
+  "image": {
+   "src": "img/why-humans-automatically-act-polite-and-social-t.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/not-one-of-thousands-of-people-said-computers-deserve-human-treatment-but-psychology-researchers-caught-them-being-polite-anyway/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/man-on-laptop-computer.jpg"
+  }
+ },
+ {
+  "id": "new-photon-counting-ct-scanners-cut-medical-radi",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "longevity",
+   "technology",
+   "medicine"
+  ],
+  "title": "New Photon-Counting CT Scanners Cut Medical Radiation by Up to 90 Percent",
+  "snippet": "Advanced photon-counting CT scanners are transforming medical imaging by reducing radiation exposure by up to 90 percent while delivering sharper images of the human body [1]. Major companies like Siemens, Neusoft, and GE Healthcare are rolling out these safer systems globally [1].",
+  "bullets": [
+   "The new Neusoft NeuViz P10 scanner cut radiation exposure by 86.3 percent during chest imaging compared to a conventional scanner [1].",
+   "Unlike traditional CT scanners that convert X-rays into visible light before electrical signals, photon-counting detectors skip a step to count individual X-ray photons [1].",
+   "GE Healthcare received US FDA clearance in 2026 for its silicon-based photon-counting scanner called Photonova Spectra [1]."
+  ],
+  "report": [
+   {
+    "h": "New Detector Tech",
+    "t": "Conventional CT scanners turn X-rays into visible light and then electrical signals. The new photon-counting design uses semiconductor detectors to count individual X-ray photons and classify them by energy [1]."
+   },
+   {
+    "h": "Lower Radiation Doses",
+    "t": "By measuring photons drop by drop rather than all at once, these new scanners create less electrical noise. Tests show they can reduce effective radiation doses by up to 90 percent while revealing fine tissue structures [1]."
+   },
+   {
+    "h": "Global Commercial Rollout",
+    "t": "Siemens Healthineers launched its NAEOTOM Alpha in 2021, and Neusoft shipped its units to more than 10 commercial hospital orders [1]. GE Healthcare also secured FDA clearance for its own version in 2026 [1]."
+   }
+  ],
+  "why": "Medical imaging is vital for monitoring long-term health and longevity, and knowing about emerging diagnostic technologies helps you advocate for safer, state-of-the-art care options during health check-ups [1].",
+  "tryit": "Talk to your GP or healthcare provider during your next routine health discussion to ask about advancements in low-dose imaging technologies if you ever require diagnostic scans [1].",
+  "qa": [
+   [
+    "How much can the new CT scanners reduce radiation?",
+    "They can cut radiation exposure by up to 90 percent [1]."
+   ],
+   [
+    "How do photon-counting CT scanners work differently?",
+    "They use semiconductor detectors to count individual X-ray photons and classify them by energy, skipping the step of turning X-rays into visible light first [1]."
+   ],
+   [
+    "Which companies are making these scanners?",
+    "Neusoft Medical Systems, Siemens Healthineers, and GE Healthcare all have photon-counting CT systems on the market or approved [1]."
+   ],
+   [
+    "When did GE Healthcare receive FDA clearance for its scanner?",
+    "GE Healthcare received FDA clearance in 2026 for its Photonova Spectra scanner [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/new-chinese-ct-scanner-that-cuts-radiation-by-up-to-90-is-on-its-way-to-hospitals",
+    "status": 200,
+    "title": "China Just Rolled Out a CT Scanner That Cuts Radiation by Up to 90%",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T13:00:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/new-photon-counting-ct-scanners-cut-medical-radi.mp3",
+  "image": {
+   "src": "img/new-photon-counting-ct-scanners-cut-medical-radi.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/new-chinese-ct-scanner-that-cuts-radiation-by-up-to-90-is-on-its-way-to-hospitals",
+   "from_url": "https://www.sciencealert.com/images/2026/12/GettyImages-1184662208-2560x1440-1.jpg"
+  }
+ },
+ {
+  "id": "new-psychology-research-reveals-how-a-partner-s",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "relationships",
+   "science"
+  ],
+  "title": "New psychology research reveals how a partner's scent links to sexual intimacy",
+  "snippet": "Recent research shows that finding a partner's body odor pleasant is independently linked to greater sexual intimacy. Touch was the only other sensory trait tied to sexual intimacy in the study.",
+  "bullets": [
+   "Participants who found their partner's body odor pleasant reported greater sexual intimacy [1].",
+   "Touch was the only other sensory trait independently tied to sexual intimacy when weighed against looks, voice, touch, personality, and competence [1].",
+   "Participants in longer relationships showed stronger links between scent and feelings of safety or sexual arousal [1]."
+  ],
+  "report": [
+   {
+    "h": "Scent and intimacy",
+    "t": "Psychologists tested six partner qualities and found body odor and touch were independently linked to sexual intimacy [1]. Body odor acts as a quiet channel of chemical communication that carries subtle cues [1]."
+   },
+   {
+    "h": "T-shirt sniff test",
+    "t": "Participants who smelled a partner's worn t-shirt felt soothed and sexually aroused, with average ratings reaching 8.19 out of 10 and 6.97 out of 10 [1]. Stronger feelings of safety or arousal tended to go along with higher relationship satisfaction and intimacy [1]."
+   },
+   {
+    "h": "Time and relationships",
+    "t": "The link between scent and sexual arousal was stronger among people in longer relationships [1]. The researchers noted that a partner's odor can become associated with ongoing relationship experiences and attachment over time [1]."
+   }
+  ],
+  "why": "Understanding the subtle sensory cues that support connection and emotional safety offers a fascinating look at relationship science.",
+  "tryit": "Notice the sensory details that help you feel grounded and safe during your daily routines, and take a moment to appreciate the small physical comforts in your environment.",
+  "qa": [
+   [
+    "What two traits were independently linked to sexual intimacy?",
+    "Body odor and touch were the only two traits independently linked to sexual intimacy [1]."
+   ],
+   [
+    "How many adults participated in the online survey data analyzed by researchers?",
+    "The analysis included 200 adults in romantic relationships [1]."
+   ],
+   [
+    "What average safety rating did participants give when smelling a partner's shirt?",
+    "Participants gave an average rating of 8.19 out of 10 for feeling soothed and safe [1]."
+   ],
+   [
+    "Who authored the study?",
+    "The study was authored by Egenaz Kiraz, Johan C. Karremans, Ruddy Faure, and Jasper H. B. de Groot [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/psychologists-tested-six-partner-qualities-but-found-just-two-sensory-traits-independently-linked-to-sexual-intimacy/",
+    "status": 200,
+    "title": "Psychologists tested six partner qualities but found just two sensory traits independently linked to sexual intimacy",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T13:00:49Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/new-psychology-research-reveals-how-a-partner-s.mp3",
+  "image": {
+   "src": "img/new-psychology-research-reveals-how-a-partner-s.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/psychologists-tested-six-partner-qualities-but-found-just-two-sensory-traits-independently-linked-to-sexual-intimacy/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/couple-hugging.jpg"
+  }
+ },
+ {
+  "id": "how-disney-scaled-agentic-ai-and-physical-roboti",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "agents",
+   "automation",
+   "technology",
+   "innovation"
+  ],
+  "title": "How Disney Scaled Agentic AI and Physical Robotics Across Parks and Studios",
+  "snippet": "Disney accelerated its use of agentic AI workflows, physical robotics, and cloud tools in 2026, partnering with Nvidia, Adobe, and AWS. The entertainment giant deployed autonomous systems to streamline theme park logistics, movie production, and booking apps.",
+  "bullets": [
+   "Disney partnered with Nvidia, Adobe, and AWS to integrate AI across its theme parks, cruises, and movie studios [1].",
+   "The company tested autonomous robots from FieldAI and Physical Intelligence to assist with parking guidance and backstage sorting tasks [1].",
+   "An AI booking assistant built on Google Gemini was added to help customers compare resorts and plan trips conversationally [1]."
+  ],
+  "report": [
+   {
+    "h": "Accelerating Enterprise AI",
+    "t": "Under chief executive Josh D'Amaro, Disney aggressively expanded its exploration of emerging technologies through key partnerships with Nvidia, Adobe, and AWS [1]. These collaborations brought advanced simulation tools, customized generative models, and cloud-powered animatronics from concept to implementation in mere months [1]."
+   },
+   {
+    "h": "Physical Robotics and Logistics",
+    "t": "Disney tested autonomous systems in its parks, including FieldAI boxes mounted on robots to direct traffic and Physical Intelligence robots folding 3D glasses during overnight internships [1]. These physical AI applications aim to handle repetitive operational burdens behind the scenes [1]."
+   },
+   {
+    "h": "Conversational Apps and Production",
+    "t": "A new beta booking engine powered by Google Gemini allows visitors to plan trips using natural language prompts [1]. Meanwhile, studios utilized AI-assisted filmmaking tools from startups like Promise Advanced Imagination to streamline background creation while keeping human artists central to the process [1]."
+   }
+  ],
+  "why": "It shows practical ways large enterprises use agentic workflows and specialized AI agents to speed up operations and customer interactions, offering ideas for running your own business.",
+  "tryit": "Explore integrating an agentic workflow tool or a specialized LLM into one repetitive operational task in your business this week, such as automated customer triage or FAQ generation.",
+  "qa": [
+   [
+    "What major tech partnerships did Disney form for AI?",
+    "Disney partnered with Nvidia for robot simulations, Adobe for creative concept tools, and AWS for cloud-powered animatronics [1]."
+   ],
+   [
+    "How is Disney using AI in its booking app?",
+    "Disney added a beta conversational AI engine running on Google Gemini that scrapes official Disney data to help users compare resorts and plan trips [1]."
+   ],
+   [
+    "What are the physical robots doing at the theme parks?",
+    "FieldAI-enabled robots are testing traffic and parking guidance, while Physical Intelligence robots tested sorting 3D glasses backstage [1]."
+   ],
+   [
+    "Who is overseeing Disney's technology strategy?",
+    "Karandeep Anand joined Disney as its first chief technology officer in September to oversee enterprise technology, infrastructure, data, and AI platforms [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
+    "status": 200,
+    "title": "Disney Leaned Hard Into AI and Robots in 2026. What Comes Next? - CNET",
+    "domain": "cnet.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T13:30:08Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/how-disney-scaled-agentic-ai-and-physical-roboti.mp3",
+  "image": {
+   "src": "img/how-disney-scaled-agentic-ai-and-physical-roboti.jpg",
+   "credit": "CNET",
+   "license": "© CNET, shown with credit",
+   "page": "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
+   "from_url": "https://www.cnet.com/wp-content/uploads/sites/2/Vilo-Vele-Anzellan-seated-1.jpg"
+  }
+ },
+ {
+  "id": "how-a-modern-ai-model-found-a-lost-nuclear-blast",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "science",
+   "space"
+  ],
+  "title": "How a modern AI model found a lost nuclear blast in NASA space archives",
+  "snippet": "An AI researcher used an advanced AI model to uncover historic NASA photos from 1968 showing a nuclear blast from space. The rare images went unnoticed for decades until artificial intelligence searched massive datasets to match trajectory records.",
+  "bullets": [
+   "An Anthropic AI researcher used a modern model to find unseen images of a nuclear blast taken during the 1968 Apollo 8 mission [1].",
+   "The three images show a bright circle of light above western China that matches a three-megaton hydrogen bomb test at Lop Nur [1].",
+   "Experts including astrophysicists and nuclear strategists reviewed the data and found the evidence convincing [1]."
+  ],
+  "report": [
+   {
+    "h": "Uncovering lost archives",
+    "t": "An AI researcher announced he uncovered pictures taken during Apollo 8's return to Earth that show a nuclear fireball [1]. This may be the only public photo of a nuclear test captured from space [1]."
+   },
+   {
+    "h": "Matching historical data",
+    "t": "Records show the Chinese government detonated a three-megaton hydrogen bomb above Lop Nur on the same day the photos were captured [1]. A strategist used coding tools to track Apollo 8's trajectory and confirm the timing [1]."
+   },
+   {
+    "h": "AI as a research microscope",
+    "t": "Experts noted that the find was hidden in datasets too massive for any human team to grind through in a lifetime [1]. AI is acting as a powerful microscope and research assistant for human knowledge [1]."
+   }
+  ],
+  "why": "It shows how specialized AI tools can rapidly sift through massive historical archives to uncover hidden data and needle-in-a-haystack opportunities.",
+  "tryit": "Ask an AI tool to help you cross-reference a complex set of unstructured notes, dates or public datasets for your current research project today.",
+  "qa": [
+   [
+    "What mission captured the photos?",
+    "NASA's Apollo 8 spacecraft captured the photos during its return to Earth on December 27, 1968 [1]."
+   ],
+   [
+    "Which AI model found the images?",
+    "An Anthropic AI model called Opus 5.6 found the photos when asked for space photos of nuclear tests [1]."
+   ],
+   [
+    "What event did the photos capture?",
+    "The images likely captured a Chinese thermonuclear weapons test above Lop Nur in western China [1]."
+   ],
+   [
+    "Why did it take so long to discover the photos?",
+    "Erroneous trajectory data and dense cloud cover previously precluded experts from spotting the flash in massive datasets [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+    "status": 200,
+    "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T20:58:49Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/how-a-modern-ai-model-found-a-lost-nuclear-blast.mp3",
+  "image": {
+   "src": "img/how-a-modern-ai-model-found-a-lost-nuclear-blast.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/AOtnhp3IrDDPLv4shONe9sy1JUU=/fit-in/1600x0/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/74/ca/74cab6db-1db9-45c1-a69e-2083cf47f6ee/apollo_8_explosion_closeup.jpg"
+  }
+ },
+ {
+  "id": "six-smart-android-settings-to-make-one-handed-ph",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "phone",
+   "productivity",
+   "android",
+   "tools"
+  ],
+  "title": "Six smart Android settings to make one-handed phone use effortless",
+  "snippet": "Discover six practical settings on your Android phone that bring hard-to-reach controls closer to your thumbs. From built-in one-handed modes to custom keyboard sizing and gesture navigation, these tweaks save effort when you only have one hand free.",
+  "bullets": [
+   "Most modern Android phones feature built-in one-handed modes that slide hard-to-reach controls closer to your thumbs [1].",
+   "You can shrink the default Gboard or Samsung keyboard so it is much easier to type with a single hand [1].",
+   "Gesture navigation lets you swipe from the sides or bottom of the screen instead of stretching for fixed buttons [1]."
+  ],
+  "report": [
+   {
+    "h": "Activate One-Handed Mode",
+    "t": "Google, Samsung, and Motorola phones include built-in modes that slide your screen down or shrink the interface into a smaller window [1]. Go to your settings under system gestures or advanced features to turn this feature on [1]."
+   },
+   {
+    "h": "Shrink Your Keyboard",
+    "t": "Switching your default keyboard to one-handed mode makes typing on large screens much more manageable [1]. On Gboard, tap the toolbar icon and select one-hand mode to slide the keys to either side of the screen [1]."
+   },
+   {
+    "h": "Use Gestures and Shortcuts",
+    "t": "Switching from traditional navigation buttons to gesture navigation lets you swipe inward from either side to go back [1]. Pixel users can also set up a Quick Tap gesture to double-tap the back of the phone for common tasks [1]."
+   }
+  ],
+  "why": "Optimising your phone settings reduces physical friction and saves precious focus when you are multitasking or on the move.",
+  "tryit": "Open your phone settings right now, search for one-handed mode or system navigation, and enable one gesture or shortcut to test it out.",
+  "qa": [
+   [
+    "How do I turn on one-handed mode on a Google Pixel?",
+    "Go to Settings > System > Gestures > One-handed mode [1]."
+   ],
+   [
+    "How do I move the Chrome address bar to the bottom?",
+    "Tap and hold on the address bar until you see the option to move it, or go to the three-dot menu settings [1]."
+   ],
+   [
+    "What is Quick Tap?",
+    "Quick Tap is a Pixel feature that lets you assign an action by double-tapping the rear of your phone with your index finger [1]."
+   ],
+   [
+    "How do I turn on one-handed mode on a Samsung device?",
+    "Go to Settings > Advanced features > One-handed mode [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+    "status": 200,
+    "title": "How to use your Android phone one-handed: 6 settings that make it easier - ZDNET",
+    "domain": "zdnet.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T22:00:14Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/six-smart-android-settings-to-make-one-handed-ph.mp3",
+  "image": {
+   "src": "img/six-smart-android-settings-to-make-one-handed-ph.jpg",
+   "credit": "ZDNET",
+   "license": "© ZDNET, shown with credit",
+   "page": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Messenger_creation_EFA1E538-EABC-4D8B-93FB-14CE9B82235B.jpeg"
+  }
+ },
+ {
+  "id": "unlocking-island-business-opportunities-in-the-r",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "business",
+   "economics"
+  ],
+  "title": "Unlocking Island Business Opportunities in the Remote Cook Islands",
+  "snippet": "Discover how the Cook Islands protect their unique local identity and foster community-led living. Learn practical travel tips for exploring Aitutaki and Rarotonga.",
+  "bullets": [
+   "Only Cook Islanders can own land, which is passed down through family lines rather than bought or sold [1].",
+   "No building on the islands is allowed to be taller than a coconut tree [1].",
+   "Ash and Mike Steele launched the Cook Islands Distillery after noticing a complete lack of local distilleries [1]."
+  ],
+  "report": [
+   {
+    "h": "Radical Local Laws",
+    "t": "Self-governed in free association with New Zealand since 1965, the islands enforce unique rules where only locals own land and buildings cannot exceed the height of a coconut tree [1]."
+   },
+   {
+    "h": "Spotting Fresh Opportunities",
+    "t": "Expatriates Ash and Mike Steele noticed that unlike Australia and New Zealand, where distilleries are everywhere, no such businesses existed on Rarotonga [1]."
+   },
+   {
+    "h": "Community and Craft",
+    "t": "Local artisans maintain traditional practices, from hand-stitching intricate tivaevae quilts to passing down multi-generational fire-dancing skills to younger family members [1]."
+   }
+  ],
+  "why": "It shows how spotting gaps in isolated or niche markets creates unique business opportunities when traditional competition does not exist.",
+  "tryit": "Research a new niche or underserved market in your local area by visiting independent shops or talking to local business owners this week.",
+  "qa": [
+   [
+    "Who can own land in the Cook Islands?",
+    "Only Cook Islanders can own land, which is passed down through family lines rather than bought or sold [1]."
+   ],
+   [
+    "What is the height limit for buildings?",
+    "No building can be taller than a coconut tree [1]."
+   ],
+   [
+    "Who founded the Cook Islands Distillery?",
+    "Ash and Mike Steele created the distillery in their garage after moving from Melbourne [1]."
+   ],
+   [
+    "What is tivaevae?",
+    "Tivaevae are elaborate patchworks of flowers and palm fronds traditionally sewn by women and presented at major life events [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cntraveler.com/story/in-the-cook-islands-life-is-deliciously-slow",
+    "status": 200,
+    "title": "In the Cook Islands, Life Is Deliciously Slow",
+    "domain": "cntraveler.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T11:30:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/unlocking-island-business-opportunities-in-the-r.mp3",
+  "image": {
+   "src": "img/unlocking-island-business-opportunities-in-the-r.jpg",
+   "credit": "Condé Nast Traveler",
+   "license": "© Condé Nast Traveler, shown with credit",
+   "page": "https://www.cntraveler.com/story/in-the-cook-islands-life-is-deliciously-slow",
+   "from_url": "https://media.cntraveler.com/photos/6b2026efbfc7ed0d16ec58eb/16:9/w_1280,c_limit/EliseHassey_CookIslands7007%20Large.jpeg"
+  }
+ },
+ {
+  "id": "baltimore-cracks-down-as-smoke-shops-proliferate",
+  "cat": "news",
+  "tags": [
+   "health",
+   "business",
+   "economics"
+  ],
+  "title": "Baltimore cracks down as smoke shops proliferate across urban neighborhoods",
+  "snippet": "Baltimore is taking legislative action against an influx of roughly 1,400 smoke shops. New ordinances establish buffer zones near schools and parks, and introduce stricter penalties for illegal sales.",
+  "bullets": [
+   "Baltimore has approximately 1,400 smoke shops, averaging about 15 per square mile [1].",
+   "Nearly 34 percent of Baltimore high schoolers say they have tried vaping, compared to 18 percent nationally [1].",
+   "Baltimore has passed three new ordinances since July to limit store locations and light brightness [1]."
+  ],
+  "report": [
+   {
+    "h": "Surging Store Density",
+    "t": "Baltimore ranks as the seventh most dense city for tobacco retailers, rivaling cities with much higher populations like New York [1]. The retail influx caught the city off guard, leaving only one part-time employee to oversee the stores initially [1]."
+   },
+   {
+    "h": "Public Health Concerns",
+    "t": "City officials and health researchers note that these shops tend to concentrate in low-income and minority communities [1]. Unregulated products, fake vape pens, and substances like kratom have sparked worries about youth access and public safety [1]."
+   },
+   {
+    "h": "New City Ordinances",
+    "t": "Baltimore has introduced new rules prohibiting smoke shops from operating within 750 feet of a school, park, or recreation center [1]. A new padlock law also allows the city to shut down stores for up to a year for selling counterfeit or illegal items [1]."
+   }
+  ],
+  "why": "Understanding local retail regulations and public health trends helps you spot shifts in urban planning and commercial zoning opportunities.",
+  "tryit": "Read the text of Baltimore's new zoning ordinances online to understand how municipalities are structuring retail buffer zones.",
+  "qa": [
+   [
+    "How many smoke shops are in Baltimore?",
+    "There are approximately 1,400 smoke shops in Baltimore [1]."
+   ],
+   [
+    "What is the new buffer zone distance for schools and parks?",
+    "The new law prohibits smoke shops from operating within 750 feet of a school, park, or recreation center [1]."
+   ],
+   [
+    "What does the new padlock law do?",
+    "It allows the city to shut down stores for up to a year if they are found selling illegal or counterfeit products [1]."
+   ],
+   [
+    "What percentage of Baltimore high schoolers currently vape?",
+    "About 19 percent of Baltimore high schoolers say they currently vape [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+    "status": 200,
+    "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+    "domain": "npr.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T10:00:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/baltimore-cracks-down-as-smoke-shops-proliferate.mp3",
+  "image": {
+   "src": "img/baltimore-cracks-down-as-smoke-shops-proliferate.jpg",
+   "credit": "NPR",
+   "license": "© NPR, shown with credit",
+   "page": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2698x1518+0+538/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F1f%2Fdd57415b448692d830a7d0218e09%2Fimg-9699-cropped.jpg"
+  }
+ },
+ {
+  "id": "five-remarkable-engineering-feats-featuring-floa",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "space",
+   "whoa",
+   "news"
+  ],
+  "title": "Five Remarkable Engineering Feats Featuring Floating Bridges and Artificial Islands",
+  "snippet": "From lifting a stadium roof to building a brand new island in the North Sea, engineers achieved incredible feats this year. Discover how massive structures were moved, built, and protected.",
+  "bullets": [
+   "Montreal's Olympic Stadium roof weighing approximately 3,700 tons was raised 180 feet above the floor [1].",
+   "Belgian firms built an artificial island using 23 enormous concrete caissons each weighing approximately 24,000 tons [1].",
+   "The 188-million-pound Salt Lake Temple was successfully transferred onto a new earthquake-isolation system [1]."
+  ],
+  "report": [
+   {
+    "h": "Stadium Roof Lift",
+    "t": "Montreal's Olympic Stadium roof was raised 180 feet into the air using six synchronized hydraulic mega-lift towers [1]. The operation took six days to complete [1]."
+   },
+   {
+    "h": "New Artificial Island",
+    "t": "Princess Elisabeth Island was assembled from 23 enormous concrete caissons to serve as a major distribution hub for offshore wind energy [1]. The project will connect offshore wind farms capable of supplying 3.5 gigawatts of electricity [1]."
+   },
+   {
+    "h": "Floating Railway Connection",
+    "t": "Seattle's light-rail network achieved a world first when passenger trains began crossing Lake Washington on a floating bridge [1]. The $3.82 billion Crosslake Connection opened on March 28th [1]."
+   }
+  ],
+  "why": "This story offers a fascinating look at creative problem-solving and large-scale innovation.",
+  "tryit": "Explore more articles about modern engineering and infrastructure projects online.",
+  "qa": [
+   [
+    "How much did the Montreal stadium roof weigh?",
+    "It weighed approximately 3,700 tons [1]."
+   ],
+   [
+    "When did the Crosslake Connection open?",
+    "It opened on March 28th [1]."
+   ],
+   [
+    "How many base isolators support the Salt Lake Temple?",
+    "It rests on 98 enormous base isolators [1]."
+   ],
+   [
+    "How long did the Commercial Street Bridge maneuver take?",
+    "The maneuver took less than 10 hours [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+    "status": 200,
+    "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+    "domain": "goodnewsnetwork.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T20:00:07Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/five-remarkable-engineering-feats-featuring-floa.mp3",
+  "image": {
+   "src": "img/five-remarkable-engineering-feats-featuring-floa.jpg",
+   "credit": "Good News Network",
+   "license": "© Good News Network, shown with credit",
+   "page": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-©-SNAPePhoto-released-via-sbp.jpg"
+  }
+ },
+ {
+  "id": "explore-the-newly-opened-underground-tunnels-ben",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "history",
+   "science",
+   "archaeology"
+  ],
+  "title": "Explore the Newly Opened Underground Tunnels Beneath Rome's Capitoline Hill",
+  "snippet": "For the first time, visitors can tour the ancient Grottoni del Campidoglio beneath Rome's Capitoline Hill. The labyrinth reveals ancient temple foundations and remnants of a vanished neighborhood.",
+  "bullets": [
+   "The Grottoni del Campidoglio opened to visitors on December 26 [1].",
+   "The complex spans two levels of nearly 27,000 square feet [1].",
+   "The project was backed by about $2.5 million from the European Union [1]."
+  ],
+  "report": [
+   {
+    "h": "Underground Labyrinth Opens",
+    "t": "An underground network of passages and vaulted chambers beneath Rome's Capitoline Hill is open to the public for the first time [1]. The public space features seven rooms covering roughly 4,200 square feet [1]."
+   },
+   {
+    "h": "Ancient Foundations Revealed",
+    "t": "Carved directly into volcanic tuff rock, the caverns preserve massive blocks from the foundation of the Temple of Jupiter Capitolinus, which was consecrated in 509 B.C.E. [1]. The site also holds architectural fragments from a neighborhood demolished in the 1920s and 1930s [1]."
+   },
+   {
+    "h": "Restoration And Access",
+    "t": "Backed by about $2.5 million from the European Union, the Capitoline Superintendency consolidated the rock chambers and installed new lighting and ventilation [1]. The tour includes a video projection recounting the grottoes' long history [1]."
+   }
+  ],
+  "why": "This is a brilliant travel discovery for your next trip, offering a fresh, off-the-beaten-path historical adventure to look forward to.",
+  "tryit": "Check out the Turismo Roma website to look up visitor details and booking information if you are planning a trip to Italy.",
+  "qa": [
+   [
+    "When did the Capitoline Grottoes open to visitors?",
+    "They opened on December 26 [1]."
+   ],
+   [
+    "How large is the public space in the grottoes?",
+    "The public space contains seven rooms covering roughly 4,200 square feet [1]."
+   ],
+   [
+    "How much funding did the European Union provide for the project?",
+    "The project was backed by about $2.5 million from the European Union [1]."
+   ],
+   [
+    "When was the Temple of Jupiter Capitolinus consecrated?",
+    "It was consecrated in 509 B.C.E. [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+    "status": 200,
+    "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T19:45:10Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/explore-the-newly-opened-underground-tunnels-ben.mp3",
+  "image": {
+   "src": "img/explore-the-newly-opened-underground-tunnels-ben.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/vtL1QGVOBTGpeDxuPD0SdNS0l6w=/fit-in/1600x0/filters:focal(1500x1000:1501x1001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/68/13/68135905-e738-4d3d-aeb7-a26e8393a9f2/3gd5bgm.jpg"
+  }
+ },
+ {
+  "id": "the-best-fitness-devices-of-2026-focus-on-simpli",
+  "cat": "health",
+  "tags": [
+   "health",
+   "fitness",
+   "adhd",
+   "wearables"
+  ],
+  "title": "The Best Fitness Devices of 2026 Focus on Simplicity and Value",
+  "snippet": "Discover the standout fitness wearables of 2026, featuring affordable mapping watches, smaller smart rings, and minimalist trackers that skip constant charging.",
+  "bullets": [
+   "The Coros Pace 4 received a software update bringing maps to a watch priced under $250 [1].",
+   "The Oura 5 ring is substantially smaller, shifting from a clunky tracker to a ring that feels like real jewelry [1].",
+   "The Ray by Chargerless features a solar panel and low power draw, leaving the battery at 43% after a month and a half [1]."
+  ],
+  "report": [
+   {
+    "h": "Affordable Mapping",
+    "t": "The Coros Pace 4 stands out by adding maps through a software update, making it a great budget option compared to watches costing $750 [1]. It proves you do not need to spend a fortune to get advanced navigation features for running or hiking [1]."
+   },
+   {
+    "h": "Minimalist Wearables",
+    "t": "Simpler devices are gaining popularity by stepping away from the trend of packing every feature into one heavy gadget [1]. The Ray bracelet uses solar power and lasts weeks under sweater sleeves without needing a daily charge [1]."
+   },
+   {
+    "h": "New Innovations",
+    "t": "Other notable entries include the Speediance band with a built-in temperature sensor to estimate core body temperature [1]. Meanwhile, the Pebble Index 01 ring provides a dedicated way to jot down quick voice notes without tracking your health [1]."
+   }
+  ],
+  "why": "If you want simple tools to track your health and movement without the distraction of constant notifications or daily charging fatigue, these minimalist devices offer a refreshing approach.",
+  "tryit": "Check out the Coros Pace 4 specifications online if you are looking for an affordable running watch with maps under $250 [1].",
+  "qa": [
+   [
+    "What makes the Coros Pace 4 stand out in 2026?",
+    "It received an incredible software update that added maps, making it a top running watch under $250 [1]."
+   ],
+   [
+    "How does the Ray bracelet power itself?",
+    "It uses a solar panel rather than a traditional charger and has an extremely low power draw [1]."
+   ],
+   [
+    "What is the Pebble Index 01 used for?",
+    "It is designed for jotting down quick notes to yourself using voice recording rather than measuring your health [1]."
+   ],
+   [
+    "What unique sensor does the Speediance band feature?",
+    "It has a skin temperature sensor and a heat flux sensor to estimate your body's core temperature [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://lifehacker.com/health/best-fitness-devices-i-tested-in-2026",
+    "status": 200,
+    "title": "The Best Fitness Devices I Tested in 2026, From New Ideas to the Most Promising",
+    "domain": "lifehacker.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T21:09:41Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/the-best-fitness-devices-of-2026-focus-on-simpli.mp3",
+  "image": {
+   "src": "img/the-best-fitness-devices-of-2026-focus-on-simpli.jpg",
+   "credit": "Lifehacker",
+   "license": "© Lifehacker, shown with credit",
+   "page": "https://lifehacker.com/health/best-fitness-devices-i-tested-in-2026",
+   "from_url": "https://lifehacker.com/imagery/articles/01MB4AVSZ0EF01BXZZ2Q3B4GWB/hero-image.fill.size_1200x675.png"
+  }
+ },
+ {
+  "id": "xpeng-ceo-says-humanoid-robots-could-become-more",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business",
+   "automation"
+  ],
+  "title": "XPeng CEO says humanoid robots could become more profitable than cars",
+  "snippet": "Chinese electric vehicle maker XPeng expects its humanoid robotics business to generate more profit than its automotive business within three to four years. The company plans to begin mass production of its IRON humanoid robot in January.",
+  "bullets": [
+   "XPeng plans to begin mass production of its IRON humanoid robot in January [1].",
+   "About 75% of auto technologies can be used in humanoid robots according to the CEO [1].",
+   "The company aims to equip IRON with support for 30 to 40 languages by the first quarter of 2027 [1]."
+  ],
+  "report": [
+   {
+    "h": "Robot Growth Driver",
+    "t": "XPeng is betting that humanoid robots will become a major growth driver and could surpass its car business in profitability [1]. The company has invested in the field since 2018 and shares underlying technologies between its vehicles and robots [1]."
+   },
+   {
+    "h": "Shared Tech Base",
+    "t": "Around 75% of automotive technologies, such as navigation and AI computing, transfer directly to humanoid robots [1]. Both systems utilize shared physical AI architecture and vision-language-action frameworks [1]."
+   },
+   {
+    "h": "Commercial Rollout",
+    "t": "The company plans to target business customers first with tasks like greeting visitors or assisting in stores [1]. Overseas expansion is also planned, with multilingual support targeted for early 2027 [1]."
+   }
+  ],
+  "why": "Understanding how major hardware and AI architectures cross over into new sectors helps spot broader automation trends and commercial opportunities.",
+  "tryit": "Research current commercial service robotics applications online to see how autonomous systems are entering retail and hospitality settings.",
+  "qa": [
+   [
+    "When does XPeng plan to start mass production of IRON?",
+    "XPeng plans to begin mass production of its IRON humanoid robot in January [1]."
+   ],
+   [
+    "How much of car technology can be used in robots?",
+    "About 75% of auto technologies can be used in humanoid robots [1]."
+   ],
+   [
+    "Which market is XPeng targeting first?",
+    "XPeng plans to target business customers before expanding into the consumer market [1]."
+   ],
+   [
+    "How many languages will IRON support by early 2027?",
+    "XPeng aims to equip IRON with support for 30 to 40 languages by the first quarter of 2027 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "status": 200,
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T20:15:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/xpeng-ceo-says-humanoid-robots-could-become-more.mp3",
+  "image": {
+   "src": "img/xpeng-ceo-says-humanoid-robots-could-become-more.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+  }
+ },
+ {
+  "id": "endurance-runner-completes-365-daily-half-marath",
+  "cat": "news",
+  "tags": [
+   "news",
+   "health",
+   "travel"
+  ],
+  "title": "Endurance Runner Completes 365 Daily Half Marathons for Charity",
+  "snippet": "Mark Allison has run a half marathon every day for a year, raising about $10,300 for a hospice in Northumberland.",
+  "bullets": [
+   "Mark Allison is finishing 365 straight days of half marathons on New Year's Eve [1].",
+   "He has raised about $10,300 on JustGiving for St Benedict's Hospice in memory of his family [1].",
+   "The daily runs will add up to nearly 4,800 miles covered in a single year [1]."
+  ],
+  "report": [
+   {
+    "h": "A Year of Running",
+    "t": "Endurance runner Mark Allison from Bedlington has run a half marathon every single day since January 1 [1]. He has squeezed his daily 13.1-mile routes around his job, family, and football matches, even using a garage treadmill during winter [1]."
+   },
+   {
+    "h": "Raising Funds and Memory",
+    "t": "The incredible effort is in memory of his parents and brother, benefiting St Benedict's Hospice where his mother was cared for [1]. As of Monday, Dec. 28, his JustGiving page had raised about $10,300 from more than 240 donations [1]."
+   },
+   {
+    "h": "Crossing the Finish Line",
+    "t": "When he completes his final run on Thursday, Dec. 31, he will have covered nearly 4,800 miles this year [1]. Allison noted that the challenge is about showing up day after day when motivation fades [1]."
+   }
+  ],
+  "why": "This story shows how showing up day after day builds massive progress over time, even when motivation fades.",
+  "tryit": "Visit the JustGiving page for Mark Allison to see how small daily actions add up to a big goal, or take a short walk today to clear your head.",
+  "qa": [
+   [
+    "How many miles will Mark Allison cover this year?",
+    "He will have covered nearly 4,800 miles [1]."
+   ],
+   [
+    "How much money has been raised?",
+    "He has raised about $10,300 from more than 240 donations [1]."
+   ],
+   [
+    "Which hospice is benefiting from the fundraiser?",
+    "St Benedict's Hospice is receiving the funds [1]."
+   ],
+   [
+    "Where is Mark Allison from?",
+    "He is from Bedlington in Northumberland, England [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+    "status": 200,
+    "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+    "domain": "goodnewsnetwork.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T16:46:42Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/endurance-runner-completes-365-daily-half-marath.mp3",
+  "image": {
+   "src": "img/endurance-runner-completes-365-daily-half-marath.jpg",
+   "credit": "Good News Network",
+   "license": "© Good News Network, shown with credit",
+   "page": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg"
+  }
+ },
+ {
+  "id": "scientists-turn-bioluminescent-fungi-and-wood-in",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "nature",
+   "materials",
+   "fungus"
+  ],
+  "title": "Scientists Turn Bioluminescent Fungi And Wood Into Glowing Jewelry",
+  "snippet": "Researchers have discovered how to use bioluminescent fungi and wood to create self-luminous wooden items like a necklace. The glowing material relies on moisture and a living fungal reaction similar to the one found in fireflies.",
+  "bullets": [
+   "Ancient Greek philosopher Aristotle documented foxfire, a mysterious green glow coming from decaying wood [1].",
+   "Scientists used wood blocks from species including European ash, European beech, Norway maple and Scots pine [1].",
+   "Researchers even made a glowing wooden necklace out of Norway maple as a design demonstrator [1]."
+  ],
+  "report": [
+   {
+    "h": "Ancient Cold Fire",
+    "t": "Aristotle first documented foxfire as a ghostly green glow coming from certain fungi breaking down decaying wood [1]. Modern scientists have now figured out design principles for creating long-lasting foxfire using wood and fungi [1]."
+   },
+   {
+    "h": "Testing Tree Species",
+    "t": "Researchers soaked wood blocks in water and incubated them with the fungus Desarmillaria tabescens for up to nine months [1]. Different tree species responded uniquely, with ash peaking at three months and pine losing the least mass [1]."
+   },
+   {
+    "h": "Glowing Necklaces",
+    "t": "The team successfully crafted a glowing wooden necklace out of Norway maple [1]. While it needs to stay hydrated to keep glowing, some treated pieces have lasted for two years with proper care [1]."
+   }
+  ],
+  "why": "It is a fascinating scientific breakthrough showing how renewable materials and living organisms can combine into unique everyday objects.",
+  "tryit": "Read more about how bioluminescent systems work in nature to spark your curiosity about renewable material design.",
+  "qa": [
+   [
+    "What fungus was used in the study?",
+    "The researchers used the fungus Desarmillaria tabescens [1]."
+   ],
+   [
+    "Which tree species lost the least mass?",
+    "Pine lost the least mass, averaging 4.26 percent after nine months [1]."
+   ],
+   [
+    "How long have some treated pieces kept glowing?",
+    "Some treated pieces have kept glowing after two years of being placed back in a liquid bath [1]."
+   ],
+   [
+    "Who made the glowing wooden necklace?",
+    "The researchers made the necklace out of Norway maple [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+    "status": 200,
+    "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T16:58:30Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/scientists-turn-bioluminescent-fungi-and-wood-in.mp3",
+  "image": {
+   "src": "img/scientists-turn-bioluminescent-fungi-and-wood-in.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/7JPNPUFsaZ0i9S2Y174tDib8E2M=/fit-in/1600x0/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg"
+  }
+ },
+ {
+  "id": "how-to-brew-the-perfect-cup-of-tea-for-better-he",
+  "cat": "health",
+  "tags": [
+   "health",
+   "sleep",
+   "focus",
+   "nutrition"
+  ],
+  "title": "How to brew the perfect cup of tea for better health and sleep",
+  "snippet": "Experts share practical guidance on water temperature, brewing times and timing your cuppa to protect your sleep and iron levels.",
+  "bullets": [
+   "Freshly boiled tap water with its oxygen intact makes a better cup of tea than water that has been re-boiled [1].",
+   "Research suggests that consuming 400mg to 600mg of flavanols a day from tea can support blood pressure and cholesterol [1].",
+   "Experts recommend having your last caffeinated drink around seven hours before bedtime to protect your sleep [1]."
+  ],
+  "report": [
+   {
+    "h": "Water and Temperature",
+    "t": "Using freshly poured tap water ensures you keep oxygen in the water for a crisp taste [1]. Delicate teas like green or white benefit from cooler water around 80°C or 90°C to avoid scorching the leaves [1]."
+   },
+   {
+    "h": "Health and Timing",
+    "t": "Tea contains natural tannins that can reduce iron absorption, so avoid drinking it with meals or alongside iron supplements [1]. A 2022 scientific review noted that 400mg to 600mg of daily flavanols from tea helps support blood sugar and heart health [1]."
+   },
+   {
+    "h": "Caffeine and Sleep",
+    "t": "A standard mug of tea contains about 75mg of caffeine [1]. Nutritionists suggest stopping caffeinated tea and coffee roughly seven hours before your bedtime to make sure your sleep isn't disrupted [1]."
+   }
+  ],
+  "why": "Making a simple adjustment to when you drink your tea can safeguard your sleep quality and mineral absorption without giving up your daily routine [1].",
+  "tryit": "Check the clock and aim to have your final caffeinated cup of tea at least seven hours before you plan to go to sleep tonight [1].",
+  "qa": [
+   [
+    "Should I add milk before or after pouring the tea?",
+    "Experts generally recommend putting the milk in afterwards so you can judge the strength and colour [1]."
+   ],
+   [
+    "How long should I brew standard black tea?",
+    "Most blenders formulate black tea blends to brew for around three to four minutes [1]."
+   ],
+   [
+    "Does tea affect iron absorption?",
+    "Yes, natural tannins in tea can reduce the amount of iron your body absorbs, so avoid taking multivitamins with your morning brew [1]."
+   ],
+   [
+    "How much caffeine is in a mug of tea?",
+    "A mug of tea contains around 75mg of caffeine, though strength varies [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/how-to-make-the-perfect-cup-of-tea-avtrc6a8HgqO",
+    "status": 200,
+    "title": "How to make the perfect cup of tea, according to the experts - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T00:13:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/how-to-brew-the-perfect-cup-of-tea-for-better-he.mp3",
+  "image": {
+   "src": "img/how-to-brew-the-perfect-cup-of-tea-for-better-he.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/how-to-make-the-perfect-cup-of-tea-avtrc6a8HgqO",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/df6c75c75373-tea-and-biscuits.jpg"
+  }
+ },
+ {
+  "id": "discover-exceptional-romantic-getaways-across-un",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "hotels",
+   "weekend",
+   "getaways",
+   "usa"
+  ],
+  "title": "Discover Exceptional Romantic Getaways Across Unique Landscapes in the United States",
+  "snippet": "Explore handpicked romantic retreats across the United States, from historic mining towns in Colorado to quiet coastal lodges in California. Unwind in nature, enjoy local dining, and plan memorable weekend escapes.",
+  "bullets": [
+   "A resurrected 19th-century mining town in Colorado features historic hot springs and backcountry cabins [1].",
+   "A boutique inn in Sonoma wine country offers complimentary tastings and farm-to-table dining [1].",
+   "A remote resort in Lanai provides secluded luxury overlooking Hulopoe Bay [1]."
+  ],
+  "report": [
+   {
+    "h": "Colorado Mountain Escapes",
+    "t": "Stay in a 14-room Relais and Châteaux property located in a resurrected mining town in the San Juan Mountains [1]. Guests can enjoy mineral-rich hot springs, horse riding, and multicourse dinners featuring regional ingredients [1]."
+   },
+   {
+    "h": "California Coastal Retreats",
+    "t": "Experience minimalist architecture and rugged coastline views at The Sea Ranch Lodge in Sonoma County [1]. The property offers cozy fireplaces and coastal bluff trails for spotting harbor seals [1]."
+   },
+   {
+    "h": "Vermont Farmhouse Living",
+    "t": "Relax in an 18th-century farmhouse estate in Barnard, Vermont, featuring individual cottages and treehouses [1]. Enjoy daily farm-to-table menus and all-inclusive dining options in a peaceful woodland setting [1]."
+   }
+  ],
+  "why": "This guide offers practical inspiration for planning high-quality travel breaks that help you disconnect from daily pressures and recharge your focus.",
+  "tryit": "Pick one destination from the list that matches your preferred landscape, check flight times, and use Google Maps to sketch out a tentative weekend itinerary.",
+  "qa": [
+   [
+    "Where is the Colorado mining town getaway located?",
+    "It is located deep in Colorado's San Juan Mountains [1]."
+   ],
+   [
+    "How far is Charleston Place from the airport?",
+    "It is about 20 minutes from Charleston International Airport [1]."
+   ],
+   [
+    "What amenities are included at the Vermont farmhouse estate?",
+    "It includes leisurely farm-to-table feasts and free-flowing wine and Champagne [1]."
+   ],
+   [
+    "What can guests do at The Sea Ranch Lodge in California?",
+    "Guests can follow coastal bluff trails and enjoy journaling or sketching by the window [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cntraveler.com/galleries/2016-02-05/the-most-romantic-weekend-getaways-us",
+    "status": 200,
+    "title": "The Most Romantic Weekend Getaways in the US",
+    "domain": "cntraveler.com"
+   }
+  ],
+  "date": "2016-02-05",
+  "publishedAt": "2016-02-05T23:51:25Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/discover-exceptional-romantic-getaways-across-un.mp3",
+  "image": {
+   "src": "img/discover-exceptional-romantic-getaways-across-un.jpg",
+   "credit": "Condé Nast Traveler",
+   "license": "© Condé Nast Traveler, shown with credit",
+   "page": "https://www.cntraveler.com/galleries/2016-02-05/the-most-romantic-weekend-getaways-us",
+   "from_url": "https://media.cntraveler.com/photos/65b2debc1f1efc4bfdd05d3e/16:9/w_1280,c_limit/The%20Inn%20at%20Little%20Washington_resize__CCH%20-%20Master%20Bedroom%20copy.jpg"
+  }
+ },
+ {
+  "id": "rare-caracal-wildcat-returns-to-saudi-desert-in",
+  "cat": "news",
+  "tags": [
+   "animals",
+   "science",
+   "travel"
+  ],
+  "title": "Rare Caracal Wildcat Returns to Saudi Desert in Major Conservation Milestone",
+  "snippet": "Conservationists have successfully returned two rare Arabian caracals to a Saudi reserve, marking the first time the wildcat has been recorded in the country's northwest since the nineties [1].",
+  "bullets": [
+   "Conservationists translocated a male and female caracal to a reserve in Saudi Arabia as part of a major rewilding effort [1].",
+   "The female, Aziza, was the first offspring born from a government breeding program launched in 2022 [1].",
+   "Ecologists use remote surveillance and hands-off enclosures to help the cats adjust before their full release [1]."
+  ],
+  "report": [
+   {
+    "h": "Rare Wildcat Returns",
+    "t": "Two Arabian caracals named Aziza and Ater have been translocated to the Prince Mohammed Bin Salman Royal Reserve [1]. This marks the first time the species has been recorded in northwest Saudi Arabia since the nineties [1]."
+   },
+   {
+    "h": "Careful Reintroduction",
+    "t": "The cats are kept in purpose-built enclosures designed for hands-off management to prevent human habituation [1]. Rangers monitor them remotely using surveillance cameras while the animals learn to hunt live prey like Arabian hares [1]."
+   },
+   {
+    "h": "Restoring Ecosystems",
+    "t": "As a medium-sized predator, the caracal helps regulate rodent and reptile populations, restoring a missing piece of the local food web [1]. The project serves as a first step toward eventually returning larger predators like leopards and lions to the six million acres of the reserve [1]."
+   }
+  ],
+  "why": "It is a fascinating look at global conservation science and successful large-scale habitat restoration.",
+  "tryit": "Read more about global rewilding projects online to discover how modern conservationists use technology and camera traps to track endangered wildlife safely.",
+  "qa": [
+   [
+    "When was the last confirmed sighting of caracals in northwestern Saudi Arabia?",
+    "The last confirmed sightings in that region were in the 1990s [1]."
+   ],
+   [
+    "What is the name of the female caracal?",
+    "The female caracal is named Aziza, which means precious [1]."
+   ],
+   [
+    "How long is the transitional process expected to take before release?",
+    "The process is expected to take two to three months [1]."
+   ],
+   [
+    "How do the caracals get their water in the arid desert?",
+    "They rarely need to drink because they get the moisture they need directly from their prey [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+    "status": 200,
+    "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+    "domain": "goodnewsnetwork.org"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T16:30:14Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/rare-caracal-wildcat-returns-to-saudi-desert-in.mp3",
+  "image": {
+   "src": "img/rare-caracal-wildcat-returns-to-saudi-desert-in.jpg",
+   "credit": "Good News Network",
+   "license": "© Good News Network, shown with credit",
+   "page": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "from_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg"
+  }
+ },
+ {
+  "id": "how-to-trim-entertainment-bills-and-pick-the-bes",
+  "cat": "money",
+  "tags": [
+   "money",
+   "business",
+   "negotiation",
+   "economics"
+  ],
+  "title": "How to trim entertainment bills and pick the best streaming service",
+  "snippet": "Compare UK streaming catalogues, viewing habits and broadband speeds to trim your monthly bills and stop paying for unused subscriptions.",
+  "bullets": [
+   "Amazon Prime Video offers the most content with more than 84,000 hours of viewing [1].",
+   "Across the past year, UK viewing habits added up to over 500 billion minutes of Netflix viewing [1].",
+   "Streaming services suggest 10Mbps is adequate for HD quality and 25-30Mbps for 4K Ultra HD [1]."
+  ],
+  "report": [
+   {
+    "h": "Catalogue Size and Popularity",
+    "t": "Amazon Prime Video provides more than 84,000 hours of content, while Netflix leads UK viewing habits with over 500 billion minutes watched across the past year [1]. Apple TV is the frontrunner for exclusive content, as almost all of its shows cannot be accessed on any other UK platform [1]."
+   },
+   {
+    "h": "Broadband Speed and Quality",
+    "t": "Streaming platforms generally require 10Mbps for HD quality and 25-30Mbps for 4K Ultra HD [1]. A busy household with multiple devices running simultaneously should aim for at least 50Mbps or 100Mbps to avoid lag or automatic downgrades [1]."
+   },
+   {
+    "h": "Finding Better Deals",
+    "t": "Pay TV providers such as Sky, Virgin Media and EE bundle Netflix with most of their packages at no additional cost [1]. Consumers can also claim streaming subscriptions or discounts through perks offered by other service providers [1]."
+   }
+  ],
+  "why": "This helps you audit your monthly outgoings, negotiate or bundle services, and make sure your tech setup actually supports what you pay for.",
+  "tryit": "Check your current broadband speed and review your bank statements to cancel any streaming subscriptions you have not used in the past month.",
+  "qa": [
+   [
+    "Which streaming service has the most content hours?",
+    "Amazon Prime Video has the most content on offer with more than 84,000 hours [1]."
+   ],
+   [
+    "How much Netflix do people watch in the UK?",
+    "Viewing habits across the past year have added up to over 500 billion minutes of Netflix viewing in the UK [1]."
+   ],
+   [
+    "What broadband speed is needed for 4K Ultra HD?",
+    "Streaming services tend to state that 25-30Mbps is needed for 4K Ultra HD [1]."
+   ],
+   [
+    "Which platform has the highest proportion of exclusive content?",
+    "Apple TV is the frontrunner, with almost all of its content unavailable on any other UK platform [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/which-video-streaming-service-has-the-best-content-aRJPO8s7A8RO",
+    "status": 200,
+    "title": "Which video streaming service has the best content? - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T00:01:00Z",
+  "addedAt": "2026-12-31T10:36:11Z",
+  "audio": "audio/how-to-trim-entertainment-bills-and-pick-the-bes.mp3",
+  "image": {
+   "src": "img/how-to-trim-entertainment-bills-and-pick-the-bes.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/which-video-streaming-service-has-the-best-content-aRJPO8s7A8RO",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/e9c191516d67-watching-film.jpg"
+  }
+ },
+ {
   "id": "private-meta-ai-comments-reveal-bold-predictions",
   "cat": "ai",
   "tags": [
@@ -7627,75 +9097,6 @@
   }
  },
  {
-  "id": "advanced-artificial-intelligence-and-x-ray-imagi",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "science",
-   "tools"
-  ],
-  "title": "Advanced artificial intelligence and X-ray imaging help decode ancient Roman scrolls",
-  "snippet": "Researchers combine artificial intelligence, X-ray imaging, and lead detection in ink to virtually unroll ancient Roman scrolls buried by Mount Vesuvius.",
-  "bullets": [
-   "Traces of lead found in ancient Roman scroll ink provide a way to distinguish writing from carbonized papyrus [1].",
-   "Researchers produced their own experimental carbonized scrolls to test X-ray fluorescence and successfully detect lead [1].",
-   "Controlled reproduction of carbonized scrolls allows scientists to train and refine virtual unrolling algorithms [1]."
-  ],
-  "report": [
-   {
-    "h": "Unlocking Ancient Texts",
-    "t": "Advanced X-ray imaging and artificial intelligence are helping researchers recover writings hidden for nearly 2,000 years in the Herculaneum papyri [1]. The scrolls were carbonized and made extremely brittle by the eruption of Mount Vesuvius [1]."
-   },
-   {
-    "h": "The Lead Discovery",
-    "t": "Both ink and carbonized papyrus consist largely of carbon, making them hard to tell apart in X-ray images [1]. Identifying traces of lead in the lettering offers a way to screen manuscripts before virtual unrolling [1]."
-   },
-   {
-    "h": "Training Algorithms",
-    "t": "Researchers created experimental scrolls with lead-containing inks and exposed them to intense heat in a furnace [1]. Knowing the exact text inside these test scrolls helps improve the software used to reconstruct hidden writing [1]."
-   }
-  ],
-  "why": "This breakthrough shows how combining artificial intelligence with specialized imaging can solve complex pattern recognition puzzles.",
-  "tryit": "Explore how modern machine learning models use training data to recognize difficult patterns by reading about open-source AI training projects today.",
-  "qa": [
-   [
-    "What caused the scrolls to become so brittle?",
-    "The intense heat from the eruption of Mount Vesuvius carbonized the scrolls and left them extremely brittle [1]."
-   ],
-   [
-    "Why is distinguishing the ink from the papyrus difficult?",
-    "Both the ink and the carbonized papyrus consist largely of carbon, making them difficult to tell apart in X-ray images [1]."
-   ],
-   [
-    "How did researchers test their approach?",
-    "They wrote on fresh papyrus using inks containing lead and exposed the scrolls to intense heat in a furnace to recreate carbonization [1]."
-   ],
-   [
-    "Who published the findings?",
-    "The findings were published in the open-access journal PLOS One by Douglas Seiler, Jacob Michael LaManna, David Kreimer, and their colleagues [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-    "status": 200,
-    "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-    "domain": "sciencedaily.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T12:15:43Z",
-  "addedAt": "2026-12-21T10:42:48Z",
-  "audio": "audio/advanced-artificial-intelligence-and-x-ray-imagi.mp3",
-  "image": {
-   "src": "img/advanced-artificial-intelligence-and-x-ray-imagi.jpg",
-   "credit": "ScienceDaily",
-   "license": "© ScienceDaily, shown with credit",
-   "page": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-   "from_url": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp"
-  }
- },
- {
   "id": "mistral-releases-two-new-ai-models-designed-for",
   "cat": "ai",
   "tags": [
@@ -9374,76 +10775,6 @@
   }
  },
  {
-  "id": "why-stylish-home-products-often-fail-independent",
-  "cat": "money",
-  "tags": [
-   "money",
-   "business",
-   "negotiation",
-   "economics"
-  ],
-  "title": "Why stylish home products often fail independent lab tests",
-  "snippet": "Independent testing reveals that eye-catching appliances with fancy features often struggle with basic tasks. Lab results show that higher prices and sleek designs do not guarantee good performance.",
-  "bullets": [
-   "Independent lab tests regularly uncover stylish products that struggle with basic tasks [1].",
-   "A stylish kettle priced at around £90 took twice as long to boil water as other models [1].",
-   "An attractive range cooker costing around £1,000 produced unevenly baked cakes during testing [1]."
-  ],
-  "report": [
-   {
-    "h": "Design over performance",
-    "t": "Good-looking products are hard to resist when placed on display in your home. However, a stylish design and a long list of fancy features do not make a product worth buying [1]."
-   },
-   {
-    "h": "Costly kitchen failures",
-    "t": "Independent lab tests highlight appliances like a £90 kettle that takes twice as long to boil water and a £1,000 range cooker that bakes cakes unevenly [1]. Cheaper alternatives often do a far better job [1]."
-   },
-   {
-    "h": "Durability and testing",
-    "t": "Testing exposes hidden flaws, such as mattresses where springs break during durability checks and vacuums that fail to pick up fine dust [1]. Checking independent reviews helps avoid expensive disappointments [1]."
-   }
-  ],
-  "why": "Smart purchasing protects your hard-earned money and ensures you invest in reliable tools rather than expensive marketing.",
-  "tryit": "Check independent product testing reviews before buying major home appliances to find better, cheaper alternatives.",
-  "qa": [
-   [
-    "Why do bad products still look appealing?",
-    "They often feature stylish designs and long lists of fancy features intended to catch your eye [1]."
-   ],
-   [
-    "How much did the faulty range cooker cost?",
-    "It cost around £1,000 [1]."
-   ],
-   [
-    "What was wrong with the stylish kettle?",
-    "It takes twice as long to boil a single cupful of water as other tested kettles and is awkward to fill and pour [1]."
-   ],
-   [
-    "Did all cheap products perform poorly?",
-    "No, testers often find much cheaper alternatives that do a far better job [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/these-products-look-great-but-you-probably-shouldnt-buy-them-a1is64Y5DJ1W",
-    "status": 200,
-    "title": "These 8 products look great – but you probably shouldn’t buy them - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T00:08:00Z",
-  "addedAt": "2026-12-20T10:45:19Z",
-  "audio": "audio/why-stylish-home-products-often-fail-independent.mp3",
-  "image": {
-   "src": "img/why-stylish-home-products-often-fail-independent.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/these-products-look-great-but-you-probably-shouldnt-buy-them-a1is64Y5DJ1W",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/04b47657bccc-leaduncomfy-mattress.jpg"
-  }
- },
- {
   "id": "fifteen-festive-uk-television-specials-and-broad",
   "cat": "news",
   "tags": [
@@ -10914,77 +12245,6 @@
   }
  },
  {
-  "id": "quantum-internet-breakthroughs-show-how-existing",
-  "cat": "news",
-  "tags": [
-   "science",
-   "technology",
-   "physics",
-   "security",
-   "innovation"
-  ],
-  "title": "Quantum Internet Breakthroughs Show How Existing Fibre Cables Will Carry Secure Data",
-  "snippet": "Recent demonstrations at a major Chicago conference show that quantum and conventional internet traffic can travel through the same optical fibres. This paves the way for gradual upgrades to existing telecommunications networks using advanced multiplexing.",
-  "bullets": [
-   "Researchers successfully distributed entangled photons over approximately 35 kilometres of existing optical fibre [1].",
-   "Quantum key distribution uses quantum signals to help create secret encryption keys that reveal interception attempts [1].",
-   "Dense wavelength division multiplexing allows several signals to travel through the same fibre using different wavelengths of light [1]."
-  ],
-  "report": [
-   {
-    "h": "Sharing Existing Cables",
-    "t": "Recent experiments in Chicago showed that delicate quantum communications can travel through the same optical fibres as ordinary internet traffic [1]. By keeping signals in different bands and using careful filtering, researchers avoided building separate networks [1]."
-   },
-   {
-    "h": "Securing Communications",
-    "t": "One major use for the quantum internet is quantum key distribution, which helps users create secret encryption keys [1]. Any attempt to intercept these weak signals leaves detectable traces, offering an extra layer of cybersecurity [1]."
-   },
-   {
-    "h": "Future Applications",
-    "t": "Connecting quantum sensors could allow for extremely precise measurements of Earth's gravity or tracking environmental changes [1]. Eventually, linked quantum computers could simulate molecules and materials to help develop new drugs and better batteries [1]."
-   }
-  ],
-  "why": "Understanding emerging technological infrastructure helps spot long-term shifts in digital security, communication capabilities, and high-tech industry opportunities.",
-  "tryit": "Read more about optical networking and dense wavelength division multiplexing to understand how modern telecommunications handle multiple data streams over single fibres.",
-  "qa": [
-   [
-    "Will the quantum internet replace the conventional internet?",
-    "No, the quantum internet will not replace the current conventional one; they will do different things and potentially use some of the same infrastructure [1]."
-   ],
-   [
-    "What is quantum entanglement?",
-    "Entanglement is a quantum phenomenon in which two particles have linked properties, even when they are separated by large distances [1]."
-   ],
-   [
-    "How do researchers stop ordinary internet traffic from disrupting quantum signals?",
-    "They use dense wavelength division multiplexing to let signals travel through the same fibre using different wavelengths of light, alongside careful filtering and synchronisation [1]."
-   ],
-   [
-    "What is one practical application of quantum key distribution?",
-    "It uses quantum signals to help a sender and recipient create secret encryption keys where interception attempts leave detectable traces [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645",
-    "status": 200,
-    "title": "The quantum internet is coming – here’s what it will do and why we need it",
-    "domain": "theconversation.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T13:04:24Z",
-  "addedAt": "2026-12-19T10:39:02Z",
-  "audio": "audio/quantum-internet-breakthroughs-show-how-existing.mp3",
-  "image": {
-   "src": "img/quantum-internet-breakthroughs-show-how-existing.jpg",
-   "credit": "The Conversation",
-   "license": "© The Conversation, shown with credit",
-   "page": "https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645",
-   "from_url": "https://images.theconversation.com/files/778396/original/file-20261214-62-etki5g.jpg?ixlib=rb-4.1.1&rect=914%2C644%2C6271%2C3135&q=45&auto=format&w=1356&h=668&fit=crop"
-  }
- },
- {
   "id": "how-to-bag-a-bargain-and-cut-waste-using-popular",
   "cat": "money",
   "tags": [
@@ -11330,635 +12590,6 @@
    "license": "© BBC News, shown with credit",
    "page": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
    "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
-  }
- },
- {
-  "id": "how-ai-video-startup-higgsfield-scaled-to-big-bu",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "business",
-   "money",
-   "negotiation"
-  ],
-  "title": "How AI Video Startup Higgsfield Scaled to Big Business Growth",
-  "snippet": "Discover how AI video startup Higgsfield turned professional creator needs into massive revenue growth. Learn practical insights on combining technical tools with real-world creative workflows.",
-  "bullets": [
-   "Higgsfield reached a $333 million annualized run rate in a single year [1].",
-   "The turning point came when founders interviewed creative directors and solved the exact problem of camera control [1].",
-   "Corporate customers account for about 60% of revenue with strong retention [1]."
-  ],
-  "report": [
-   {
-    "h": "Solving Real Creator Needs",
-    "t": "Higgsfield shifted focus after creative directors identified camera control as the primary workflow bottleneck in video tools [1]. By pairing machine-learning engineers with professional creators, they built precise tools for art direction and lighting [1]."
-   },
-   {
-    "h": "Rapid Business Scaling",
-    "t": "The company grew from zero revenue to a $333 million annualized run rate within a year [1]. Corporate clients now drive about 60% of total revenue, showing strong demand from professional production workflows [1]."
-   },
-   {
-    "h": "Platform Integration",
-    "t": "The desktop platform provides access to over 35 third-party models alongside proprietary technology [1]. This lets users combine multiple models into one cohesive production workflow with frequent updates [1]."
-   }
-  ],
-  "why": "Understanding how fast-growing AI platforms identify niche enterprise needs offers a blueprint for building agentic tools or digital businesses.",
-  "tryit": "Explore integrating multi-model AI workflows into your daily operations by testing platform aggregators that combine third-party tools into a single dashboard.",
-  "qa": [
-   [
-    "What is Higgsfield?",
-    "Higgsfield makes AI tools that let creators and businesses produce professional-looking video [1]."
-   ],
-   [
-    "What sparked their turning point?",
-    "The turning point came when founders interviewed creative directors who identified camera control as their main problem [1]."
-   ],
-   [
-    "Who are some of their financial backers?",
-    "Backers include Nvidia, Goldman Sachs Alternatives, DST Global, and Tribe Capital [1]."
-   ],
-   [
-    "What percentage of revenue comes from corporate customers?",
-    "Corporate customers account for about 60% of revenue [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "status": 200,
-    "title": "How Higgsfield built a fast-growing business around AI video | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T04:53:24Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/how-ai-video-startup-higgsfield-scaled-to-big-bu.mp3",
-  "image": {
-   "src": "img/how-ai-video-startup-higgsfield-scaled-to-big-bu.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024"
-  }
- },
- {
-  "id": "chatgpt-s-skydive-voice-control-is-a-quiet-new-a",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "negotiation"
-  ],
-  "title": "ChatGPT's Skydive voice control is a quiet new assistant for your desktop",
-  "snippet": "Skydive is a new voice control tool for MacOS in ChatGPT's desktop app that acts as a quiet partner to manage tasks on your screen. It handles data entry and spreadsheet updates in real time without talking back.",
-  "bullets": [
-   "Skydive is part of ChatGPT's desktop app and is available only for MacOS right now [1].",
-   "You need a Pro account costing $100 per month or higher to access it [1].",
-   "It uses its own cursor to click on things and communicates back through on-screen text bubbles instead of talking out loud [1]."
-  ],
-  "report": [
-   {
-    "h": "How Skydive Works",
-    "t": "Skydive runs on MacOS as part of the ChatGPT desktop app for users with a Pro account priced at $100 per month [1]. It requires access to your microphone, audio, and screen content to operate [1]."
-   },
-   {
-    "h": "Real-Time Task Execution",
-    "t": "The tool uses its own cursor to mouse around and click on things while you talk through your thoughts in real time [1]. It can handle data entry, fill out spreadsheets, and make simple judgment calls on categories like dining out [1]."
-   },
-   {
-    "h": "Quiet and Patient",
-    "t": "Unlike traditional voice assistants, Skydive does not talk back or cut you off if you stammer or pause [1]. It communicates via text bubbles or by underlining things on the screen [1]."
-   }
-  ],
-  "why": "It shows how advanced voice-driven AI agents can speed up data entry, budgeting, and routine computer tasks without tedious back-and-forth chatbots.",
-  "tryit": "Check your ChatGPT Pro account settings on MacOS to see if you have access to the desktop app features, and test a small data-sorting task with voice input.",
-  "qa": [
-   [
-    "What operating system does Skydive support?",
-    "It is available only for MacOS right now [1]."
-   ],
-   [
-    "How much does the required subscription cost?",
-    "You need a Pro account priced at $100 per month or higher [1]."
-   ],
-   [
-    "Does Skydive talk back out loud?",
-    "No, it communicates back with text bubbles that appear on the screen and works silently [1]."
-   ],
-   [
-    "Does it need access to your calendar directly?",
-    "No, it can just look at what is shown on your screen to figure out your schedule [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-    "status": 200,
-    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-    "domain": "theverge.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T13:00:00Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/chatgpt-s-skydive-voice-control-is-a-quiet-new-a.mp3",
-  "image": {
-   "src": "img/chatgpt-s-skydive-voice-control-is-a-quiet-new-a.jpg",
-   "credit": "The Verge",
-   "license": "© The Verge, shown with credit",
-   "page": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "from_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
-  }
- },
- {
-  "id": "strava-adds-a-conversational-ai-chatbot-to-analy",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "health",
-   "fitness"
-  ],
-  "title": "Strava adds a conversational AI chatbot to analyze your workout data",
-  "snippet": "Strava is launching a new chat interface that lets users analyze workout data and connect it with wearable sleep and recovery stats in plain language.",
-  "bullets": [
-   "The new chat feature answers training queries in plain, conversational language [1].",
-   "It draws on logged activity, fitness goals, and sleep data from connected wearables like an Apple Watch or Oura Ring [1].",
-   "Fitness and training apps generated 3.4 billion in 2025, which is a 24.5% increase from the year before [1]."
-  ],
-  "report": [
-   {
-    "h": "AI chat for workouts",
-    "t": "Strava is introducing a chat interface to help users analyze their workout data through conversational language [1]. The tool pulls in fitness goals, logged app activity, and sleep metrics [1]."
-   },
-   {
-    "h": "Connecting your wearables",
-    "t": "To bring sleep and recovery data into Strava, users must connect their wearable via the Apple Health app or Android Health Connect [1]. The feature cannot diagnose injuries or give medical advice [1]."
-   },
-   {
-    "h": "Growing market demand",
-    "t": "Strava has recently surpassed 250 million users according to an annual report [1]. Fitness apps generated 3.4 billion in 2025, showing a 24.5% increase from the previous year [1]."
-   }
-  ],
-  "why": "This matters if you use fitness tech and want simple conversational ways to review your sleep and workout metrics without digging through raw charts.",
-  "tryit": "Update your Strava app and ensure your active subscription is running to prepare for the new chat features [1].",
-  "qa": [
-   [
-    "What does the new Strava chat feature do?",
-    "It offers answers to training queries in plain language using your logged activity and fitness goals [1]."
-   ],
-   [
-    "How do I connect sleep data to Strava?",
-    "You must connect your wearable to Strava through the Apple Health app or Android Health Connect [1]."
-   ],
-   [
-    "Can the chatbot diagnose injuries?",
-    "No, it is focused on training data insights and cannot diagnose injuries or advise if training is safe [1]."
-   ],
-   [
-    "How many users does Strava have?",
-    "Strava recently surpassed 250 million users [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
-    "status": 200,
-    "title": "Strava's new chatbot will discuss your fitness data with you - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T19:47:11Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/strava-adds-a-conversational-ai-chatbot-to-analy.mp3",
-  "image": {
-   "src": "img/strava-adds-a-conversational-ai-chatbot-to-analy.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg"
-  }
- },
- {
-  "id": "scientists-brought-1-700-mosquitoes-to-a-music-f",
-  "cat": "news",
-  "tags": [
-   "science",
-   "animals"
-  ],
-  "title": "Scientists Brought 1,700 Mosquitoes to a Music Festival to Test Bites",
-  "snippet": "Researchers brought roughly 1,700 mosquitoes to a music festival in shipping containers to test which festival-goers they preferred to bite. By the end, 465 people had tested their mosquito attraction using a special setup.",
-  "bullets": [
-   "Researchers brought roughly 1,700 mosquitoes to a music festival to test human attraction [1].",
-   "A total of 465 people gave the mosquitoes a whiff by offering up their arm at the side of a cage [1].",
-   "People who drank beer or shared a bed the night before were more attractive to the mosquitoes [1]."
-  ],
-  "report": [
-   {
-    "h": "Festival Mosquito Trial",
-    "t": "Scientists brought roughly 1,700 mosquitoes to Lowlands Festival in the Netherlands inside a pop-up lab made of shipping containers [1]. By the end of the trial, 465 people had taken part [1]."
-   },
-   {
-    "h": "Beer and Bed Sharing",
-    "t": "Significantly more mosquitoes landed near the arms of people who drank beer in the past 12 hours [1]. People who shared a bed the night before were also 1.34 times more attractive to mosquitoes [1]."
-   },
-   {
-    "h": "Sunscreen and Scent",
-    "t": "The insects also seemed averse to sunscreen, though this effect faded the longer it had been since the participant's last shower [1]. The researchers published their results in the journal PLOS Neglected Tropical Diseases [1]."
-   }
-  ],
-  "why": "It is a fascinating look at quirky field science that reveals unexpected links between human habits and insect behaviour.",
-  "tryit": "Read the published study in PLOS Neglected Tropical Diseases to learn more about how researchers run large-scale field experiments.",
-  "qa": [
-   [
-    "How many mosquitoes were brought to the festival?",
-    "Roughly 1,700 mosquitoes were brought to the festival [1]."
-   ],
-   [
-    "How many people participated in the trial?",
-    "By the end of the festival, 465 people had given the mosquitoes a whiff [1]."
-   ],
-   [
-    "Where were the results published?",
-    "The results were published in the journal PLOS Neglected Tropical Diseases [1]."
-   ],
-   [
-    "Did blood alcohol levels link directly to mosquito landings?",
-    "No, measured blood alcohol levels showed no link to mosquito landings [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencealert.com/scientists-brought-1700-mosquitoes-to-a-music-festival-to-see-who-theyd-rather-bite",
-    "status": 200,
-    "title": "Scientists Brought 1,700 Mosquitoes to a Music Festival to See Who They'd Rather Bite",
-    "domain": "sciencealert.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T05:00:00Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/scientists-brought-1-700-mosquitoes-to-a-music-f.mp3",
-  "image": {
-   "src": "img/scientists-brought-1-700-mosquitoes-to-a-music-f.jpg",
-   "credit": "ScienceAlert",
-   "license": "© ScienceAlert, shown with credit",
-   "page": "https://www.sciencealert.com/scientists-brought-1700-mosquitoes-to-a-music-festival-to-see-who-theyd-rather-bite",
-   "from_url": "https://www.sciencealert.com/images/2026/12/GettyImages-899342824-2560x1440-1.jpg"
-  }
- },
- {
-  "id": "run-local-ai-without-a-gpu-using-new-linux-distr",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "linux",
-   "privacy",
-   "software"
-  ],
-  "title": "Run Local AI Without A GPU Using New Linux Distro",
-  "snippet": "Herizon Linux is a new operating system featuring a built-in AI chatbot that requires no GPU and works offline. It runs on just two CPU cores while protecting your complete privacy.",
-  "bullets": [
-   "Herizon Linux features a built-in chatbot that runs locally without needing a cloud service like ChatGPT [1].",
-   "The AI tool functions using only two CPU cores and requires no GPU to operate [1].",
-   "The operating system collects no information about you or your system to ensure total privacy [1]."
-  ],
-  "report": [
-   {
-    "h": "Local AI Assistant",
-    "t": "Herizon Linux comes with a built-in chatbot ready to help you learn the operating system without connecting to cloud services [1]. The assistant lives in the bottom right corner of the display where you can open it to ask questions [1]."
-   },
-   {
-    "h": "Low Hardware Needs",
-    "t": "The distribution is designed to function with just two CPU cores so lesser-powered machines can use the feature [1]. Because it relies on local AI, the system can operate completely without a network connection [1]."
-   },
-   {
-    "h": "Privacy Focused",
-    "t": "The system is based on Debian 13 and uses the Xfce desktop environment with a dark theme by default [1]. It collects no information about you or your system, keeping your data completely private [1]."
-   }
-  ],
-  "why": "It shows how lightweight, local AI agents can run entirely on modest hardware without sending your data to the cloud.",
-  "tryit": "Test Herizon Linux by installing it as a virtual machine with two CPU cores to explore how local AI assistants operate offline.",
-  "qa": [
-   [
-    "Does Herizon Linux require a GPU?",
-    "No, the AI tool can function with just two CPU cores and requires no GPU [1]."
-   ],
-   [
-    "Does the distro collect user data?",
-    "No, Horizon collects no information about you or your system [1]."
-   ],
-   [
-    "What is the base operating system?",
-    "Horizon is based on Debian 13 and uses the Xfce desktop [1]."
-   ],
-   [
-    "Does the chatbot need an internet connection?",
-    "No, because it uses local AI, it can function without a network connection [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
-    "status": 200,
-    "title": "Want to run lightweight local AI? This Linux distro requires no GPU - ZDNET",
-    "domain": "zdnet.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T17:27:15Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/run-local-ai-without-a-gpu-using-new-linux-distr.mp3",
-  "image": {
-   "src": "img/run-local-ai-without-a-gpu-using-new-linux-distr.jpg",
-   "credit": "ZDNET",
-   "license": "© ZDNET, shown with credit",
-   "page": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
-   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
-  }
- },
- {
-  "id": "how-bark-sensors-and-fungi-soundscapes-reveal-th",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "nature",
-   "animals",
-   "psychology",
-   "calm"
-  ],
-  "title": "How Bark Sensors and Fungi Soundscapes Reveal the Hidden Voice of Nature",
-  "snippet": "New acoustic technologies and bioelectrical sensors are turning hidden sounds from fungi, trees, and glaciers into music and data. Researchers are using these methods to monitor ecosystem health and detect environmental stress long before visual symptoms appear.",
-  "bullets": [
-   "Environmentalist Jon Ross and keyboardist Andy Kidd translate bioelectrical changes inside living fungi into musical notes using sensors akin to a polygraph [1].",
-   "The German TreeMon project uses bark sensors to detect minute vibrations like drying wood fibers or sap movement, spotting drought stress and pest infestations early [1].",
-   "Artist Brian House records atmospheric infrasound below 20 hertz, accelerating the vibrations 60 times into audible ranges so humans can hear events like glacier recession [1]."
-  ],
-  "report": [
-   {
-    "h": "Fungal music and bioelectricity",
-    "t": "Mushrooms like lion's mane, oyster, and button generate signals that drive bionic arms to strike instruments, creating ambient soundscapes from internal water movement [1]. This artistic endeavor draws new audiences into environmental science by reframing fungi as active collaborators [1]."
-   },
-   {
-    "h": "Acoustic tree health monitors",
-    "t": "The TreeMon project in Germany mounts sensitive acoustic sensors on tree bark to detect microscopic cracks, sap movement, and insect chewing [1]. Combined with machine learning, this technology can identify stressed trees long before leaves yellow or branches die [1]."
-   },
-   {
-    "h": "Hearing the Earth's infrasound",
-    "t": "Artist Brian House builds macrophones to record extremely low-frequency signals generated by storm systems, glaciers, and volcanoes [1]. By speeding up these sounds, he brings imperceptible geophysical processes into the human range of hearing [1]."
-   }
-  ],
-  "why": "This fascinating look at hidden natural frequencies offers a calming, perspective-shifting break, tapping into curiosity about science and the surprising ways technology reveals unseen patterns in the world.",
-  "tryit": "Search online for field recordings of mycorrhizal fungal networks or accelerated infrasound soundscapes to experience a fresh auditory perspective on nature today.",
-  "qa": [
-   [
-    "How do fungi generate music in the project by Jon Ross and Andy Kidd?",
-    "Sensors akin to a polygraph detect subtle bioelectrical changes inside living fungi caused by internal water movement, which trigger robotic arms to play instruments [1]."
-   ],
-   [
-    "What does the TreeMon project aim to detect?",
-    "It uses acoustic sensors on tree bark to detect drought stress, beetle infestations, and early warning signs before branches break [1]."
-   ],
-   [
-    "What is infrasound?",
-    "It consists of vibrations below 20 hertz generated by storm systems, glaciers, volcanoes, and ocean waves that humans cannot normally hear [1]."
-   ],
-   [
-    "How much does Brian House accelerate infrasound to make it audible?",
-    "He accelerates the vibrations 60 times into the audible range [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
-    "status": 200,
-    "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
-    "domain": "reasonstobecheerful.world"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T08:00:32Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/how-bark-sensors-and-fungi-soundscapes-reveal-th.mp3",
-  "image": {
-   "src": "img/how-bark-sensors-and-fungi-soundscapes-reveal-th.jpg",
-   "credit": "Reasons to be Cheerful",
-   "license": "© Reasons to be Cheerful, shown with credit",
-   "page": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
-   "from_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/ei_svalbard.jpg"
-  }
- },
- {
-  "id": "five-british-museums-join-forces-to-rescue-ninet",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "animals",
-   "history"
-  ],
-  "title": "Five British Museums Join Forces to Rescue Ninety Rare Jurassic Fossils",
-  "snippet": "Five British museums successfully saved ninety rare Jurassic fossils from being sold overseas using a £292,740 grant [1]. The remarkable find includes an ichthyosaur with a pterosaur in its stomach and potential links to Mary Anning [1].",
-  "bullets": [
-   "A partnership of five British museums acquired ninety rare fossils known as the Jurassic Legacy Collection [1].",
-   "Funding for the acquisition came via a £292,740 grant from the National Heritage Memorial Fund [1].",
-   "Highlights include an ichthyosaur containing fossilized traces of a pterosaur inside its stomach [1]."
-  ],
-  "report": [
-   {
-    "h": "Museums Save Fossils",
-    "t": "Led by the Lyme Regis Museum, five British institutions secured ninety rare Jurassic fossils to keep them in public hands [1]. The acquisition was made possible by a £292,740 grant from the National Heritage Memorial Fund [1]."
-   },
-   {
-    "h": "Prehistoric Discoveries",
-    "t": "The collection features a marine reptile containing the remains of a flying pterosaur in its stomach, which is a unique documented instance [1]. Other highlights include a juvenile plesiosaur braincase and a heavily armored Scelidosaurus skeleton [1]."
-   },
-   {
-    "h": "Mary Anning Connection",
-    "t": "Curators believe several early fossils in the collection were gathered in the nineteenth century by pioneering paleontologist Mary Anning [1]. Further research is currently underway to confirm this historic connection to her work [1]."
-   }
-  ],
-  "why": "This fascinating archaeological discovery offers a wonderful glimpse into natural history and the remarkable preservation of ancient marine life.",
-  "tryit": "Visit the Lyme Regis Museum website to explore their ongoing public fundraising appeal and learn more about their exhibits [1].",
-  "qa": [
-   [
-    "How much was the grant from the National Heritage Memorial Fund?",
-    "The grant was for £292,740, which is roughly $373,542 [1]."
-   ],
-   [
-    "Which museum led the partnership?",
-    "The Lyme Regis Museum in Dorset led the partnership of five British museums [1]."
-   ],
-   [
-    "What unique find was discovered inside the ichthyosaur?",
-    "The ichthyosaur contained the fossilized remains of a flying pterosaur inside its stomach [1]."
-   ],
-   [
-    "Who might have originally gathered several of the early fossils?",
-    "Curators believe they may have been gathered in the nineteenth century by pioneering paleontologist Mary Anning [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
-    "status": 200,
-    "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
-    "domain": "smithsonianmag.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T22:01:17Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/five-british-museums-join-forces-to-rescue-ninet.mp3",
-  "image": {
-   "src": "img/five-british-museums-join-forces-to-rescue-ninet.jpg",
-   "credit": "Smithsonian",
-   "license": "© Smithsonian, shown with credit",
-   "page": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
-   "from_url": "https://th-thumbnailer.cdn-si-edu.com/lW5h948Gk2_pYodNONuzM0tkqRE=/fit-in/1600x0/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/16/b216c5d9-f42b-41f8-9139-719e5e32c72b/m1.jfif"
-  }
- },
- {
-  "id": "walking-soccer-keeps-athletes-on-the-field-into",
-  "cat": "health",
-  "tags": [
-   "health",
-   "fitness",
-   "longevity",
-   "sports",
-   "movement"
-  ],
-  "title": "Walking soccer keeps athletes on the field into old age",
-  "snippet": "Walking soccer lets players stay active with less joint impact. The sport encourages seniors to stay fit and avoids heavy contact or running.",
-  "bullets": [
-   "Walking soccer was invented around 15 years ago by John Croot in England to address social isolation and keep seniors active [1].",
-   "The main rules require players to speedwalk instead of run, keep the ball on the ground with no headers, and avoid contact [1].",
-   "Sports medicine physician Dr. Cindy Lin notes that the game reduces joint impact and helps prevent classic injuries like ACL tears [1]."
-  ],
-  "report": [
-   {
-    "h": "Game Rules and Style",
-    "t": "Players speedwalk instead of running on a smaller pitch [1]. The ball stays close to the ground with no headers or heavy contact allowed [1]."
-   },
-   {
-    "h": "Health Benefits",
-    "t": "Dr. Cindy Lin states that the game is gentler on the body because it reduces joint impact and forces [1]. This lowers the risk of classic soccer injuries such as ACL tears and knee damage [1]."
-   },
-   {
-    "h": "Global Growth",
-    "t": "John Croot invented the game in England around 15 years ago [1]. Today, it is played globally, with at least 23 U.S. states offering games [1]."
-   }
-  ],
-  "why": "It shows a practical way to keep up high-intensity athletic hobbies safely into later decades without joint burnout.",
-  "tryit": "Search online for a local walking sports club in your area to check out a session.",
-  "qa": [
-   [
-    "Who invented walking soccer?",
-    "A man named John Croot in England is widely credited with inventing it around 15 years ago [1]."
-   ],
-   [
-    "What are the main rules?",
-    "Players must speedwalk instead of run, keep the ball on the ground, avoid headers, and play with no contact [1]."
-   ],
-   [
-    "Why is it better for joints?",
-    "It removes the increased load and forces of running, jumping, sprinting, and cutting [1]."
-   ],
-   [
-    "How old are the players?",
-    "Members range in age from their 20s to 90s [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-    "status": 200,
-    "title": "'Walking soccer' keeps athletes on the field into old age",
-    "domain": "npr.org"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T10:06:00Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/walking-soccer-keeps-athletes-on-the-field-into.mp3",
-  "image": {
-   "src": "img/walking-soccer-keeps-athletes-on-the-field-into.jpg",
-   "credit": "NPR",
-   "license": "© NPR, shown with credit",
-   "page": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2492x1402+0+130/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F04%2F3713880e4f40996e693dd611c6bb%2Fmf-speedwalkingsoccer12.jpg"
-  }
- },
- {
-  "id": "how-thoughtful-christmas-lighting-design-can-pro",
-  "cat": "news",
-  "tags": [
-   "science",
-   "calm",
-   "travel",
-   "nature",
-   "business"
-  ],
-  "title": "How thoughtful Christmas lighting design can protect night skies and save energy",
-  "snippet": "Festive lighting brings magic to winter streets, but smarter designs using fewer lights and warm colours can protect ecosystems and enhance nighttime atmospheres.",
-  "bullets": [
-   "Research published in 2023 showed that star visibility declined rapidly between 2011 and 2022 as night sky brightness grew by nearly 10% annually [1].",
-   "Studies in Nature show that artificial light disrupts nocturnal pollination and reduces visits by night-time pollinators [1].",
-   "Using warm-coloured LEDs, timers, and direct lighting helps protect the night sky and follows principles developed by DarkSky [1]."
-  ],
-  "report": [
-   {
-    "h": "The Cost of Brightness",
-    "t": "Modern urban environments are increasingly illuminated, which obscures the stars and disrupts natural ecosystems and rhythms [1]. Research indicates that night sky brightness increased by nearly 10% annually between 2011 and 2022 [1]."
-   },
-   {
-    "h": "Design Over Power",
-    "t": "Research reveals that the most effective festive displays are not the brightest ones, but those carefully designed for specific spaces [1]. Having darkness as a contrast makes small light sources more captivating and atmospheric [1]."
-   },
-   {
-    "h": "Practical Solutions",
-    "t": "Using warm-coloured LEDs, avoiding light spill, and setting timers ensures decorations switch off when unvisited [1]. These steps follow the five principles for responsible outdoor lighting created by DarkSky [1]."
-   }
-  ],
-  "why": "Adopting thoughtful lighting practices helps create calmer, more atmospheric spaces while reducing energy waste in your local environment [1].",
-  "tryit": "Check your outdoor or festive lights today and install a timer to ensure they switch off automatically when nobody is enjoying them [1].",
-  "qa": [
-   [
-    "How fast has night sky brightness increased?",
-    "Research published in 2023 found that night sky brightness increased by an estimated nearly 10% annually between 2011 and 2022 [1]."
-   ],
-   [
-    "What effect do lights have on nature?",
-    "Artificial lighting can disrupt nocturnal pollination, affect plant reproduction, and impact the behaviour of insects, birds, and bats [1]."
-   ],
-   [
-    "What kind of lights are recommended?",
-    "The text suggests using warm-coloured rather than blue-white LEDs and avoiding unnecessary brightness [1]."
-   ],
-   [
-    "Who developed responsible lighting principles?",
-    "DarkSky, a global organisation that advises on how to protect the night sky, developed five principles for responsible outdoor lighting [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://theconversation.com/christmas-lights-could-be-turned-down-and-used-differently-to-help-protect-night-skies-298413",
-    "status": 200,
-    "title": "Christmas lights could be turned down and used differently to help protect night skies",
-    "domain": "theconversation.com"
-   }
-  ],
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-16T13:54:14Z",
-  "addedAt": "2026-12-17T10:36:15Z",
-  "audio": "audio/how-thoughtful-christmas-lighting-design-can-pro.mp3",
-  "image": {
-   "src": "img/how-thoughtful-christmas-lighting-design-can-pro.jpg",
-   "credit": "The Conversation",
-   "license": "© The Conversation, shown with credit",
-   "page": "https://theconversation.com/christmas-lights-could-be-turned-down-and-used-differently-to-help-protect-night-skies-298413",
-   "from_url": "https://images.theconversation.com/files/778043/original/file-20261211-62-3d3zqd.jpg?ixlib=rb-4.1.1&rect=0%2C60%2C1000%2C500&q=45&auto=format&w=1356&h=668&fit=crop"
   }
  },
  {
