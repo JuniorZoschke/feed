@@ -1,5 +1,1613 @@
 [
  {
+  "id": "new-york-ai-safety-law-introduces-stricter-rules",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "money",
+   "science"
+  ],
+  "title": "New York AI Safety Law Introduces Stricter Rules And Fines",
+  "snippet": "New York's RAISE Act introduces mandatory safety reporting and fines up to $3 million for major AI developers. The law also establishes a new research center at SUNY Binghamton to develop testing tools.",
+  "bullets": [
+   "New York's RAISE Act takes effect on Friday, Jan. 1 with fines up to $3 million for repeat violators [1].",
+   "The law applies to larger AI companies with an annual revenue of $500 million or more [1].",
+   "The new New York Center for AI Responsibility and Research will develop scientific tools and standards to evaluate powerful systems [1]."
+  ],
+  "report": [
+   {
+    "h": "New York AI Law",
+    "t": "New York's RAISE Act takes effect on Friday, Jan. 1 [1]. The legislation requires AI companies to report safety incidents within 72 hours [1]."
+   },
+   {
+    "h": "Fines And Thresholds",
+    "t": "Companies that fail to report safety incidents face a $1 million fine initially, with repeat violators facing fines up to $3 million [1]. The rules target larger AI companies with annual revenues of $500 million or more [1]."
+   },
+   {
+    "h": "Research Center",
+    "t": "The legislation establishes the New York Center for AI Responsibility and Research at SUNY Binghamton [1]. The center will create scientific tools and measurements to help evaluate increasingly powerful AI systems [1]."
+   }
+  ],
+  "why": "Understanding state-level AI regulations helps you anticipate compliance shifts and technical standards as you build AI-driven ventures.",
+  "tryit": "Review your AI agent workflows and ensure you maintain robust human oversight and safety documentation to align with emerging compliance standards.",
+  "qa": [
+   [
+    "When does the RAISE Act go into effect?",
+    "It goes into effect on Friday, Jan. 1 [1]."
+   ],
+   [
+    "What are the penalties for non-compliance?",
+    "Companies face a $1 million fine for failing to report safety incidents, with repeat violators facing up to $3 million [1]."
+   ],
+   [
+    "Which companies are covered by the law?",
+    "The law focuses on larger AI companies with an annual revenue of $500 million or more [1]."
+   ],
+   [
+    "Where will the new AI research center operate?",
+    "It will operate out of SUNY Binghamton [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+    "status": 200,
+    "title": "New York's AI safety law takes effect on Jan. 1 - with $3M fines for repeat violators - ZDNET",
+    "domain": "zdnet.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T18:05:08Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/new-york-ai-safety-law-introduces-stricter-rules.mp3",
+  "image": {
+   "src": "img/new-york-ai-safety-law-introduces-stricter-rules.jpg",
+   "credit": "ZDNET",
+   "license": "© ZDNET, shown with credit",
+   "page": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg"
+  }
+ },
+ {
+  "id": "a-fifth-form-of-diabetes-is-officially-recognize",
+  "cat": "health",
+  "tags": [
+   "health",
+   "diabetes",
+   "science",
+   "research",
+   "medicine"
+  ],
+  "title": "A fifth form of diabetes is officially recognized by health authorities",
+  "snippet": "Malnutrition-related diabetes has officially been recognized as type 5 diabetes by major health federations. Researchers hope this formal recognition will finally drive proper funding, diagnosis, and safer treatment methods.",
+  "bullets": [
+   "The International Diabetes Federation officially recognized type 5 diabetes in 2025 [1].",
+   "The American Diabetes Association followed in December 2026 by adding it to their 2027 guidelines [1].",
+   "Type 5 diabetes is thought to impact up to 25 million people worldwide [1]."
+  ],
+  "report": [
+   {
+    "h": "Official recognition achieved",
+    "t": "After decades of debate and a previous withdrawal by the WHO in 1999, major health bodies have officially classified type 5 diabetes [1]. The International Diabetes Federation and the American Diabetes Association now recognize the condition [1]."
+   },
+   {
+    "h": "A distinct metabolic profile",
+    "t": "Research shows that type 5 diabetes stems from chronic nutrient deficiencies and compromised pancreatic development [1]. Patients are insulin-deficient like type 1, but remain sensitive to insulin rather than resistant like type 2 [1]."
+   },
+   {
+    "h": "New treatment approaches",
+    "t": "Standard treatments for other diabetes types can harm type 5 patients by causing dangerous blood sugar drops [1]. A newly formed working group is now developing formal diagnostic criteria and proper therapeutic guidelines [1]."
+   }
+  ],
+  "why": "Understanding newly classified medical conditions and metabolic profiles helps you stay informed on global health developments and modern diagnostic science.",
+  "tryit": "Talk to a GP or healthcare professional if you have questions about diabetes screening or metabolic health.",
+  "qa": [
+   [
+    "When was type 5 diabetes officially recognized?",
+    "The International Diabetes Federation recognized it in 2025, followed by the American Diabetes Association in December 2026 [1]."
+   ],
+   [
+    "How many people are thought to be affected?",
+    "Up to 25 million people worldwide are thought to be impacted by type 5 diabetes [1]."
+   ],
+   [
+    "What causes type 5 diabetes?",
+    "It stems from nutrient deficiencies and extended periods of nutritional insufficiency affecting pancreatic development [1]."
+   ],
+   [
+    "Why can standard treatments be dangerous for type 5 patients?",
+    "Inappropriate treatments can induce dangerous low blood sugar levels because existing therapies designed for other types may not fit this unique metabolic profile [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+    "status": 200,
+    "title": "A Distinct New Type of Diabetes Has Officially Been Recognized in The US",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T04:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/a-fifth-form-of-diabetes-is-officially-recognize.mp3",
+  "image": {
+   "src": "img/a-fifth-form-of-diabetes-is-officially-recognize.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+   "from_url": "https://www.sciencealert.com/images/2026/10/DiabetesType5.jpg"
+  }
+ },
+ {
+  "id": "the-ai-startup-shakeout-teaches-smart-builders-h",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "money",
+   "business",
+   "agents"
+  ],
+  "title": "The AI startup shakeout teaches smart builders how to survive",
+  "snippet": "Major AI startups and experimental projects faced high-profile closures and acquisitions. A look at the landscape offers practical lessons on building sustainable AI products.",
+  "bullets": [
+   "Character.ai filed for bankruptcy in October and agreed to a platform sale and a deal with Disney [1].",
+   "According to a report from S&P Global Market Intelligence, 42% of companies abandon most of their AI initiatives before production [1].",
+   "Stand-alone tools like Relay and Notion Mail shut down as tech giants built similar features directly into core platforms [1]."
+  ],
+  "report": [
+   {
+    "h": "The AI Startup Shakeout",
+    "t": "High-profile AI ventures like chatbot platform Character.ai, note-taking app Mem, and dating app Sitch faced shutdowns or acquisitions [1]. Market realities, legal hurdles, and high operating costs forced founders to rethink their strategies [1]."
+   },
+   {
+    "h": "Platform Consolidation",
+    "t": "Tech giants absorbed popular stand-alone agent tools into larger ecosystems, such as OpenAI absorbing Atlas and Operator [1]. Stand-alone apps like Relay and Notion Mail struggled to maintain a distinct reason to exist as big platforms integrated native workflows [1]."
+   },
+   {
+    "h": "Key Failure Factors",
+    "t": "A 2025 S&P Global Market Intelligence report noted that 42% of companies abandon AI initiatives due to weak demand, scaling issues, or funding gaps [1]. Building sustainable utility remains the ultimate test for new technology [1]."
+   }
+  ],
+  "why": "Understanding why early AI projects fail helps you spot genuine business utility and avoid fragile hype cycles when building or investing in AI agents.",
+  "tryit": "Review your current software stack and identify one task where built-in platform features could replace a standalone subscription.",
+  "qa": [
+   [
+    "Why did Character.ai file for bankruptcy?",
+    "It cited legal, regulatory, and operational headwinds after facing lawsuits and regulatory pressure [1]."
+   ],
+   [
+    "What percentage of companies abandon their AI initiatives before production?",
+    "According to a 2025 report from S&P Global Market Intelligence, 42% of companies abandon most of their AI initiatives [1]."
+   ],
+   [
+    "Why was Notion Mail discontinued?",
+    "Notion noticed its users were using separate AI agents to handle their email inboxes instead, leading to its closure in September 2026 [1]."
+   ],
+   [
+    "What happened to the Humane AI Pin business?",
+    "Humane shut down its AI Pin business in February 2025, with most of its assets acquired by HP for $116 million [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "status": 200,
+    "title": "The AI graveyard: a running list of projects and startups that didn't make it | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T18:30:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/the-ai-startup-shakeout-teaches-smart-builders-h.mp3",
+  "image": {
+   "src": "img/the-ai-startup-shakeout-teaches-smart-builders-h.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
+  }
+ },
+ {
+  "id": "new-study-reveals-we-share-our-homes-with-thousa",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "animals",
+   "nature"
+  ],
+  "title": "New Study Reveals We Share Our Homes With Thousands Of Critters",
+  "snippet": "A new citizen science study reveals that indoor environments are bustling ecosystems shared with over 2,000 species of creatures. Researchers analyzed nearly 30 years of data from the US and Canada to map our indoor biodiversity.",
+  "bullets": [
+   "Researchers reviewed a database of almost 24,000 entries spanning nearly 30 years [1].",
+   "The study found more than 2,000 species of insects, arachnids, and other critters sharing indoor spaces [1].",
+   "Asian lady beetles were the most commonly found species in the indoor observations [1]."
+  ],
+  "report": [
+   {
+    "h": "Massive Citizen Science Project",
+    "t": "Researchers created a database with almost 24,000 entries based on observations from the US and Canada [1]. The project explores manmade indoor environments as unique ecosystems [1]."
+   },
+   {
+    "h": "Surprising Indoor Species",
+    "t": "The team identified more than 2,000 species of insects, arachnids, and other critters living inside human structures [1]. Ladybugs turned out to be the most common critter found in the homes [1]."
+   },
+   {
+    "h": "Natural Pest Control",
+    "t": "Some of these indoor species provide benefits such as controlling household pests and breaking down paper products [1]. Participants noted that jumping spiders help reduce fly populations [1]."
+   }
+  ],
+  "why": "This surprising natural science discovery offers a fascinating look at the hidden ecosystems right inside everyday human spaces.",
+  "tryit": "Visit the iNaturalist platform to submit your own observations to the Never Home Alone project if you want to get involved.",
+  "qa": [
+   [
+    "How many species were found?",
+    "The team found more than 2,000 species sharing indoor ecosystems [1]."
+   ],
+   [
+    "What was the most common critter?",
+    "The most common critter was Asian lady beetles, also known as ladybugs [1]."
+   ],
+   [
+    "Which platform hosts the project?",
+    "The researchers launched the project on the citizen science platform iNaturalist [1]."
+   ],
+   [
+    "What is the name of the project?",
+    "The project is called Never Home Alone [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/nightmare-inducing-study-reveals-we-share-our-homes-with-more-than-2000-species-of-creepy-crawlies",
+    "status": 200,
+    "title": "Nightmare-Inducing Study Reveals We Share Our Homes With More Than 2,000 Species of Creepy Crawlies",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T14:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/new-study-reveals-we-share-our-homes-with-thousa.mp3",
+  "image": {
+   "src": "img/new-study-reveals-we-share-our-homes-with-thousa.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/nightmare-inducing-study-reveals-we-share-our-homes-with-more-than-2000-species-of-creepy-crawlies",
+   "from_url": "https://www.sciencealert.com/images/2026/12/HouseFly-1200x675.png"
+  }
+ },
+ {
+  "id": "how-to-turn-off-unwanted-ai-pop-ups-in-your-goog",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "tools",
+   "productivity",
+   "money"
+  ],
+  "title": "How to turn off unwanted AI pop-ups in your Google workspace",
+  "snippet": "Tired of AI prompts cluttering your workspace? Learn how to disable smart features across Google apps or use a handy browser extension to clean up your screen.",
+  "bullets": [
+   "You can disable smart features across your Google workspace by accessing the settings menu specifically located within the Gmail app [1].",
+   "An extension called Bye Bye Gemini uses CSS to hide AI elements in various Google products like Search, Gmail, YouTube, and Docs [1].",
+   "The Bye Bye Gemini browser extension is free to use, with an optional pro version to toggle specific features on and off [1]."
+  ],
+  "report": [
+   {
+    "h": "Disable Smart Features",
+    "t": "Instead of turning off each individual AI feature like a game of Whac-A-Mole, you can disable smart features across your Google workspace via Gmail [1]. This central menu applies to other apps across the platform [1]."
+   },
+   {
+    "h": "Use a Browser Extension",
+    "t": "In the Google Chrome web browser, you can download a free extension called Bye Bye Gemini [1]. This tool uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, and Maps [1]."
+   },
+   {
+    "h": "Upgrade for Control",
+    "t": "The app is free, but you can upgrade to the pro version to toggle specific features within these apps on and off [1]. This helps you get proactive about keeping your Google products sort of AI-free [1]."
+   }
+  ],
+  "why": "Managing digital distractions and reducing screen clutter helps protect your focus and keep your workspace calm and productive.",
+  "tryit": "Open Google Chrome and search for the free Bye Bye Gemini browser extension to hide unwanted AI elements across your workspace tools.",
+  "qa": [
+   [
+    "Where is the smart features menu located?",
+    "For some reason, this menu exists specifically within the Gmail app and applies to other apps across the platform [1]."
+   ],
+   [
+    "What is the name of the browser extension?",
+    "The extension is called Bye Bye Gemini [1]."
+   ],
+   [
+    "How does the Bye Bye Gemini extension work?",
+    "It uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, and Maps [1]."
+   ],
+   [
+    "Is the extension free?",
+    "Yes, the app is free, but you can upgrade to the pro version to toggle specific features on and off [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "status": 200,
+    "title": "How to get the AI pop-ups in your Google Docs to go away | TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T15:27:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/how-to-turn-off-unwanted-ai-pop-ups-in-your-goog.mp3",
+  "image": {
+   "src": "img/how-to-turn-off-unwanted-ai-pop-ups-in-your-goog.jpg",
+   "credit": "TechCrunch",
+   "license": "© TechCrunch, shown with credit",
+   "page": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "from_url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+  }
+ },
+ {
+  "id": "fermented-a2-milk-with-specific-probiotics-shows",
+  "cat": "health",
+  "tags": [
+   "health",
+   "science",
+   "gut"
+  ],
+  "title": "Fermented A2 milk with specific probiotics shows digestive relief promise in study",
+  "snippet": "Researchers tested fermented A2 milk boosted with probiotics from human breast milk on mice with constipation. The special mix helped improve gut health and digestive transit by boosting short-chain fatty acids.",
+  "bullets": [
+   "Researchers from Dalian Polytechnic University tested fermented A2 milk on mice with simulated constipation [1].",
+   "The formulation containing human breast milk probiotics named MWLf-4 and MWLp-12 worked best [1].",
+   "The treatment increased short-chain fatty acids and improved gut microbiome health in the subjects [1]."
+  ],
+  "report": [
+   {
+    "h": "New probiotic study",
+    "t": "Researchers evaluated fermented A2 milk combined with bacteria isolated from human breast milk [1]. Mice fed this special mix passed waste more quickly than control groups [1]."
+   },
+   {
+    "h": "How it works",
+    "t": "The beneficial strains produce sugary molecules that feed good gut bacteria and encourage short-chain fatty acid production [1]. These acids help stimulate intestinal movements and push waste through the gut [1]."
+   },
+   {
+    "h": "Current limitations",
+    "t": "The study has only been tested in mice so far and still needs human clinical trials [1]. Further research is required to confirm exact mechanisms and appropriate dosages for people [1]."
+   }
+  ],
+  "why": "Understanding emerging gut health research helps you stay informed on functional food developments that target digestive wellness.",
+  "tryit": "Speak with a qualified healthcare professional or a registered dietitian if you want to explore personalised dietary approaches for digestive health.",
+  "qa": [
+   [
+    "What is A2 milk?",
+    "It is a form of cow's milk produced by selecting specific cows with a genetic variant that alters the protein mix to be gentler on the digestive system [1]."
+   ],
+   [
+    "Which specific probiotic strains worked best?",
+    "The formulation containing strains technically termed MWLf-4 and MWLp-12 exhibited superior efficacy [1]."
+   ],
+   [
+    "Has this been tested in humans yet?",
+    "No, it has only been tested in mice so far, and human clinical trials are required [1]."
+   ],
+   [
+    "Where was the research published?",
+    "The work was published in Science and Technology of Food Industry [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/fermented-a2-milk-with-probiotics-from-human-breast-milk-eased-constipation-in-mice",
+    "status": 200,
+    "title": "Fermented A2 Milk With Probiotics From Human Breast Milk Eased Constipation in Mice",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T13:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/fermented-a2-milk-with-specific-probiotics-shows.mp3",
+  "image": {
+   "src": "img/fermented-a2-milk-with-specific-probiotics-shows.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/fermented-a2-milk-with-probiotics-from-human-breast-milk-eased-constipation-in-mice",
+   "from_url": "https://www.sciencealert.com/images/2026/12/ToiletRoll-1200x675.jpg"
+  }
+ },
+ {
+  "id": "new-study-reveals-why-flying-east-messes-up-slee",
+  "cat": "ai",
+  "tags": [
+   "travel",
+   "health",
+   "science",
+   "sleep"
+  ],
+  "title": "New Study Reveals Why Flying East Messes Up Sleep For Two Weeks",
+  "snippet": "Researchers analyzed millions of nights of sleep data to discover how travel direction and your natural body clock impact jet lag recovery.",
+  "bullets": [
+   "Researchers analyzed millions of nights of sleep data from 68,229 users across 92,864 trips [1].",
+   "REM sleep took up to 14 days to return to normal for travelers heading in an easterly direction [1].",
+   "Early sleepers coped better with eastward travel while night owls recovered faster heading westward [1]."
+  ],
+  "report": [
+   {
+    "h": "Massive Wearable Data Analysis",
+    "t": "Researchers at Google Research used anonymized sleep data from Pixel Watch and Fitbit trackers worn by 68,229 users to study jet lag [1]. They analyzed roughly 2.5 million nights of sleep across 92,864 trips to understand real-world recovery patterns [1]."
+   },
+   {
+    "h": "The Long Easterly Lag",
+    "t": "While overall sleep duration returned to normal quickly, REM sleep took up to 14 days to recover after heading east [1]. This happens because our body clock cycles are slightly over 24 hours, making it easier to extend days when traveling west [1]."
+   },
+   {
+    "h": "Personalized Habits Help",
+    "t": "Gradually adjusting sleep times before a trip and keeping consistent morning wake times helped minimize jet lag [1]. Early sleepers coped better with eastward travel, whereas night owls recovered faster when heading westward [1]."
+   }
+  ],
+  "why": "Understanding how your body clock responds to travel direction helps you plan better schedules for upcoming trips.",
+  "tryit": "Gradually adjust your sleep schedule before your next flight to match your destination time.",
+  "qa": [
+   [
+    "How many users provided data for the study?",
+    "Data was collected from 68,229 users of the Google Health app [1]."
+   ],
+   [
+    "How long did REM sleep take to recover when heading east?",
+    "It took up to 14 days to return to where it had been before the trip [1]."
+   ],
+   [
+    "Which chronotype coped better with eastward travel?",
+    "Early sleepers coped better with eastward travel than those who tended to stay up late [1]."
+   ],
+   [
+    "What pre-travel habits helped minimize jet lag?",
+    "Gradually adjusting sleep times before a trip and getting up at the same time each morning helped minimize jet lag [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.sciencealert.com/jet-lag-can-actually-impact-your-sleep-for-up-to-two-weeks-after-flying-east",
+    "status": 200,
+    "title": "Jet Lag Can Actually Impact Your Sleep For Up to 2 Weeks After Flying East",
+    "domain": "sciencealert.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T09:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/new-study-reveals-why-flying-east-messes-up-slee.mp3",
+  "image": {
+   "src": "img/new-study-reveals-why-flying-east-messes-up-slee.jpg",
+   "credit": "ScienceAlert",
+   "license": "© ScienceAlert, shown with credit",
+   "page": "https://www.sciencealert.com/jet-lag-can-actually-impact-your-sleep-for-up-to-two-weeks-after-flying-east",
+   "from_url": "https://www.sciencealert.com/images/2026/12/FlyingAirplane-1200x675.jpg"
+  }
+ },
+ {
+  "id": "study-explores-how-political-views-connect-to-fa",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "relationships",
+   "family",
+   "politics",
+   "communication"
+  ],
+  "title": "Study explores how political views connect to fairness in parenting chores",
+  "snippet": "New research explores how couples' political views relate to how mothers perceive the division of childcare duties. The study highlights the subtle links between domestic expectations, relationship quality, and parenting satisfaction.",
+  "bullets": [
+   "Mothers tended to rate the split of parenting duties as less fair when the father was more politically conservative [1].",
+   "Regardless of political views, mothers who saw the split as unfair tended to rate their relationships lower [1].",
+   "Couples' political ideology explained about 4 percent of the differences in how fair mothers felt the division was [1]."
+  ],
+  "report": [
+   {
+    "h": "The Research Findings",
+    "t": "A study led by Tair Tager-Shafrir examined 213 mixed-gender couples raising young children to see how politics relates to family life [1]. The data showed that mothers in more conservative couples were somewhat more likely to view the division of childcare as unfair [1]."
+   },
+   {
+    "h": "Impact on Relationships",
+    "t": "When mothers felt the parenting load was unfair, they consistently reported lower relationship quality and less satisfaction with parenting [1]. However, the study's authors cautioned that political views do not directly cause relationship problems [1]."
+   },
+   {
+    "h": "The Role of Support",
+    "t": "Interestingly, support from family did not cushion the strain, and the link between unfairness and lower relationship quality was actually stronger among mothers with supportive relatives [1]. Meanwhile, supportive friends tended to help mothers feel less dissatisfied with parenting overall [1]."
+   }
+  ],
+  "why": "This research offers a practical look at how external beliefs and domestic expectations intersect, serving as a reminder to communicate clearly about shared workloads and expectations.",
+  "tryit": "Talk openly with your partner or a close friend today about how you divide daily tasks, and explicitly align your expectations to avoid hidden resentment.",
+  "qa": [
+   [
+    "What did the study investigate?",
+    "The study tested whether couples' politics were linked to how fair mothers felt the childcare split was [1]."
+   ],
+   [
+    "How many couples participated in the research?",
+    "The researchers analyzed data from 213 mixed-gender couples raising a child aged 3 to 5 [1]."
+   ],
+   [
+    "Did the study prove that conservative views cause relationship problems?",
+    "No, the authors explicitly cautioned that their findings do not show political views cause relationship problems [1]."
+   ],
+   [
+    "How did family support affect the results?",
+    "Among mothers who felt well supported by relatives, the link between perceived unfairness and lower relationship quality was stronger [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/mothers-in-more-conservative-couples-are-somewhat-more-likely-to-see-parenting-as-unfair-study-finds/",
+    "status": 200,
+    "title": "Mothers in more conservative couples are somewhat more likely to see parenting as unfair, study finds",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T11:00:49Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/study-explores-how-political-views-connect-to-fa.mp3",
+  "image": {
+   "src": "img/study-explores-how-political-views-connect-to-fa.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/mothers-in-more-conservative-couples-are-somewhat-more-likely-to-see-parenting-as-unfair-study-finds/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-overwhelmed-mother.jpg"
+  }
+ },
+ {
+  "id": "high-school-students-train-as-birth-doulas-to-su",
+  "cat": "news",
+  "tags": [
+   "health",
+   "science",
+   "travel"
+  ],
+  "title": "High school students train as birth doulas to support rural healthcare",
+  "snippet": "In rural areas where care is scarce, high school students are training as birth doulas to provide physical and emotional support to families. Programs in Arkansas and Maine are helping young people learn about health careers and patient advocacy.",
+  "bullets": [
+   "High schoolers in Arkansas and Maine are training as birth doulas to help fill maternal healthcare gaps [1].",
+   "Arkansas recorded 38.3 maternal deaths per 100,000 live births from 2018 to 2022 [1].",
+   "Studies show that Medicaid patients with a doula are 29 percent less likely to give birth prematurely [1]."
+  ],
+  "report": [
+   {
+    "h": "Training teen birth workers",
+    "t": "High school students in rural areas are taking part in specialized doula training programs to provide informational and emotional support during labor [1]. These programs partner with local hospitals and community networks to give students hands-on clinical experience [1]."
+   },
+   {
+    "h": "Addressing care deserts",
+    "t": "Regions like Arkansas and Maine face severe shortages of maternity care providers and labor units [1]. High school doula initiatives offer a scalable, low-cost model to help bridge gaps for patients traveling long distances for care [1]."
+   },
+   {
+    "h": "Inspiring future careers",
+    "t": "While teenagers face hurdles completing full certification before turning 18, the programs change the trajectory of their future education [1]. Graduates are pursuing roles as NICU nurses, lactation specialists, and physician assistants [1]."
+   }
+  ],
+  "why": "This inspiring community initiative shows how grassroots training models can tackle systemic healthcare challenges and empower young people.",
+  "tryit": "Explore local community health volunteer opportunities or youth mentorship programs in your area to see how grassroots health initiatives operate.",
+  "qa": [
+   [
+    "What does a doula do?",
+    "A doula is a trained birth worker who provides informational, physical, and emotional support during pregnancy, childbirth, and postpartum [1]."
+   ],
+   [
+    "Why are these programs starting in high schools?",
+    "They help fill critical maternity care gaps in rural areas while giving students hands-on experience for future health careers [1]."
+   ],
+   [
+    "Can high school students become fully certified doulas immediately?",
+    "Certification often requires attending multiple births and waiting until age 18, so many students complete requirements over the summer before college [1]."
+   ],
+   [
+    "How much did the pilot program in South Portland cost?",
+    "The pilot at South Portland High School cost about $5,000 [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+    "status": 200,
+    "title": "Why Teens Are Becoming Doulas",
+    "domain": "reasonstobecheerful.world"
+   }
+  ],
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T08:00:33Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/high-school-students-train-as-birth-doulas-to-su.mp3",
+  "image": {
+   "src": "img/high-school-students-train-as-birth-doulas-to-su.jpg",
+   "credit": "Reasons to be Cheerful",
+   "license": "© Reasons to be Cheerful, shown with credit",
+   "page": "https://reasonstobecheerful.world/gen-z-doulas/",
+   "from_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/shutterstock_2467620415-scaled.jpg"
+  }
+ },
+ {
+  "id": "stunning-photography-captures-the-wild-spirit-an",
+  "cat": "whoa",
+  "tags": [
+   "animals",
+   "science",
+   "travel"
+  ],
+  "title": "Stunning Photography Captures the Wild Spirit and Resilience of America's Mustangs",
+  "snippet": "Dedicated wildlife photographers are capturing the raw beauty, family bonds, and resilience of America's wild mustangs. Their striking images bring visibility to these free-roaming herds and the stark, remote landscapes they call home.",
+  "bullets": [
+   "Wild horses gallop on more than 20 million acres across ten or so Western states, overseen largely by the Bureau of Land Management [1].",
+   "According to the Chinese zodiac, 2026 is the Year of the Fire Horse, continuing through February 5, 2027 [1].",
+   "Photographers like Jamie Baldanza and Maria Marriott use their art to chronicle equine life and advocate for the animals [1]."
+  ],
+  "report": [
+   {
+    "h": "Roaming the West",
+    "t": "Wild horses navigate the arid, inhospitable desert landscapes of the American West, from Nevada's Sand Springs Valley to Wyoming's McCullough Peaks [1]. These majestic animals stand up to five feet tall and weigh up to 1,000 pounds [1]."
+   },
+   {
+    "h": "The Power of Art",
+    "t": "Dedicated photographers spend years tracking and documenting mustangs to showcase their complex family structures and deep sentience [1]. Artists like Maria Marriott use black-and-white portraits to strip away distractions and direct viewer eyes straight to the gaze and scars of the horses [1]."
+   },
+   {
+    "h": "A Lasting Symbol",
+    "t": "Mustangs represent freedom, independence, and the pioneer spirit of the American West to observers around the globe [1]. Photographers view art as one of the most persuasive forms of advocacy to inspire people to care about the welfare of these creatures [1]."
+   }
+  ],
+  "why": "It is a fascinating look at how passionate visual storytelling brings hidden natural wonders to light, offering a powerful reminder of resilience and freedom.",
+  "tryit": "Search online for the wild horse photography collections of Jamie Baldanza, Maria Marriott, or Kimerlee Curyl to explore their stunning galleries and learn about conservation efforts.",
+  "qa": [
+   [
+    "How much can wild horses weigh?",
+    "They can weigh up to 1,000 pounds [1]."
+   ],
+   [
+    "When did Jamie Baldanza begin photographing wild horses?",
+    "She began photographing wild horses in 2015 and hasn't stopped since [1]."
+   ],
+   [
+    "Where is Maria Marriott originally from?",
+    "She is originally from Brazil and is now based in Nevada [1]."
+   ],
+   [
+    "Which year is the Year of the Fire Horse according to the Chinese zodiac?",
+    "According to the Chinese zodiac, 2026 is the Year of the Fire Horse [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+    "status": 200,
+    "title": "America's Wild Horses Embody the Spirit of the West. These Incredible Photographs Bring Their Beauty and Ways of Life to Light",
+    "domain": "smithsonianmag.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T20:25:07Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/stunning-photography-captures-the-wild-spirit-an.mp3",
+  "image": {
+   "src": "img/stunning-photography-captures-the-wild-spirit-an.jpg",
+   "credit": "Smithsonian",
+   "license": "© Smithsonian, shown with credit",
+   "page": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+   "from_url": "https://th-thumbnailer.cdn-si-edu.com/c8QsmSLvSQB565SpiQAcYpEgaTQ=/fit-in/1600x0/filters:focal(746x377:747x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/6e/e56ea337-8b25-465d-abf1-13aeb0e15e2b/jamiebaldanza_trnp31.jpg"
+  }
+ },
+ {
+  "id": "what-a-surprising-stockholm-study-reveals-about",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "money",
+   "health",
+   "business",
+   "self-compassion"
+  ],
+  "title": "What A Surprising Stockholm Study Reveals About Making Goals Stick",
+  "snippet": "A recent study found that 60% of people surveyed still kept their resolutions by December. Discover the most popular goals for the coming year and why traditional frameworks may not matter as much as you think.",
+  "bullets": [
+   "A 2026 study from Stockholm University found that 60% of people surveyed were still upholding that year's resolutions come December [1].",
+   "The study found no statistically significant correlation between people who followed traditional frameworks like SMART goals and those who kept at their resolutions [1].",
+   "Saving money topped the list at 46%, followed by eating healthier at 42% and exercising more at 41% [1]."
+  ],
+  "report": [
+   {
+    "h": "Surprising Study Results",
+    "t": "A Stockholm University study found that 60% of people surveyed were still upholding their resolutions by December [1]. Interestingly, researchers found no statistical link between success and using standard planning methods like the SMART framework [1]."
+   },
+   {
+    "h": "Top Goals Ranked",
+    "t": "Saving money came in first at 46%, followed by eating healthier at 42% and exercising more at 41% [1]. Other common aims included spending more time with family, reducing job stress, and cutting back on social media [1]."
+   },
+   {
+    "h": "Flexible Strategies",
+    "t": "Experts suggest understanding your reasons for avoiding change and replacing the benefits of bad habits [1]. Furthermore, missing a single day or falling behind should never be treated as a reason to quit entirely [1]."
+   }
+  ],
+  "why": "Understanding that rigid methods are not mandatory helps reduce pressure when building new habits or managing focus.",
+  "tryit": "Review your current goals and pick one small, manageable action to focus on today without worrying about rigid planning frameworks.",
+  "qa": [
+   [
+    "What percentage of people kept their resolutions until December in the Stockholm University study?",
+    "60% of people surveyed were still upholding that year's resolutions come December [1]."
+   ],
+   [
+    "What was the most popular resolution for 2027?",
+    "Saving money was at the top of the list, with 46% of respondents including it [1]."
+   ],
+   [
+    "Did following the SMART framework correlate with keeping resolutions?",
+    "The study found no statistically significant correlation between people who followed those methods and those who kept at their resolutions [1]."
+   ],
+   [
+    "What percentage of people chose not to make any resolutions?",
+    "36% of people in the survey said they weren't making a resolution that new year at all [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.mentalfloss.com/holidays/most-popular-new-years-resolutions-2027",
+    "status": 200,
+    "title": "The Most Popular New Year's Resolutions For 2027, Ranked",
+    "domain": "mentalfloss.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T23:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/what-a-surprising-stockholm-study-reveals-about.mp3",
+  "image": {
+   "src": "img/what-a-surprising-stockholm-study-reveals-about.jpg",
+   "credit": "Mental Floss",
+   "license": "© Mental Floss, shown with credit",
+   "page": "https://www.mentalfloss.com/holidays/most-popular-new-years-resolutions-2027",
+   "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_94,w_3000,h_1687/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01mb6nha33dkynma16wa.jpg"
+  }
+ },
+ {
+  "id": "how-to-find-the-starting-weight-of-gym-machines",
+  "cat": "health",
+  "tags": [
+   "health",
+   "fitness",
+   "gym",
+   "weights"
+  ],
+  "title": "How to Find the Starting Weight of Gym Machines",
+  "snippet": "Discover how much empty gym machines weigh using dedicated manufacturer data and tracking tools to log your lifts accurately.",
+  "bullets": [
+   "A specialized website collects manufacturer starting weights for hundreds of leg press and Smith machines [1].",
+   "The median weight for an empty Smith machine bar is 25 pounds, while the most common weight is around 15 pounds [1].",
+   "The median leg press sled weighs 103 pounds, with a range spanning from 14 pounds to 198 pounds [1]."
+  ],
+  "report": [
+   {
+    "h": "Smith Machine Weights",
+    "t": "The most common weight for an empty Smith machine bar is around 15 pounds, with a median weight of 25 pounds [1]. There is a lot of variety, and a few machines weigh around 45 pounds [1]."
+   },
+   {
+    "h": "Leg Press and Hack Squats",
+    "t": "The median leg press sled weighs 103 pounds based on a set of 37 machines [1]. Hack squat machines average 88 pounds empty, ranging from 29 pounds to 145 pounds [1]."
+   },
+   {
+    "h": "Tracking and Finding Info",
+    "t": "Finding exact weights can be difficult because out of a database of over 10,000 machines, only 367 had a published starting weight [1]. You can check for a sticker on the machine or look up the exact model online [1]."
+   }
+  ],
+  "why": "Knowing the exact starting weight of gym machines helps you accurately log your workouts and track true progress over time.",
+  "tryit": "Check the sticker on your gym machine today or search online for the exact model manufacturer page to find its empty starting weight.",
+  "qa": [
+   [
+    "How much does an empty Smith machine bar usually weigh?",
+    "The most common weight is around 15 pounds, with a median weight of 25 pounds [1]."
+   ],
+   [
+    "What is the median weight of a leg press sled?",
+    "The median leg press sled weighs 103 pounds [1]."
+   ],
+   [
+    "How many machines had a published starting weight in the database?",
+    "Only 367 machines had a published starting weight out of a database of over 10,000 [1]."
+   ],
+   [
+    "What does a hack squat machine average when empty?",
+    "Hack squat machines average 88 pounds empty [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs",
+    "status": 200,
+    "title": "Where to Find How Much an Empty Gym Machine Weighs",
+    "domain": "lifehacker.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T20:59:49Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/how-to-find-the-starting-weight-of-gym-machines.mp3",
+  "image": {
+   "src": "img/how-to-find-the-starting-weight-of-gym-machines.jpg",
+   "credit": "Lifehacker",
+   "license": "© Lifehacker, shown with credit",
+   "page": "https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs",
+   "from_url": "https://lifehacker.com/imagery/articles/01MB6XKF0DM9N37W5CQPFVTQ2Z/hero-image.fill.size_1200x675.jpg"
+  }
+ },
+ {
+  "id": "child-attachment-security-shapes-how-parental-ac",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "adhd",
+   "relationships",
+   "family",
+   "science"
+  ],
+  "title": "Child attachment security shapes how parental accommodation links to separation anxiety",
+  "snippet": "A new study reveals that when parents adjust routines to soothe an anxious child, the link to separation anxiety is nearly twice as strong when child attachment security is lower. Researchers examined 243 clinically anxious children to explore how parent habits and trust intersect.",
+  "bullets": [
+   "Among 243 clinically anxious children, parents' anxiety adjustments were nearly twice as strongly tied to separation anxiety in children with lower attachment security [1].",
+   "Roughly 4 percent of youngsters experience persistent, excessive, and impairing fear of being away from caregivers or home [1].",
+   "Surveys estimate that 95 percent to 100 percent of parents of children with anxiety disorders engage in at least some family accommodation [1]."
+  ],
+  "report": [
+   {
+    "h": "Attachment and Anxiety",
+    "t": "A recent study published in Child Psychiatry & Human Development examined 243 clinically anxious children to see how family accommodation links to separation anxiety [1]. The researchers found that the connection depends partly on how secure the child feels in their relationship with their parents [1]."
+   },
+   {
+    "h": "The Power of Trust",
+    "t": "When parents adjust daily routines to soothe an anxious child, those steps are nearly twice as strongly tied to separation anxiety when attachment security is lower [1]. Children who trust their parents as a reliable safe haven may be partially buffered from absorbing the message that they are fragile [1]."
+   },
+   {
+    "h": "Clinical Implications",
+    "t": "Parent-focused interventions designed to gently scale back accommodation, such as specific coaching models, might be especially relevant for separation-anxious children with lower attachment security [1]. Approaches combining cognitive behavioral therapy with attachment-based family therapy also merit further testing [1]."
+   }
+  ],
+  "why": "Understanding how relationship security moderates everyday habits offers useful self-awareness for navigating family dynamics and building secure connections.",
+  "tryit": "Reflect on a recent boundary or routine adjustment you made for someone close to you, and consider whether a direct, reassuring conversation might build more trust.",
+  "qa": [
+   [
+    "What is family accommodation?",
+    "It refers to changes in everyday behavior made by parents to prevent or calm a child's anxiety, such as altering routines or offering repeated reassurance [1]."
+   ],
+   [
+    "How many children were studied?",
+    "The researchers analyzed baseline data from 243 children ages 6 to 12 and their mothers [1]."
+   ],
+   [
+    "What did the study authors suggest for treatment?",
+    "They suggested that parent-focused interventions to gently scale back accommodation and therapies strengthening trust deserve closer study [1]."
+   ],
+   [
+    "Was this pattern found for other types of anxiety?",
+    "No, the moderating pattern appeared specific to parent-reported separation anxiety and did not apply significantly to generalized anxiety, social anxiety, panic, or school avoidance [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/child-attachment-security-shapes-the-link-between-parental-accommodation-and-sep/",
+    "status": 200,
+    "title": "Separation anxiety and parental accommodation are more tightly linked when attachment security is lower",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T23:00:16Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/child-attachment-security-shapes-how-parental-ac.mp3",
+  "image": {
+   "src": "img/child-attachment-security-shapes-how-parental-ac.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/child-attachment-security-shapes-the-link-between-parental-accommodation-and-sep/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2023/05/sad-boy-child.jpg"
+  }
+ },
+ {
+  "id": "why-brazil-celebrates-alberto-santos-dumont-as-t",
+  "cat": "whoa",
+  "tags": [
+   "science",
+   "travel",
+   "history"
+  ],
+  "title": "Why Brazil Celebrates Alberto Santos-Dumont As The Real Pioneer Of Flight",
+  "snippet": "While American textbooks credit the Wright brothers, many Brazilians celebrate Alberto Santos-Dumont for making the first publicly witnessed, officially recorded aeroplane flight in Paris. Discover the fascinating aviation history behind two different definitions of a historic flight.",
+  "bullets": [
+   "On December 17, 1903, Orville and Wilbur Wright made early powered flights near Kitty Hawk in North Carolina [1].",
+   "On November 12, 1906, Alberto Santos-Dumont flew his 14-bis biplane 220 metres before official observers in Paris [1].",
+   "Santos-Dumont chose not to patent his later Demoiselle monoplane so that flight could be open to everyone [1]."
+  ],
+  "report": [
+   {
+    "h": "Two Nations, Two Pioneers",
+    "t": "Schoolchildren in the United States and Britain learn that the Wright brothers invented the aeroplane, but in Brazil, Alberto Santos-Dumont holds that title [1]. A 2003 New York Times report found Brazilian textbooks described the Wrights' 1903 test as an alleged flight [1]."
+   },
+   {
+    "h": "Public Proof Versus Privacy",
+    "t": "The Wright brothers guarded their designs closely and stopped flying for nearly three years after late 1905 [1]. In contrast, Santos-Dumont flew in public in Paris in 1906, letting official observers measure his results [1]."
+   },
+   {
+    "h": "Open Source Aviation",
+    "t": "Santos-Dumont chose not to patent his later Demoiselle monoplane because he believed flight should belong to everyone [1]. In 1910, Popular Mechanics printed detailed drawings of his aircraft so readers could build their own [1]."
+   }
+  ],
+  "why": "It is a fascinating historical look at how different countries record scientific breakthroughs, and why public verification matters in invention.",
+  "tryit": "Read the detailed history of early aviation on reputable science platforms to explore how different pioneers shaped modern travel.",
+  "qa": [
+   [
+    "Who were the Wright brothers?",
+    "American inventors who made early powered flights near Kitty Hawk in North Carolina in 1903 [1]."
+   ],
+   [
+    "Who is Alberto Santos-Dumont?",
+    "A Brazilian aviator celebrated in Brazil as a pioneer of flight for his public demonstrations in Paris [1]."
+   ],
+   [
+    "Why did Brazilians doubt the Wright brothers initially?",
+    "The Wrights kept their work private and stopped flying for nearly three years after 1905, leading some contemporaries to doubt them [1]."
+   ],
+   [
+    "What did Santos-Dumont do with his designs?",
+    "He chose not to patent his Demoiselle monoplane so that flight could be open to everyone [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620",
+    "status": 200,
+    "title": "Why some people think a Brazilian made the first powered flight instead of the Wright brothers",
+    "domain": "theconversation.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T10:21:40Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/why-brazil-celebrates-alberto-santos-dumont-as-t.mp3",
+  "image": {
+   "src": "img/why-brazil-celebrates-alberto-santos-dumont-as-t.jpg",
+   "credit": "The Conversation",
+   "license": "© The Conversation, shown with credit",
+   "page": "https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620",
+   "from_url": "https://images.theconversation.com/files/777201/original/file-20261209-62-5exo3d.jpg?ixlib=rb-4.1.1&rect=0%2C143%2C1421%2C710&q=45&auto=format&w=1356&h=668&fit=crop"
+  }
+ },
+ {
+  "id": "this-100mb-linux-operating-system-boots-fast-fro",
+  "cat": "ai",
+  "tags": [
+   "ai",
+   "business",
+   "tech",
+   "tools"
+  ],
+  "title": "This 100MB Linux operating system boots fast from a tiny USB drive",
+  "snippet": "SliTaz is a tiny Linux distribution that comes in at only 100 MB. This full-featured operating system can run very quickly from a USB drive or revive old PCs [1].",
+  "bullets": [
+   "SliTaz is available in a desktop version under 100 MB and a server version at 30 MB [1].",
+   "The ISO includes Firefox ESR, a file manager, image viewer, text editor, and media player [1].",
+   "When installed as a virtual machine or on a spare machine, SliTaz boots in about 3 seconds [1]."
+  ],
+  "report": [
+   {
+    "h": "Tiny And Fast",
+    "t": "SliTaz is a high-performance operating system built on the Linux kernel and open-source software [1]. It is designed to be lightweight without losing desktop functionality [1]."
+   },
+   {
+    "h": "Packed With Apps",
+    "t": "The core desktop version ships with the Cocon desktop, the tazinst installer, and the spk package manager [1]. It also includes essential tools like a terminal, email client, system monitor, and screenshot tool [1]."
+   },
+   {
+    "h": "Run From USB",
+    "t": "You can burn it to a USB flash drive to carry around in case you need to boot Linux on a non-Linux machine [1]. It also allows you to create a live USB key with a persistent home directory [1]."
+   }
+  ],
+  "why": "It gives you a portable, lightning-fast operating system on a pocket-sized USB drive to test systems or run secure tasks anywhere.",
+  "tryit": "Download the SliTaz ISO onto a spare USB drive and test it on an old computer or as a virtual machine.",
+  "qa": [
+   [
+    "How big is the SliTaz desktop version?",
+    "It comes in at under 100 MB [1]."
+   ],
+   [
+    "How fast does SliTaz boot?",
+    "It boots in about 3 seconds when installed as a VM or on a spare machine [1]."
+   ],
+   [
+    "Does it include a web browser?",
+    "Yes, the ISO includes Firefox ESR [1]."
+   ],
+   [
+    "Can you save files between reboots when using a USB drive?",
+    "Yes, you can create a live USB with a persistent home directory using the built-in installer [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+    "status": 200,
+    "title": "This 100MB Linux distro is incredibly lightweight and fast - even on old PCs - ZDNET",
+    "domain": "zdnet.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T19:00:03Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/this-100mb-linux-operating-system-boots-fast-fro.mp3",
+  "image": {
+   "src": "img/this-100mb-linux-operating-system-boots-fast-fro.jpg",
+   "credit": "ZDNET",
+   "license": "© ZDNET, shown with credit",
+   "page": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/slitazhero.jpg"
+  }
+ },
+ {
+  "id": "new-research-explores-how-body-appreciation-link",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "health",
+   "relationships"
+  ],
+  "title": "New research explores how body appreciation links to sexual well-being in couples",
+  "snippet": "A new study reveals that people who appreciate their bodies report fewer distressing sexual difficulties. The research also explores how one partner's body image connects to the other's experiences.",
+  "bullets": [
+   "People who appreciate their own bodies tend to report modestly fewer distressing sexual difficulties [1].",
+   "Researchers surveyed 151 committed couples, or 302 adults, between August 2023 and February 2025 [1].",
+   "Participants were 28 years old on average, and couples had been together for about five years [1]."
+  ],
+  "report": [
+   {
+    "h": "Body and bedroom",
+    "t": "People who appreciate their bodies report fewer distressing sexual difficulties regardless of gender identity or sexual orientation [1]. Body appreciation involves feeling positive about your body and treating it with respect [1]."
+   },
+   {
+    "h": "Partner links",
+    "t": "Researchers found that when someone had higher body appreciation, their partner tended to report fewer difficulties only among heterosexual couples [1]. This link was not statistically significant among lesbian, gay, bisexual, or queer partners [1]."
+   },
+   {
+    "h": "Study limits",
+    "t": "The study design cannot establish cause and effect because all surveys were completed at a single point in time [1]. The links found were small, leaving most differences in sexual difficulties unexplained [1]."
+   }
+  ],
+  "why": "Understanding how self-compassion and body image relate to intimacy offers a constructive lens for your own relationships and mental well-being.",
+  "tryit": "Practise body appreciation by focusing on your body's needs and treating it with respect today, independent of beauty ideals [1].",
+  "qa": [
+   [
+    "What is body appreciation?",
+    "It means feeling positive about your body and treating it with respect, even when it does not match beauty ideals [1]."
+   ],
+   [
+    "How many couples participated in the study?",
+    "The researchers recruited 151 committed couples, or 302 adults [1]."
+   ],
+   [
+    "Did the link between partners appear in all couples?",
+    "That link appeared only among heterosexual partners and was not statistically significant among lesbian, gay, bisexual, or queer partners [1]."
+   ],
+   [
+    "Who led the research?",
+    "The research was led by Eugénie Adlhoch-Mathé, a PhD student in clinical psychology at the Université de Montréal, and Sophie Bergeron [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/new-study-sheds-light-on-how-appreciating-your-body-relates-to-sexual-difficulties-for-both-you-and-your-partner/",
+    "status": 200,
+    "title": "New study sheds light on how appreciating your body relates to sexual difficulties, for both you and your partner",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T21:00:58Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/new-research-explores-how-body-appreciation-link.mp3",
+  "image": {
+   "src": "img/new-research-explores-how-body-appreciation-link.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/new-study-sheds-light-on-how-appreciating-your-body-relates-to-sexual-difficulties-for-both-you-and-your-partner/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/happy-couple-in-bed.jpg"
+  }
+ },
+ {
+  "id": "closed-kent-community-hub-premises-considered-fo",
+  "cat": "money",
+  "tags": [
+   "business",
+   "money",
+   "economics"
+  ],
+  "title": "Closed Kent Community Hub Premises Considered For Potential Sale",
+  "snippet": "Administrators managing a closed community hub in Kent are exploring a potential sale of the premises after financial difficulties forced services to end.",
+  "bullets": [
+   "Administrators are considering a potential sale of the closed Romney Marsh Community Hub premises in Rolfe Lane, New Romney [1].",
+   "Joint administrators Charles Turner and Hina Patel are exploring options to preserve or re-establish as many services as possible [1].",
+   "The hub previously supported the over 50s and its closure due to financial challenges came as a shock to the local community [1]."
+  ],
+  "report": [
+   {
+    "h": "Hub Closure And Sale",
+    "t": "Administrators of the Romney Marsh Community Hub are considering a potential sale of its premises in Rolfe Lane after financial difficulties forced services to end [1]."
+   },
+   {
+    "h": "Exploring Future Options",
+    "t": "Joint administrators Charles Turner and Hina Patel state they are still exploring how to preserve or re-establish as many services as possible for the local community [1]."
+   },
+   {
+    "h": "Community Impact",
+    "t": "The closure affected older residents who relied on the hub for support, activities, and connections, while council authorities work to help residents find alternative support [1]."
+   }
+  ],
+  "why": "Why it matters to you: Understanding how administrators manage distressed community assets and property sales provides useful insight into local commercial property and restructuring opportunities.",
+  "tryit": "Try this today: Research local commercial restructuring notices or speak with insolvency practitioners to understand how distressed property assets are marketed and evaluated.",
+  "qa": [
+   [
+    "Why did the Romney Marsh Community Hub close?",
+    "It closed because of financial difficulties."
+   ],
+   [
+    "Who are the joint administrators?",
+    "Charles Turner and Hina Patel from Opus Restructuring & Insolvency."
+   ],
+   [
+    "Where is the hub located?",
+    "In Rolfe Lane, New Romney."
+   ],
+   [
+    "Who did the hub support?",
+    "It supported the over 50s."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo",
+    "status": 200,
+    "title": "Closed Romney Marsh Community Hub premises could be sold",
+    "domain": "bbc.co.uk"
+   }
+  ],
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T07:04:26Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/closed-kent-community-hub-premises-considered-fo.mp3",
+  "image": {
+   "src": "img/closed-kent-community-hub-premises-considered-fo.jpg",
+   "credit": "BBC News",
+   "license": "© BBC News, shown with credit",
+   "page": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo",
+   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png"
+  }
+ },
+ {
+  "id": "exciting-travel-destinations-and-expedition-idea",
+  "cat": "travel",
+  "tags": [
+   "travel",
+   "galapagos",
+   "italy",
+   "serbia",
+   "us"
+  ],
+  "title": "Exciting Travel Destinations And Expedition Ideas Planned For Upcoming Years",
+  "snippet": "Editors share their dream travel plans, from sailing the Galápagos Islands to exploring the upcoming World Expo in Belgrade.",
+  "bullets": [
+   "Lindblad-National Geographic are celebrating 60 years of taking travelers on non-scientific expeditions through the Galápagos [1].",
+   "The next World Expo is happening in Belgrade next summer, themed around play, sports, and music [1].",
+   "Vermejo occupies about 920 square miles of pure wilderness on the border of Colorado and New Mexico [1]."
+  ],
+  "report": [
+   {
+    "h": "Galápagos Adventures",
+    "t": "Travel editors highlight dream itineraries, such as flying into Quito and boarding expedition yachts in the Galápagos [1]. Lindblad-National Geographic mark 60 years of running non-scientific trips in the region [1]."
+   },
+   {
+    "h": "Global Expos and Hikes",
+    "t": "The next World Expo is scheduled for next summer in Belgrade, themed around sports and music [1]. Other editors highlight spring hikes in Umbria or trips to Sedona [1]."
+   },
+   {
+    "h": "American Wilderness",
+    "t": "Vermejo on the border of Colorado and New Mexico occupies about 920 square miles of pure wilderness [1]. Founded by late philanthropist Ted Turner, it serves as an extraordinary hospitality as preservation model [1]."
+   }
+  ],
+  "why": "Planning an inspiring trip or looking at new destinations can spark fresh creativity and give you a great goal to anticipate.",
+  "tryit": "Pick one new destination you would love to visit and draft a simple three-day itinerary outline today.",
+  "qa": [
+   [
+    "Where is the next World Expo taking place?",
+    "It is happening in Belgrade next summer [1]."
+   ],
+   [
+    "How long has Lindblad-National Geographic run Galápagos expeditions?",
+    "They are celebrating 60 years of taking travelers on non-scientific expeditions through the Galápagos [1]."
+   ],
+   [
+    "How large is Vermejo?",
+    "It occupies about 920 square miles of pure wilderness [1]."
+   ],
+   [
+    "What region is known as Italy's green heart?",
+    "Umbria is known as Italy's green heart [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.cntraveler.com/story/the-destinations-were-most-excited-to-visit-in-2027",
+    "status": 200,
+    "title": "The Destinations We’re Most Excited to Visit in 2027",
+    "domain": "cntraveler.com"
+   }
+  ],
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T12:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/exciting-travel-destinations-and-expedition-idea.mp3",
+  "image": {
+   "src": "img/exciting-travel-destinations-and-expedition-idea.jpg",
+   "credit": "Condé Nast Traveler",
+   "license": "© Condé Nast Traveler, shown with credit",
+   "page": "https://www.cntraveler.com/story/the-destinations-were-most-excited-to-visit-in-2027",
+   "from_url": "https://media.cntraveler.com/photos/6b21833768d5c1d9e7dd92e8/16:9/w_1280,c_limit/518593716"
+  }
+ },
+ {
+  "id": "new-study-reveals-how-fast-glaciers-are-shrinkin",
+  "cat": "news",
+  "tags": [
+   "science",
+   "nature",
+   "climate"
+  ],
+  "title": "New study reveals how fast glaciers are shrinking across the United States",
+  "snippet": "Researchers share a comprehensive look at how glaciers are fading across the contiguous U.S., with nearly 400 disappearing since the mid-20th century.",
+  "bullets": [
+   "This past summer St. Mary’s Glacier in Colorado fully melted for the first time in recorded history [1].",
+   "Nearly 400 glaciers across the mountainous West have disappeared since the mid-20th century [1].",
+   "Global temperatures are averaging some 2.6 degrees Fahrenheit higher than preindustrial averages [1]."
+  ],
+  "report": [
+   {
+    "h": "Glaciers vanishing fast",
+    "t": "A recent study offers a comprehensive look at how glaciers are faring across the contiguous United States [1]. Researchers compared historic maps with previous inventories to reveal that more than one quarter of the total have disappeared [1]."
+   },
+   {
+    "h": "Remaining ice shrinks",
+    "t": "The lower 48 states now have 1,331 remaining glaciers that cover less than two thirds of their former area [1]. Many of these depend on periodic avalanches and shaded mountain depressions to block the sun [1]."
+   },
+   {
+    "h": "Global temperature rise",
+    "t": "Glacial ice is in retreat virtually everywhere due to global temperatures averaging some 2.6 degrees Fahrenheit higher than preindustrial averages [1]. Experts describe glaciers as a crucial late-summer insurance policy for water supply [1]."
+   }
+  ],
+  "why": "This matters as an astonishing scientific update on how landscapes are shifting during our lifetimes.",
+  "tryit": "Read the full research paper in the Proceedings of the National Academy of Sciences USA to explore the data methods used by the team.",
+  "qa": [
+   [
+    "What glacier fully melted this past summer?",
+    "St. Mary's Glacier in Colorado fully melted for the first time in recorded history [1]."
+   ],
+   [
+    "How many glaciers have disappeared since the mid-20th century?",
+    "Nearly 400 glaciers across the mountainous West have disappeared [1]."
+   ],
+   [
+    "How much higher are global temperatures compared to preindustrial averages?",
+    "They are averaging some 2.6 degrees Fahrenheit higher [1]."
+   ],
+   [
+    "Who led the recent study on U.S. glaciers?",
+    "Andrew G. Fountain, a glaciologist at Portland State University in Oregon, is the lead author [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+    "status": 200,
+    "title": "See how U.S. glaciers are shrinking",
+    "domain": "scientificamerican.com"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T12:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/new-study-reveals-how-fast-glaciers-are-shrinkin.mp3",
+  "image": {
+   "src": "img/new-study-reveals-how-fast-glaciers-are-shrinkin.jpg",
+   "credit": "Scientific American",
+   "license": "© Scientific American, shown with credit",
+   "page": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+   "from_url": "https://static.scientificamerican.com/dam/asset/c4646f46-e837-4e9d-a0a9-a6657a3a139f/saw0227-Advances-shutterstock_2262576997.jpg?m=1798039567.587&w=1200"
+  }
+ },
+ {
+  "id": "mattress-topper-or-new-mattress-how-to-choose-wi",
+  "cat": "health",
+  "tags": [
+   "health",
+   "sleep",
+   "money",
+   "business"
+  ],
+  "title": "Mattress Topper Or New Mattress: How To Choose Wisely",
+  "snippet": "Find out when a mattress topper can save you money and when it is simply time to buy a brand new mattress.",
+  "bullets": [
+   "If your mattress is sagging, a topper will just sink into the dip and you are better off getting a new mattress [1].",
+   "The thinnest Best Buy topper found in lab tests was 5cm thick, and the cheapest was around £100 [1].",
+   "Springs and foam degrade over time, and any mattress over 10 years old should definitely be replaced [1]."
+  ],
+  "report": [
+   {
+    "h": "Topper or New Mattress",
+    "t": "A decent mattress topper can breathe new life into your bed, but it is not a magic bullet for every issue [1]. If your mattress is sagging, a topper will just sink into the dip and a new mattress is required [1]."
+   },
+   {
+    "h": "Temperature and Comfort",
+    "t": "You do not need a whole new mattress solely if you dislike the temperature, as a topper makes for an easy fix [1]. Down or microfibre toppers can feel cooler, while foam or wool toppers help retain warmth for cold sleepers [1]."
+   },
+   {
+    "h": "Lifespan and Cost",
+    "t": "The most expensive double mattress toppers can cost £250 to £350, which is comparable to some cheaper-than-average Best Buy mattresses [1]. By the eight-year mark, you should start thinking about buying a new mattress rather than buying a pricey topper [1]."
+   }
+  ],
+  "why": "Getting proper rest is essential for maintaining focus and energy levels, and knowing when to upgrade your sleep setup can save you money.",
+  "tryit": "Check the age of your mattress and inspect it for sagging before deciding whether to spend around £100 on a quality topper or invest in a replacement.",
+  "qa": [
+   [
+    "Should I buy a topper if my mattress is sagging?",
+    "No, if your mattress is sagging, a topper will just sink into the dip and you are better off getting a new mattress [1]."
+   ],
+   [
+    "How much does a cheap Best Buy topper cost?",
+    "The cheapest Best Buy topper found in testing was around £100 [1]."
+   ],
+   [
+    "When should a mattress definitely be replaced?",
+    "Any mattress over 10 years old should definitely be replaced, and you should start thinking about a replacement by the eight-year mark [1]."
+   ],
+   [
+    "Can mattress toppers help with temperature issues?",
+    "Yes, a topper makes for an easy fix if you do not like the temperature, with down or latex offering cooling and foam or wool providing warmth [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.which.co.uk/news/article/mattress-topper-vs-new-mattress-which-should-you-buy-aDccl0n7IWGp",
+    "status": 200,
+    "title": "Mattress topper vs new mattress: which should you buy? - Which?",
+    "domain": "which.co.uk"
+   }
+  ],
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T08:30:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/mattress-topper-or-new-mattress-how-to-choose-wi.mp3",
+  "image": {
+   "src": "img/mattress-topper-or-new-mattress-how-to-choose-wi.jpg",
+   "credit": "Which?",
+   "license": "© Which?, shown with credit",
+   "page": "https://www.which.co.uk/news/article/mattress-topper-vs-new-mattress-which-should-you-buy-aDccl0n7IWGp",
+   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/1e12c29c44da-should-you-get-a-new-mattresslead.jpg"
+  }
+ },
+ {
+  "id": "seven-essential-oura-ring-settings-to-enable-on",
+  "cat": "health",
+  "tags": [
+   "health",
+   "sleep",
+   "fitness",
+   "longevity",
+   "ai"
+  ],
+  "title": "Seven essential Oura Ring settings to enable on day one",
+  "snippet": "Discover seven clever Oura Ring features, from illness-spotting Symptom Radar to AI meal logging and jet lag guidance, to optimize your health data.",
+  "bullets": [
+   "Symptom Radar monitors your daily vitals like resting heart rate and body temperature to spot early signs of illness or strain [1].",
+   "You can enable blood oxygen sensing to check nighttime breathing patterns, or disable it to save extra battery life [1].",
+   "Logging meals with a simple photo lets Oura's AI advisor assess ingredients and provide nutritional density feedback [1]."
+  ],
+  "report": [
+   {
+    "h": "Track Vitals and Strain",
+    "t": "Symptom Radar monitors daily vitals like resting heart rate, heart rate variability, body temperature, and respiratory rate to spot illness [1]. If deviations occur, the app encourages you to turn on Rest Mode to help your body recover [1]."
+   },
+   {
+    "h": "Log Events and Meals",
+    "t": "You can create custom tags in the app to track how events like coffee, headaches, or vaccines impact your heart rate [1]. Taking a photo of your meal allows an AI advisor to quickly assess ingredients and nutritional density [1]."
+   },
+   {
+    "h": "Optimize Battery and Travel",
+    "t": "Turning on Airplane Mode saves your ring's battery life when you are not wearing it or are keeping it by your bedside [1]. Frequent flyers can use the jet lag feature to receive guidance on caffeine, light, and bedtimes across time zones [1]."
+   }
+  ],
+  "why": "This matters if you use wearable tech to monitor your daily recovery, sleep patterns, and the impact of habits on your focus and energy.",
+  "tryit": "Open your Oura app today, click the plus sign at the bottom right, and select Add a tag to start logging your first daily event or meal.",
+  "qa": [
+   [
+    "What does Symptom Radar monitor?",
+    "It monitors daily vitals including resting heart rate, heart rate variability, body temperature, and respiratory rate [1]."
+   ],
+   [
+    "How do you log a meal in the app?",
+    "You can log a meal by simply taking a photo of it and letting Oura's AI advisor assess the ingredients [1]."
+   ],
+   [
+    "How does the jet lag feature help travelers?",
+    "It provides guidance on caffeine consumption, light exposure, and bedtime after you input your travel details [1]."
+   ],
+   [
+    "How do you start tagging events?",
+    "Click the plus sign at the bottom right of your Oura app and select Add a tag [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+    "status": 200,
+    "title": "Got a new Oura Ring? 7 exceptional features I'd start using - from day one - ZDNET",
+    "domain": "zdnet.com"
+   }
+  ],
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T15:00:13Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/seven-essential-oura-ring-settings-to-enable-on.mp3",
+  "image": {
+   "src": "img/seven-essential-oura-ring-settings-to-enable-on.jpg",
+   "credit": "ZDNET",
+   "license": "© ZDNET, shown with credit",
+   "page": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+   "from_url": "https://www.zdnet.com/wp-content/uploads/sites/3/5f043965-d4e3-40e0-9e3c-0596ff218af0.jpg"
+  }
+ },
+ {
+  "id": "what-a-firstclass-seat-debacle-teaches-business",
+  "cat": "money",
+  "tags": [
+   "business",
+   "negotiation",
+   "psychology",
+   "money"
+  ],
+  "title": "What A FirstClass Seat Debacle Teaches Business Owners About Leadership",
+  "snippet": "A viral travel story about a husband taking a firstclass upgrade while his family sat in coach reveals vital lessons for business owners on how to treat customers and employees.",
+  "bullets": [
+   "An airline awarded a frequent traveler a first-class upgrade while his wife and two kids remained in coach [1].",
+   "Every human wants to feel special, appreciated, respected, admired, and valued [1].",
+   "Running a successful business requires sacrifice and always putting others before you [1]."
+  ],
+  "report": [
+   {
+    "h": "The First-Class Debate",
+    "t": "A traveler posted a photo of himself enjoying a cocktail in first class after getting an upgrade, leaving his wife and children in coach [1]. The move sparked online debate about fairness, partnership, and chivalry within relationships [1]."
+   },
+   {
+    "h": "Customer Focus",
+    "t": "Customers do not care about internal business problems, staffing issues, or delayed materials [1]. Every customer needs to feel like your only customer and wants to know you prioritize their needs [1]."
+   },
+   {
+    "h": "Employee Value",
+    "t": "Business owners often expect complete loyalty while ignoring employee stress and personal lives [1]. Successful leadership requires showing genuine appreciation through small bonuses, time off, or extra perks [1]."
+   }
+  ],
+  "why": "This matters when you are negotiating, buying a small business, or managing relationships, because how you make clients and staff feel directly dictates your success.",
+  "tryit": "Ask one key client or employee today what specific thing you can do to make their work or experience easier this week.",
+  "qa": [
+   [
+    "What did the traveler do on the flight?",
+    "He sat in a first-class seat enjoying a cocktail while his wife and two kids remained in coach [1]."
+   ],
+   [
+    "How do customers react to internal business problems?",
+    "They do not care about your problems or staffing issues and will quickly move on to alternatives [1]."
+   ],
+   [
+    "What does running a successful business require according to the text?",
+    "It requires sacrifice and always putting others before you [1]."
+   ],
+   [
+    "How should business owners treat employees?",
+    "Employees should feel like you care about them as people by showing appreciation through small bonuses, products, or time off [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.entrepreneur.com/leadership/would-you-give-up-your-first-class-seat-your-answer-says-a-lot-about-how-you-lead",
+    "status": 200,
+    "title": "Would You Give Up Your First-Class Seat? Your Answer Says a Lot About How You Lead.",
+    "domain": "entrepreneur.com"
+   }
+  ],
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T22:00:00Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/what-a-firstclass-seat-debacle-teaches-business.mp3",
+  "image": {
+   "src": "img/what-a-firstclass-seat-debacle-teaches-business.jpg",
+   "credit": "Entrepreneur",
+   "license": "© Entrepreneur, shown with credit",
+   "page": "https://www.entrepreneur.com/leadership/would-you-give-up-your-first-class-seat-your-answer-says-a-lot-about-how-you-lead",
+   "from_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/first-class-leadership-1226_g1210667135.jpg"
+  }
+ },
+ {
+  "id": "positive-emotions-can-quietly-help-shape-your-pe",
+  "cat": "mind",
+  "tags": [
+   "psychology",
+   "mind",
+   "self-compassion",
+   "focus"
+  ],
+  "title": "Positive Emotions Can Quietly Help Shape Your Personality Over Time",
+  "snippet": "A new study reveals that experiencing more positive emotions than usual can lead to modest increases in openness and extraversion, and lower neuroticism. These positive states help build lasting psychological resources.",
+  "bullets": [
+   "Researchers analyzed data from a long-term study of American adults involving thousands of participants [1].",
+   "People who experienced more positive emotions than typical showed modest increases in openness and extraversion later [1].",
+   "Greater openness to new experiences also predicted fewer negative emotions roughly nine years later [1]."
+  ],
+  "report": [
+   {
+    "h": "The Power of Positivity",
+    "t": "A study examined whether changes in emotional experiences could predict shifts in personality over time [1]. The researcher analysed data from a long-term study of American adults initially involving 7,108 participants [1]."
+   },
+   {
+    "h": "Shifting Traits",
+    "t": "When people felt more positive emotions than usual, they showed modest increases in openness and extraversion, alongside decreases in neuroticism [1]. These positive emotions help build lasting psychological resources [1]."
+   },
+   {
+    "h": "Lasting Connections",
+    "t": "Being more open to new experiences also predicted fewer negative emotions roughly nine years later [1]. However, the study was observational and relied on self-reports spaced about nine years apart [1]."
+   }
+  ],
+  "why": "Understanding how positive emotions reinforce personal growth helps support self-compassion and mental focus without pressure.",
+  "tryit": "Reflect on one small positive experience today and note down how it made you feel to build psychological resilience.",
+  "qa": [
+   [
+    "What did the study investigate?",
+    "The researcher examined whether emotional experiences might predict changes in personality over time [1]."
+   ],
+   [
+    "How many participants were in the study initially?",
+    "The study initially involved 7,108 participants [1]."
+   ],
+   [
+    "Which traits increased with positive emotions?",
+    "Participants showed modest increases in openness to experience and extraversion [1]."
+   ],
+   [
+    "What was a study limitation?",
+    "The study was observational and relied on self-reports spaced about nine years apart [1]."
+   ]
+  ],
+  "sources": [
+   {
+    "url": "https://www.psypost.org/positive-emotions-and-personality-traits-appear-to-reinforce-one-another-over-time/",
+    "status": 200,
+    "title": "Positive emotions and personality traits appear to reinforce one another over time",
+    "domain": "psypost.org"
+   }
+  ],
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T15:00:28Z",
+  "addedAt": "2027-01-01T10:42:51Z",
+  "audio": "audio/positive-emotions-can-quietly-help-shape-your-pe.mp3",
+  "image": {
+   "src": "img/positive-emotions-can-quietly-help-shape-your-pe.jpg",
+   "credit": "PsyPost",
+   "license": "© PsyPost, shown with credit",
+   "page": "https://www.psypost.org/positive-emotions-and-personality-traits-appear-to-reinforce-one-another-over-time/",
+   "from_url": "https://www.psypost.org/wp-content/uploads/2026/12/happy-woman.jpg"
+  }
+ },
+ {
   "id": "why-family-weight-teasing-leaves-a-mark-15-years",
   "cat": "mind",
   "tags": [
@@ -1257,77 +2865,6 @@
    "license": "© Which?, shown with credit",
    "page": "https://www.which.co.uk/news/article/how-to-make-the-perfect-cup-of-tea-avtrc6a8HgqO",
    "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/df6c75c75373-tea-and-biscuits.jpg"
-  }
- },
- {
-  "id": "discover-exceptional-romantic-getaways-across-un",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "hotels",
-   "weekend",
-   "getaways",
-   "usa"
-  ],
-  "title": "Discover Exceptional Romantic Getaways Across Unique Landscapes in the United States",
-  "snippet": "Explore handpicked romantic retreats across the United States, from historic mining towns in Colorado to quiet coastal lodges in California. Unwind in nature, enjoy local dining, and plan memorable weekend escapes.",
-  "bullets": [
-   "A resurrected 19th-century mining town in Colorado features historic hot springs and backcountry cabins [1].",
-   "A boutique inn in Sonoma wine country offers complimentary tastings and farm-to-table dining [1].",
-   "A remote resort in Lanai provides secluded luxury overlooking Hulopoe Bay [1]."
-  ],
-  "report": [
-   {
-    "h": "Colorado Mountain Escapes",
-    "t": "Stay in a 14-room Relais and Châteaux property located in a resurrected mining town in the San Juan Mountains [1]. Guests can enjoy mineral-rich hot springs, horse riding, and multicourse dinners featuring regional ingredients [1]."
-   },
-   {
-    "h": "California Coastal Retreats",
-    "t": "Experience minimalist architecture and rugged coastline views at The Sea Ranch Lodge in Sonoma County [1]. The property offers cozy fireplaces and coastal bluff trails for spotting harbor seals [1]."
-   },
-   {
-    "h": "Vermont Farmhouse Living",
-    "t": "Relax in an 18th-century farmhouse estate in Barnard, Vermont, featuring individual cottages and treehouses [1]. Enjoy daily farm-to-table menus and all-inclusive dining options in a peaceful woodland setting [1]."
-   }
-  ],
-  "why": "This guide offers practical inspiration for planning high-quality travel breaks that help you disconnect from daily pressures and recharge your focus.",
-  "tryit": "Pick one destination from the list that matches your preferred landscape, check flight times, and use Google Maps to sketch out a tentative weekend itinerary.",
-  "qa": [
-   [
-    "Where is the Colorado mining town getaway located?",
-    "It is located deep in Colorado's San Juan Mountains [1]."
-   ],
-   [
-    "How far is Charleston Place from the airport?",
-    "It is about 20 minutes from Charleston International Airport [1]."
-   ],
-   [
-    "What amenities are included at the Vermont farmhouse estate?",
-    "It includes leisurely farm-to-table feasts and free-flowing wine and Champagne [1]."
-   ],
-   [
-    "What can guests do at The Sea Ranch Lodge in California?",
-    "Guests can follow coastal bluff trails and enjoy journaling or sketching by the window [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.cntraveler.com/galleries/2016-02-05/the-most-romantic-weekend-getaways-us",
-    "status": 200,
-    "title": "The Most Romantic Weekend Getaways in the US",
-    "domain": "cntraveler.com"
-   }
-  ],
-  "date": "2016-02-05",
-  "publishedAt": "2016-02-05T23:51:25Z",
-  "addedAt": "2026-12-31T10:36:11Z",
-  "audio": "audio/discover-exceptional-romantic-getaways-across-un.mp3",
-  "image": {
-   "src": "img/discover-exceptional-romantic-getaways-across-un.jpg",
-   "credit": "Condé Nast Traveler",
-   "license": "© Condé Nast Traveler, shown with credit",
-   "page": "https://www.cntraveler.com/galleries/2016-02-05/the-most-romantic-weekend-getaways-us",
-   "from_url": "https://media.cntraveler.com/photos/65b2debc1f1efc4bfdd05d3e/16:9/w_1280,c_limit/The%20Inn%20at%20Little%20Washington_resize__CCH%20-%20Master%20Bedroom%20copy.jpg"
   }
  },
  {
@@ -8260,76 +9797,6 @@
   }
  },
  {
-  "id": "a-mobile-museum-brings-biodiversity-wonders-to-i",
-  "cat": "news",
-  "tags": [
-   "science",
-   "nature",
-   "animals",
-   "travel"
-  ],
-  "title": "A Mobile Museum Brings Biodiversity Wonders To Isolated Villages",
-  "snippet": "A specially outfitted trailer travels across rural communities in the West Bank to display local plants, insects, and animals to children and villagers. Founded by Mazin Qumsiyeh, the project aims to inspire environmental education and local conservation action [1].",
-  "bullets": [
-   "A white Nissan pickup truck hauls a travel trailer packed with scientific specimens like preserved reptiles, beetles, and dried flowers across the West Bank [1].",
-   "Before pausing operations due to increasing checkpoints and safety risks, the mobile museum had visited 114 rural communities [1].",
-   "Museum staff tailor their exhibits to local regions, such as teaching visitors about migrating white storks in the Jordan Valley [1]."
-  ],
-  "report": [
-   {
-    "h": "Mobile Natural History",
-    "t": "The Palestine Museum of Natural History operates a traveling caravan to reach remote and vulnerable communities that cannot visit the permanent museum in Bethlehem [1]. Staff unpack boxes of scientific collections, showing children taxidermied animals and preserved specimens to spark curiosity about local wildlife [1]."
-   },
-   {
-    "h": "Challenging Colonial Models",
-    "t": "Founder Mazin Qumsiyeh designed the program to reverse traditional museum practices by bringing artifacts directly to oppressed populations rather than taking them away [1]. The initiative acts as an incubator for grassroots environmental work, inspiring students to start recycling programs and native plant gardens [1]."
-   },
-   {
-    "h": "Resilience Amid Obstacles",
-    "t": "Navigating the region requires hours of slow driving through military checkpoints and security gates that have multiplied significantly over recent years [1]. Although field operations are temporarily paused due to safety concerns, the permanent museum and its gardens in Bethlehem continue to operate [1]."
-   }
-  ],
-  "why": "This story highlights how creative community outreach can bring education and wonder directly to people facing severe travel and physical restrictions [1].",
-  "tryit": "Explore local biodiversity or support grassroots conservation education initiatives in your local area by visiting a community nature center or museum today [1].",
-  "qa": [
-   [
-    "Who founded the Palestine Museum of Natural History?",
-    "Mazin Qumsiyeh founded the museum at Bethlehem University in 2013 [1]."
-   ],
-   [
-    "What kind of items are inside the mobile museum trailer?",
-    "The cabinets contain glass jars with preserved reptiles, butterflies, mollusk shells, dried flowers, and taxidermied animals like a bat [1]."
-   ],
-   [
-    "How many rural communities had the mobile museum visited prior to the Jordan Valley trip?",
-    "It had visited 114 rural communities across the West Bank [1]."
-   ],
-   [
-    "Why were field operations paused?",
-    "Operations were paused due to intensified land seizures, attacks on vehicles, and rising violence at security checkpoints [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-    "status": 200,
-    "title": "The Traveling Museum of Palestinian Nature",
-    "domain": "reasonstobecheerful.world"
-   }
-  ],
-  "date": "2026-12-18",
-  "publishedAt": "2026-12-18T08:00:27Z",
-  "addedAt": "2026-12-24T10:36:11Z",
-  "audio": "audio/a-mobile-museum-brings-biodiversity-wonders-to-i.mp3",
-  "image": {
-   "src": "img/a-mobile-museum-brings-biodiversity-wonders-to-i.jpg",
-   "credit": "Reasons to be Cheerful",
-   "license": "© Reasons to be Cheerful, shown with credit",
-   "page": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-   "from_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg"
-  }
- },
- {
   "id": "could-starting-statins-before-age-forty-protect",
   "cat": "health",
   "tags": [
@@ -9094,78 +10561,6 @@
    "license": "© ScienceAlert, shown with credit",
    "page": "https://www.sciencealert.com/bizarre-snail-with-a-mohawk-discovered-in-99-million-year-old-amber",
    "from_url": "https://www.sciencealert.com/images/2026/12/SnailWithMohawkPreservedInAmber-1200x675.png"
-  }
- },
- {
-  "id": "mistral-releases-two-new-ai-models-designed-for",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "agents",
-   "business",
-   "money",
-   "economics",
-   "tech"
-  ],
-  "title": "Mistral releases two new AI models designed for fast agentic work",
-  "snippet": "French startup Mistral has launched two open-weight models, Mistral Nano and Mistral Flash 5. They offer high intelligence and speed for fraction of the cost, targeting agentic tasks and business applications.",
-  "bullets": [
-   "Mistral released two new open-weight models called Mistral Nano and Mistral Flash 5 [1].",
-   "Mistral Nano is a tenth of the size of standard frontier models and runs on a single Nvidia H100 GPU [1].",
-   "Mistral recently announced 229 million euros in debt financing to expand its data centers in France [1]."
-  ],
-  "report": [
-   {
-    "h": "New models launched",
-    "t": "French startup Mistral released Mistral Nano and Mistral Flash 5 on Thursday [1]. VP of Science Pierre Stock states these models significantly advance the frontier of open-weight models [1]."
-   },
-   {
-    "h": "Speed and efficiency",
-    "t": "Mistral Nano is a tenth of the size of standard frontier models and outperforms larger options with six times fewer parameters [1]. Flash 5 is best suited for finance, agentic engineering, and cyber defense [1]."
-   },
-   {
-    "h": "Hardware and growth",
-    "t": "Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics [1]. The company recently announced 229 million euros in debt financing to expand data centers in France [1]."
-   }
-  ],
-  "why": "This matters if you want to run cheap, fast AI agents for business tasks without high cloud overhead.",
-  "tryit": "Review how your current projects use AI tokens and check if smaller open-weight models like Nano could handle your high-frequency document analysis faster.",
-  "qa": [
-   [
-    "What are the names of Mistral's new models?",
-    "Mistral Nano and Mistral Flash 5 [1]."
-   ],
-   [
-    "What hardware does Mistral Nano require?",
-    "It can run on a single Nvidia H100 GPU [1]."
-   ],
-   [
-    "What is Mistral Flash 5 best suited for?",
-    "It is best for finance, agentic engineering, and cyber defense [1]."
-   ],
-   [
-    "How much debt financing did Mistral announce?",
-    "Mistral announced 229 million euros in debt financing [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "status": 200,
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T18:29:37Z",
-  "addedAt": "2026-12-21T10:42:48Z",
-  "audio": "audio/mistral-releases-two-new-ai-models-designed-for.mp3",
-  "image": {
-   "src": "img/mistral-releases-two-new-ai-models-designed-for.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
   }
  },
  {
@@ -9934,75 +11329,6 @@
   }
  },
  {
-  "id": "block-google-ai-overviews-easily-with-new-eff-ex",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "tools",
-   "business"
-  ],
-  "title": "Block Google AI Overviews Easily With New EFF Extension",
-  "snippet": "The Electronic Frontier Foundation has released a new free browser extension called Just the Links that blocks AI Overviews on Google and Bing. It works on four major desktop browsers as well as mobile options.",
-  "bullets": [
-   "The Electronic Frontier Foundation launched a new browser extension named Just the Links to block AI summaries [1].",
-   "Google's AI summaries were reported to be accurate roughly nine times out of 10 earlier this year [1].",
-   "The free extension works on four major desktop browsers as well as Firefox for Android and Safari for iOS [1]."
-  ],
-  "report": [
-   {
-    "h": "New Extension Blocks Summaries",
-    "t": "The Electronic Frontier Foundation launched Just the Links to stop AI summaries from taking over your searches on Google and Bing [1]. The tool works by adding a specific text string to your search links to disable the AI features [1]."
-   },
-   {
-    "h": "Why People Use It",
-    "t": "Many users miss classic search results or worry about occasional inaccuracies in automated summaries [1]. The tool acts as a simple opt-out button that search engines do not currently provide by default [1]."
-   },
-   {
-    "h": "Free And Broad Support",
-    "t": "The extension is free and available on Chrome, Edge, Firefox, and Safari [1]. It also supports Firefox for Android and Safari for iOS without collecting or sharing any user data [1]."
-   }
-  ],
-  "why": "When you are researching online for business or market data, clean and unfiltered search results help you find accurate primary sources faster without automated text getting in the way.",
-  "tryit": "Install the free Just the Links extension on your desktop browser to remove AI Overviews from your daily searches.",
-  "qa": [
-   [
-    "What is the name of the browser extension?",
-    "It is called Just the Links and was created by the Electronic Frontier Foundation [1]."
-   ],
-   [
-    "Which search engines does it support?",
-    "The extension blocks AI Overviews on both Google and Bing [1]."
-   ],
-   [
-    "Does the extension collect user data?",
-    "No, the EFF states that it does not collect or share any data from users [1]."
-   ],
-   [
-    "Which browsers are supported?",
-    "It works on Chrome, Edge, Firefox, and Safari on desktop, plus Firefox for Android and Safari for iOS [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews",
-    "status": 200,
-    "title": "This Browser Extension Blocks Google's AI Overviews for Good",
-    "domain": "lifehacker.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T20:30:00Z",
-  "addedAt": "2026-12-20T10:45:19Z",
-  "audio": "audio/block-google-ai-overviews-easily-with-new-eff-ex.mp3",
-  "image": {
-   "src": "img/block-google-ai-overviews-easily-with-new-eff-ex.jpg",
-   "credit": "Lifehacker",
-   "license": "© Lifehacker, shown with credit",
-   "page": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews",
-   "from_url": "https://lifehacker.com/imagery/articles/01MA2R7G0G5WF77TPSPFWQ3WXW/hero-image.fill.size_1200x675.jpg"
-  }
- },
- {
   "id": "why-dating-app-photos-of-fish-or-flags-reveal-po",
   "cat": "mind",
   "tags": [
@@ -10283,77 +11609,6 @@
   }
  },
  {
-  "id": "discover-top-festive-adventures-and-smart-hostin",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "vancouver",
-   "holidays",
-   "food",
-   "adventure"
-  ],
-  "title": "Discover Top Festive Adventures and Smart Hosting Tips in Vancouver",
-  "snippet": "Explore bright winter walks, historic city tours, and clever hosting ideas for a holiday trip to Vancouver. Surprise your friends with unique outings and ready-to-serve culinary treats.",
-  "bullets": [
-   "The Capilano Suspension Bridge spans 450 feet and hangs 230 feet above the rushing water [1].",
-   "The Winter Solstice Lantern Festival features a Labyrinth of Light made from more than 400 beeswax candles [1].",
-   "Gingerbread Lane at the Hyatt Regency Vancouver runs from December 3 through 28 [1]."
-  ],
-  "report": [
-   {
-    "h": "Scenic Vancouver Highlights",
-    "t": "Experience Canyon Lights at the Capilano Suspension Bridge, where thousands of lights illuminate the surrounding coastal rainforest and suspension bridge [1]. Grouse Mountain also transforms for the Peak of Christmas celebration with an outdoor skating pond and illuminated woodland trail [1]."
-   },
-   {
-    "h": "Culture and History Tours",
-    "t": "Forbidden Vancouver offers a Holiday History and Hot Chocolate Tour that guides visitors through downtown historic architecture and holiday light displays [1]. On December 21, the Winter Solstice Lantern Festival lights up the darkest day of the year with community lanterns and music [1]."
-   },
-   {
-    "h": "Thoughtful Hosting Ideas",
-    "t": "Bring a pre-brined turkey or an assembled grazing board featuring various cheeses and nibbles to help out your holiday hosts [1]. Products like Beef Wellie Bites also make it easy to share a taste of a classic showstopper without spending hours cooking [1]."
-   }
-  ],
-  "why": "It gives you practical travel inspiration and clever hosting hacks to make any holiday gathering smooth and memorable.",
-  "tryit": "Plan a visit to a local winter light trail or prepare a simple pre-arranged grazing board for your next gathering.",
-  "qa": [
-   [
-    "How high is the Capilano Suspension Bridge?",
-    "It hangs some 230 feet above the rushing water [1]."
-   ],
-   [
-    "When does the Winter Solstice Lantern Festival take place?",
-    "It takes place every December 21 [1]."
-   ],
-   [
-    "What charity does Gingerbread Lane support?",
-    "It supports Make-A-Wish Canada [1]."
-   ],
-   [
-    "When does the Gingerbread Lane exhibition run?",
-    "It runs from December 3 through 28 [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
-    "status": 200,
-    "title": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
-    "domain": "atlasobscura.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T15:43:00Z",
-  "addedAt": "2026-12-20T10:45:19Z",
-  "audio": "audio/discover-top-festive-adventures-and-smart-hostin.mp3",
-  "image": {
-   "src": "img/discover-top-festive-adventures-and-smart-hostin.jpg",
-   "credit": "Atlas Obscura",
-   "license": "© Atlas Obscura, shown with credit",
-   "page": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
-   "from_url": "https://img.atlasobscura.com/LxHPq4rzFyeBW8CW_O04e95JtxcRgzPZLSxCaImNkQA/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9iN2ZiMzhlZS1h/M2ExLTQwMWMtOTQ0/OC0zOTk5MDlkYWFh/NzM1MzQ5ZjM2NjAw/NmQ2YmI3YjlfNTUw/MzIwMjUxNDdfM2Ji/MTc5ZmQxMV9vLmpw/Zw.jpg"
-  }
- },
- {
   "id": "claire-sweeney-shares-hilarious-showbiz-tales-an",
   "cat": "news",
   "tags": [
@@ -10564,76 +11819,6 @@
   }
  },
  {
-  "id": "short-spells-of-high-fat-eating-can-prime-the-im",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "longevity",
-   "skin"
-  ],
-  "title": "Short spells of high-fat eating can prime the immune system for weeks",
-  "snippet": "Research from UCSF shows that just four days of a high-fat diet can make the immune system react more severely to skin and lung irritation. The effects persisted even after returning to a low-fat diet and healing.",
-  "bullets": [
-   "Researchers at UC San Francisco tested how brief periods of high-fat eating affected immune responses in mice [1].",
-   "Just four days of a high-fat diet caused normal-weight mice to develop inflammation as severe as that seen in obese animals [1].",
-   "Memory T cells remained in the affected tissue even after inflammation cleared, leaving the skin primed for a stronger reaction later [1]."
-  ],
-  "report": [
-   {
-    "h": "Immediate Immune Changes",
-    "t": "Recent dietary choices can have a rapid and tremendous impact on the immune system according to new research [1]. Scientists found that breakfast, lunch and dinner all influence how the body reacts to irritation [1]."
-   },
-   {
-    "h": "Diet Versus Obesity",
-    "t": "To separate the effects of weight from food, normal-weight mice were placed on a high-fat diet for four days [1]. They developed inflammation just as severe as mice that were obese [1]."
-   },
-   {
-    "h": "Cellular Memory in Tissue",
-    "t": "Consuming high-fat food caused rapid-response immune cells to gather in the skin and lungs [1]. Memory cells remained behind after healing, leaving the tissue primed to react strongly to future irritation [1]."
-   }
-  ],
-  "why": "Understanding how quickly food choices alter immune responses helps you make informed choices about your daily nutrition and long-term physical resilience.",
-  "tryit": "Talk to a GP or nutritionist to review your everyday dietary balance and see how small, sustainable food adjustments can support your overall well-being.",
-  "qa": [
-   [
-    "How long did the high-fat diet last in the short-term experiments?",
-    "The researchers placed mice on a high-fat diet for four days [1]."
-   ],
-   [
-    "What substance was used to induce skin inflammation in the study?",
-    "The researchers applied imiquimod, a cream that induces skin inflammation [1]."
-   ],
-   [
-    "Did the effects of the high-fat diet appear in other parts of the body?",
-    "Yes, researchers observed a similarly intensified inflammatory response to irritation in the lungs [1]."
-   ],
-   [
-    "Who led the research at UCSF?",
-    "The research was led by Zewen Owen Jiang and corresponding author Sagar Bapat [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-    "status": 200,
-    "title": "A few days of high-fat eating could fuel inflammation for weeks",
-    "domain": "sciencedaily.com"
-   }
-  ],
-  "date": "2026-12-18",
-  "publishedAt": "2026-12-18T04:48:39Z",
-  "addedAt": "2026-12-20T10:45:19Z",
-  "audio": "audio/short-spells-of-high-fat-eating-can-prime-the-im.mp3",
-  "image": {
-   "src": "img/short-spells-of-high-fat-eating-can-prime-the-im.jpg",
-   "credit": "ScienceDaily",
-   "license": "© ScienceDaily, shown with credit",
-   "page": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-   "from_url": "https://www.sciencedaily.com/images/1920/towering-triple-decker-burger-chicken-wings-and-french-fries.webp"
-  }
- },
- {
   "id": "rare-ankylosaurus-skull-discovery-offers-fresh-c",
   "cat": "whoa",
   "tags": [
@@ -10701,77 +11886,6 @@
    "license": "© Smithsonian, shown with credit",
    "page": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
    "from_url": "https://th-thumbnailer.cdn-si-edu.com/oN_GvDNweftSIuDbtg0C8QarD3o=/fit-in/1600x0/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg"
-  }
- },
- {
-  "id": "discover-calgary-winter-attractions-and-easy-hol",
-  "cat": "travel",
-  "tags": [
-   "travel",
-   "calgary",
-   "winter",
-   "holidays",
-   "food"
-  ],
-  "title": "Discover Calgary Winter Attractions and Easy Holiday Hosting Ideas",
-  "snippet": "Explore Calgary winter highlights, from the Calgary Zoo zoolights to historic holiday traditions, plus easy ready-to-serve appetizer ideas for hosts.",
-  "bullets": [
-   "Heritage Park Historical Village hosts an Once Upon a Christmas celebration with horse-drawn wagon rides and a festive train [1].",
-   "The Calgary Zoo celebrates thirty years of ZOOLIGHTS with illuminated sculptures and glowing pathways [1].",
-   "WinSport at Canada Olympic Park lets visitors try skiing, snowboarding, and snow tubing [1]."
-  ],
-  "report": [
-   {
-    "h": "Historic and Luminous Sights",
-    "t": "Heritage Park offers old-fashioned charm with horse-drawn wagon rides and historic holiday customs [1]. The Calgary Zoo marks its thirtieth anniversary of ZOOLIGHTS with elaborate illuminated sculptures and colorful installations [1]."
-   },
-   {
-    "h": "Outdoor and Indoor Adventure",
-    "t": "Spruce Meadows features live reindeer, a Christmas village, and an indoor roller-skating rink [1]. WinSport at Canada Olympic Park provides opportunities for skiing, snowboarding, and tubing at the Servus Tube Park [1]."
-   },
-   {
-    "h": "Simple Hosting Solutions",
-    "t": "Save time in the kitchen by bringing ready-to-serve items like pre-brined turkeys or charcuterie boards [1]. Convenient appetizer options like Beef Wellie Bites offer a taste of classic dishes without hours of preparation [1]."
-   }
-  ],
-  "why": "This guide offers fun winter travel inspiration and practical, low-stress hosting ideas that save you time when visiting friends and family.",
-  "tryit": "Plan a festive winter itinerary or look up local pre-prepared gourmet grazing boards for your next gathering.",
-  "qa": [
-   [
-    "What is happening at the Calgary Zoo?",
-    "The Calgary Zoo is celebrating the 30th anniversary of ZOOLIGHTS with illuminated sculptures and colorful installations [1]."
-   ],
-   [
-    "What winter sports can you try at WinSport?",
-    "Visitors can try skiing, snowboarding, ice-skating, and snow tubing at the Servus Tube Park [1]."
-   ],
-   [
-    "What is featured at Spruce Meadows during the holidays?",
-    "Visitors can meet live reindeer, wander through an old-world-inspired Christmas village, and use an indoor roller-skating rink [1]."
-   ],
-   [
-    "How can you simplify bringing appetizers to a party?",
-    "You can bring a ready-to-serve spread on an acacia wood serving board using convenient pre-made bites [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.atlasobscura.com/articles/calgary-holiday-guest-guide",
-    "status": 200,
-    "title": "A Holiday Guest’s Guide to Calgary: What to Do and What to Bring",
-    "domain": "atlasobscura.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T15:40:00Z",
-  "addedAt": "2026-12-20T10:45:19Z",
-  "audio": "audio/discover-calgary-winter-attractions-and-easy-hol.mp3",
-  "image": {
-   "src": "img/discover-calgary-winter-attractions-and-easy-hol.jpg",
-   "credit": "Atlas Obscura",
-   "license": "© Atlas Obscura, shown with credit",
-   "page": "https://www.atlasobscura.com/articles/calgary-holiday-guest-guide",
-   "from_url": "https://img.atlasobscura.com/UWbsvguWBHluZXhqcN2H4dtDkYwQcYHz0WNZxtlKmPg/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8xMWNmZjNhNS1i/NzU3LTQ4ZmUtOTll/Mi1lYWRkYzJhMjdi/NmY3NDE3YWVjN2Jm/MmVhN2FjNThfM0dB/TUs4Mi5qcGc.jpg"
   }
  },
  {
@@ -11405,75 +12519,6 @@
   }
  },
  {
-  "id": "new-study-shows-why-patients-seek-doctor-visits",
-  "cat": "health",
-  "tags": [
-   "health",
-   "science",
-   "research"
-  ],
-  "title": "New Study Shows Why Patients Seek Doctor Visits After Medication Abortion",
-  "snippet": "New research from the Guttmacher Institute reveals that most patients who see a doctor after taking abortion pills want confirmation that the treatment worked, not treatment for complications.",
-  "bullets": [
-   "About 38% of survey respondents sought in-person follow-up care after taking abortion medications [1].",
-   "Of those patients, 82% were seeking a pregnancy test rather than medical treatment [1].",
-   "At-home pregnancy tests can require waiting five weeks to avoid false positives, prompting patients to seek blood tests at health facilities [1]."
-  ],
-  "report": [
-   {
-    "h": "New Research Insights",
-    "t": "A pilot study by the Guttmacher Institute examined patient experiences with online medication abortion in Indiana, Florida, and Louisiana [1]. Researchers found that the vast majority of patients visiting a doctor afterward did so to confirm the drugs worked [1]."
-   },
-   {
-    "h": "Reassuring Findings",
-    "t": "Only 17% of those seeking follow-up care went to evaluate a symptom or get treatment [1]. Experts emphasize that seeking a pregnancy test or reassurance is not a complication [1]."
-   },
-   {
-    "h": "Broader Context",
-    "t": "The study aims to add nuance to discussions about telehealth abortion access amidst ongoing legal and regulatory reviews [1]. Researchers highlight that serious adverse events occur in about 1% of patients [1]."
-   }
-  ],
-  "why": "Understanding how reproductive health studies are conducted helps cut through political rhetoric and misinformation around medication safety.",
-  "tryit": "Talk to a GP, pharmacist, or sexual-health clinic if you have questions about reproductive health products, prescriptions, or follow-up testing timelines.",
-  "qa": [
-   [
-    "Why do patients visit doctors after taking abortion pills?",
-    "The vast majority are seeking a pregnancy test to confirm that the medication worked [1]."
-   ],
-   [
-    "Did most patients have complications?",
-    "No, 82% of those seeking follow-up care were looking for reassurance rather than treatment for a complication [1]."
-   ],
-   [
-    "Why use a clinic instead of an at-home test?",
-    "At-home tests can require waiting five weeks to avoid potential false positives, whereas health facilities can evaluate hormone levels via blood tests [1]."
-   ],
-   [
-    "How common are serious adverse events?",
-    "Other research shows that serious adverse events happen for about 1% of patients [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-    "status": 200,
-    "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-    "domain": "npr.org"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T16:00:00Z",
-  "addedAt": "2026-12-19T10:39:02Z",
-  "audio": "audio/new-study-shows-why-patients-seek-doctor-visits.mp3",
-  "image": {
-   "src": "img/new-study-shows-why-patients-seek-doctor-visits.jpg",
-   "credit": "NPR",
-   "license": "© NPR, shown with credit",
-   "page": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-   "from_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5223x2938+0+143/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2Fb7%2F00d7a337498c952d662d8ebd2992%2Fgettyimages-2286563968.jpg"
-  }
- },
- {
   "id": "how-low-dose-ketamine-works-as-a-fast-acting-tre",
   "cat": "health",
   "tags": [
@@ -11680,76 +12725,6 @@
    "license": "© Mental Floss, shown with credit",
    "page": "https://www.mentalfloss.com/holidays/best-worst-times-drive-christmas-new-years-2026",
    "from_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_84,w_3000,h_1687/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01ma08nk286jzets0kq5.jpg"
-  }
- },
- {
-  "id": "can-ai-chatbots-help-you-compare-and-buy-insuran",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business",
-   "negotiation"
-  ],
-  "title": "Can AI chatbots help you compare and buy insurance policies accurately?",
-  "snippet": "Tests reveal that AI chatbots like ChatGPT and Copilot can quickly compare policy documents, but they still make silly mistakes and need careful checking.",
-  "bullets": [
-   "About a fifth of people buying home insurance and an eighth of people buying car insurance have used AI in some way [1].",
-   "ChatGPT described 42 key differences between policies that were confirmed correct, while Copilot got 25 out of 26 correct [1].",
-   "When asked to recommend travel insurance for medical conditions, some chatbots cited US websites with a 60- to 180-day look-back period rather than UK rules [1]."
-  ],
-  "report": [
-   {
-    "h": "AI Policy Comparison",
-    "t": "Chatbots like ChatGPT, Copilot, Gemini and Meta AI can review large home insurance policy wordings and explain key differences in seconds [1]. They successfully handled complex document comparisons, though they each chose different lists of what was important to highlight [1]."
-   },
-   {
-    "h": "Accuracy and Mix-Ups",
-    "t": "While overall performance was impressive, chatbots can make silly mistakes such as mixing up policy wordings between different documents [1]. Gemini sometimes searched insurer websites directly for missing information and made errors during that extra step [1]."
-   },
-   {
-    "h": "The UK Context Gap",
-    "t": "Chatbots can drift into US-centric advice if you do not specify your location, giving unhelpful guidelines for UK insurance rules [1]. They also sometimes hallucinate financial products or give outdated savings rates when asked for market lists [1]."
-   }
-  ],
-  "why": "AI tools can speed up research when negotiating deals or reviewing business documents, but knowing their blind spots prevents costly errors.",
-  "tryit": "Always state your location as the UK when prompting AI for financial or insurance queries, and ask it to cite exact sections from uploaded documents.",
-  "qa": [
-   [
-    "How many people use AI to buy home insurance?",
-    "About a fifth of people buying home insurance have used AI in some way during the purchase process [1]."
-   ],
-   [
-    "How did ChatGPT perform on policy differences?",
-    "ChatGPT described 42 key differences that were confirmed to be correct [1]."
-   ],
-   [
-    "Why is specifying your location important?",
-    "Without specifying the UK, chatbots often give US-centric advice that does not match British insurance look-back periods [1]."
-   ],
-   [
-    "What major mistake did Gemini make?",
-    "Gemini searched further afield for missing information on insurer websites and made mistakes in some of those comparisons [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/can-ai-help-you-buy-insurance-abA3v8E4639x",
-    "status": 200,
-    "title": "Can AI help you buy insurance? - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-12-18",
-  "publishedAt": "2026-12-18T07:18:00Z",
-  "addedAt": "2026-12-19T10:39:02Z",
-  "audio": "audio/can-ai-chatbots-help-you-compare-and-buy-insuran.mp3",
-  "image": {
-   "src": "img/can-ai-chatbots-help-you-compare-and-buy-insuran.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/can-ai-help-you-buy-insurance-abA3v8E4639x",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/e58f24e6e6c0-podcast-ai-chatbot.jpg"
   }
  },
  {
@@ -11965,76 +12940,6 @@
   }
  },
  {
-  "id": "essential-kitchen-gadgets-tested-to-make-your-fe",
-  "cat": "news",
-  "tags": [
-   "cooking",
-   "kitchen",
-   "food",
-   "tools"
-  ],
-  "title": "Essential kitchen gadgets tested to make your festive cooking stress-free",
-  "snippet": "Discover expert-tested kitchen gadgets, from precise scales to sharp knives and reliable thermometers, to help you cook your Christmas feast with ease and accuracy.",
-  "bullets": [
-   "First-rate kitchen scales offer pinpoint accuracy, while poorer models tested were 20g off the true weight [1].",
-   "A properly sharpened knife ensures a smooth carve for your turkey and is safer because dull blades are more likely to slip [1].",
-   "The best non-electric lemon squeezers tested produced about 40% more lemon juice than hand-squeezing did [1]."
-  ],
-  "report": [
-   {
-    "h": "Scales and Knives",
-    "t": "Accurate kitchen scales prevent dense fruit cakes and sunken puddings by ensuring correct ratios [1]. Meanwhile, a well-balanced chef's knife with a slip-resistant handle minimises wrist strain when prepping vegetables [1]."
-   },
-   {
-    "h": "Sharpeners and Thermometers",
-    "t": "A sharp knife makes carving turkey effortless and safe, with specialized sharpeners offering precise grind techniques [1]. Oven thermometers remove guesswork by showing the actual internal temperature, since oven settings can be inaccurate [1]."
-   },
-   {
-    "h": "Grinders and Blenders",
-    "t": "Salt and pepper grinders with localised grind settings stop you scattering peppercorns across the kitchen floor [1]. Hand blenders create smooth, velvety gravies and soups without leaving behind unblended chunks [1]."
-   }
-  ],
-  "why": "Preparing meals efficiently and avoiding kitchen frustration saves valuable time and energy during busy holiday hosting periods [1].",
-  "tryit": "Check your current kitchen knife sharpness and test your oven's actual temperature with an oven thermometer before you cook [1].",
-  "qa": [
-   [
-    "What is the benefit of a good kitchen scale?",
-    "First-rate kitchen scales offer pinpoint accuracy and consistent readings, helping you avoid dense bakes [1]."
-   ],
-   [
-    "Why is a sharp knife safer?",
-    "Dull knives are more dangerous and more likely to slip when you are cutting or carving [1]."
-   ],
-   [
-    "How much more juice do good lemon squeezers make?",
-    "The best non-electric lemon squeezers tested produced about 40% more lemon juice than hand-squeezing [1]."
-   ],
-   [
-    "What temperature can the KitchenAid oven thermometer reach?",
-    "It reaches an impressive 320 degrees Celsius [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/essential-kitchen-gadgets-you-need-for-christmas-cooking-ampCV3S4AXJq",
-    "status": 200,
-    "title": "Essential kitchen gadgets you need for Christmas cooking - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T19:00:00Z",
-  "addedAt": "2026-12-19T10:39:02Z",
-  "audio": "audio/essential-kitchen-gadgets-tested-to-make-your-fe.mp3",
-  "image": {
-   "src": "img/essential-kitchen-gadgets-tested-to-make-your-fe.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/essential-kitchen-gadgets-you-need-for-christmas-cooking-ampCV3S4AXJq",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/c2f85d573432-christmas-cooking.jpg"
-  }
- },
- {
   "id": "amazon-announces-super-saturday-and-super-sunday",
   "cat": "money",
   "tags": [
@@ -12242,354 +13147,6 @@
    "license": "© Condé Nast Traveler, shown with credit",
    "page": "https://www.cntraveler.com/story/olympic-skier-breezy-johnsons-guide-to-jackson-hole",
    "from_url": "https://media.cntraveler.com/photos/6b246296dfc02b071509d664/16:9/w_1280,c_limit/GettyImages-2308651512.jpg"
-  }
- },
- {
-  "id": "how-to-bag-a-bargain-and-cut-waste-using-popular",
-  "cat": "money",
-  "tags": [
-   "money",
-   "business",
-   "negotiation",
-   "economics",
-   "travel"
-  ],
-  "title": "How to Bag a Bargain and Cut Waste Using Popular Food Apps",
-  "snippet": "Discover how apps like Too Good To Go and Olio let you buy discounted surplus meals from major shops or pick up free local items. Learn what to watch out for, from surprise ingredients to collection rules.",
-  "bullets": [
-   "Food waste accounts for 10% of all greenhouse gas emissions globally [1].",
-   "Too Good To Go connects users with restaurants and shops offering surplus food in surprise bags [1].",
-   "Olio allows users to request free surplus food from local shops or share household items [1]."
-  ],
-  "report": [
-   {
-    "h": "Surprise Bags and Delivery Parcels",
-    "t": "Too Good To Go operates in 20 countries and helps save meals from being wasted by local businesses [1]. Users can purchase surprise goody bags or choose delivery parcels from various brands [1]."
-   },
-   {
-    "h": "Free Food and Local Sharing",
-    "t": "Olio lets people request free surplus food collected by volunteers from major supermarkets [1]. The app also features a section where local users can give away items like clothing or household goods [1]."
-   },
-   {
-    "h": "Drawbacks and Safety Tips",
-    "t": "Some users note challenges like receiving too many similar items or dealing with strict dietary requirements [1]. When picking up items from local users, it is advised to meet in public or on the doorstep [1]."
-   }
-  ],
-  "why": "This offers a practical, budget-friendly way to cut grocery costs and explore local retail opportunities with minimal effort.",
-  "tryit": "Download either Too Good To Go or Olio on your phone today and search your local area for available surplus food or free community items.",
-  "qa": [
-   [
-    "How does Too Good To Go work?",
-    "It uses your location to offer deals from local shops and restaurants with surplus food, packaged as surprise bags [1]."
-   ],
-   [
-    "What can you find on Olio?",
-    "You can request free surplus food from local supermarkets or browse items like clothing and household goods given away by neighbours [1]."
-   ],
-   [
-    "Is food past its use-by date allowed on Olio?",
-    "No, giving away or selling food past its use-by date is banned on Olio [1]."
-   ],
-   [
-    "Which major retailer recently joined Olio nationwide?",
-    "Lidl joined following a trial, rolling out its partnership nationwide [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.which.co.uk/news/article/how-to-bag-a-bargain-with-a-food-waste-app-aLt0x1J7um5P",
-    "status": 200,
-    "title": "How to bag a bargain with a food waste app - Which?",
-    "domain": "which.co.uk"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T16:55:53Z",
-  "addedAt": "2026-12-19T10:39:02Z",
-  "audio": "audio/how-to-bag-a-bargain-and-cut-waste-using-popular.mp3",
-  "image": {
-   "src": "img/how-to-bag-a-bargain-and-cut-waste-using-popular.jpg",
-   "credit": "Which?",
-   "license": "© Which?, shown with credit",
-   "page": "https://www.which.co.uk/news/article/how-to-bag-a-bargain-with-a-food-waste-app-aLt0x1J7um5P",
-   "from_url": "https://media.product.which.co.uk/prod/images/ar_2to1_1500x750/4b630524a63e-yellow-sticker-food.jpg"
-  }
- },
- {
-  "id": "new-study-reveals-how-pets-affect-daily-mood-and",
-  "cat": "mind",
-  "tags": [
-   "psychology",
-   "animals",
-   "mind",
-   "self-compassion"
-  ],
-  "title": "New Study Reveals How Pets Affect Daily Mood and Stress Levels",
-  "snippet": "Researchers in the Netherlands explored how cats and dogs influence human emotions throughout the day. They found that pets boost general well-being, but do not act as an immediate stress buffer during hard moments [1].",
-  "bullets": [
-   "Researchers gathered nearly 8,000 real-time reports over five consecutive days using mobile app questionnaires [1].",
-   "Interacting with either cats or dogs was linked to more positive emotions and fewer negative feelings overall [1].",
-   "Active interaction with a pet during stressful moments did not lessen the negative impact of stress on mood [1]."
-  ],
-  "report": [
-   {
-    "h": "Daily Mood Tracking",
-    "t": "Scientists asked participants to complete 10 mobile app notifications daily over five consecutive days to track emotions [1]. This generated nearly 8,000 real-time reports on human and animal interactions in everyday life [1]."
-   },
-   {
-    "h": "Similar Benefits Found",
-    "t": "Overall, spending time interacting with pets was associated with better emotional well-being and more positive feelings [1]. These benefits were remarkably similar for both cat owners and dog owners [1]."
-   },
-   {
-    "h": "Stress Buffering Tested",
-    "t": "The study found that interacting with a pet during stressful moments did not lessen the negative impact of stress on mood [1]. Companionship and connection may explain the emotional boost rather than immediate stress reduction [1]."
-   }
-  ],
-  "why": "It helps to understand how your environment and companions actually affect your focus and emotional well-being.",
-  "tryit": "Notice how your mood shifts when you take a quiet break with your pet today, without expecting them to fix a stressful moment.",
-  "qa": [
-   [
-    "Did cats or dogs provide better emotional benefits?",
-    "Both species appeared to improve their owners' moods in similar ways [1]."
-   ],
-   [
-    "Did interacting with pets reduce stress?",
-    "Interacting with a pet during stressful moments did not lessen the negative impact of stress on mood [1]."
-   ],
-   [
-    "How was the data collected?",
-    "Participants completed brief questionnaires delivered through a mobile app over five consecutive days [1]."
-   ],
-   [
-    "How many reports did the study generate?",
-    "The study generated nearly 8,000 reports collected in real time [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-    "status": 200,
-    "title": "Your pet may not be the stress reliever you think it is",
-    "domain": "sciencedaily.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T12:49:19Z",
-  "addedAt": "2026-12-18T10:45:06Z",
-  "audio": "audio/new-study-reveals-how-pets-affect-daily-mood-and.mp3",
-  "image": {
-   "src": "img/new-study-reveals-how-pets-affect-daily-mood-and.jpg",
-   "credit": "ScienceDaily",
-   "license": "© ScienceDaily, shown with credit",
-   "page": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-   "from_url": "https://www.sciencedaily.com/images/1920/dog-and-cat-cuddling-under-blanket.webp"
-  }
- },
- {
-  "id": "thinking-machines-launches-real-time-voice-and-v",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "money",
-   "business"
-  ],
-  "title": "Thinking Machines launches real-time voice and video AI preview model",
-  "snippet": "Thinking Machines Lab released a limited public preview of its real-time AI model called Inkling Interaction. The voice, video, and screen-sharing model listens and talks at the same time, handling complex tasks while staying active.",
-  "bullets": [
-   "People in the United States can now try out the free web demo of the Inkling Interaction model [1].",
-   "The model features 410 billion parameters, which is an increase from 276 billion in May [1].",
-   "Developers wanting to build products on the new model can join a waitlist for future access [1]."
-  ],
-  "report": [
-   {
-    "h": "Real-Time AI Preview",
-    "t": "Thinking Machines Lab has fulfilled a spring promise by releasing a limited public preview of its real-time AI model [1]. People in the United States can test the free web demo to see how it works [1]."
-   },
-   {
-    "h": "Multimodal Capabilities",
-    "t": "Named Inkling Interaction, the model uses voice, video, and screen-sharing to listen and talk simultaneously [1]. It decides based on context whether to jump in or stay quiet, and can pass harder tasks to background agents [1]."
-   },
-   {
-    "h": "Current Limitations",
-    "t": "The web demo limits each user to six minutes at a time, up to fifteen times a day [1]. Developers must join a waitlist before they can build products using the new technology [1]."
-   }
-  ],
-  "why": "This matters if you want to explore cutting-edge AI agent tools for your business ideas and workflow automation.",
-  "tryit": "Visit the Thinking Machines Lab website to check out the free web demo if you are based in the United States.",
-  "qa": [
-   [
-    "What is the new AI model called?",
-    "It is called Inkling Interaction [1]."
-   ],
-   [
-    "Who can currently try the web demo?",
-    "People located in the United States can play around with the free web demo [1]."
-   ],
-   [
-    "How many parameters does the new model have?",
-    "The model is about 410 billion parameters in size [1]."
-   ],
-   [
-    "How long can users test the web demo?",
-    "Each person can try it for up to six minutes at a time, up to 15 times a day [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "status": 200,
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it | TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  ],
-  "date": "2026-12-18",
-  "publishedAt": "2026-12-18T01:32:25Z",
-  "addedAt": "2026-12-18T10:45:06Z",
-  "audio": "audio/thinking-machines-launches-real-time-voice-and-v.mp3",
-  "image": {
-   "src": "img/thinking-machines-launches-real-time-voice-and-v.jpg",
-   "credit": "TechCrunch",
-   "license": "© TechCrunch, shown with credit",
-   "page": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "from_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
-  }
- },
- {
-  "id": "fascinating-festive-looking-creatures-and-brilli",
-  "cat": "whoa",
-  "tags": [
-   "science",
-   "animals",
-   "whoa"
-  ],
-  "title": "Fascinating festive-looking creatures and brilliant adaptations in the animal kingdom",
-  "snippet": "Discover how animals mirror holiday traditions, from Christmas tree worms with colorful crowns to decorator crabs wearing red and green pom-poms.",
-  "bullets": [
-   "Christmas tree worms have two brightly colored, spiral-shaped crowns used for respiration and filter feeding [1].",
-   "Deep-sea anglerfish use bioluminescence in a bulbous organ at the end of a long spine to lure prey [1].",
-   "University of Delaware researchers offered decorator crabs polyester pom-poms in red and green during camouflage studies [1]."
-  ],
-  "report": [
-   {
-    "h": "Festive marine worms",
-    "t": "Christmas tree worms feature spiral crowns that resemble conifer trees and help capture floating phytoplankton [1]. Their mutually productive relationship with coral helps scientists monitor reef health and bleaching [1]."
-   },
-   {
-    "h": "Deep sea lights",
-    "t": "Deep-sea anglerfish acquire bioluminescent bacteria to lure unwitting prey to their fate in the dark ocean depths [1]. Many of these fish have evolved ultra-black skin that absorbs almost 100% of light to act like an invisibility cloak [1]."
-   },
-   {
-    "h": "Decorator crabs",
-    "t": "Decorator crabs use hooked bristles called setae to attach seaweed and algae to hide from predators [1]. Researchers even offered these crabs polyester pom-poms in red and green during camouflage studies [1]."
-   }
-  ],
-  "why": "Why it matters to you: Taking a short break to explore astonishing natural science helps refresh your focus and spark curiosity.",
-  "tryit": "Try this today: Share one fascinating fact about deep-sea anglerfish or Christmas tree worms with a friend or colleague today.",
-  "qa": [
-   [
-    "What are Christmas tree worm crowns used for?",
-    "They are used for respiration and filter feeding to capture microscopic food particles [1]."
-   ],
-   [
-    "How do deep-sea anglerfish attract prey?",
-    "They use bioluminescent bacteria held in a bulbous organ at the end of a long movable spine [1]."
-   ],
-   [
-    "What did researchers offer to decorator crabs?",
-    "They offered polyester pom-poms in red and green to see what the crabs would do [1]."
-   ],
-   [
-    "What do cave-dwelling fungus gnat larvae do?",
-    "They form sheets and ribbons of glowing larvae that sparkle like stars on cave roofs to trap flying insects [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
-    "status": 200,
-    "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
-    "domain": "theconversation.com"
-   }
-  ],
-  "date": "2026-12-17",
-  "publishedAt": "2026-12-17T13:50:41Z",
-  "addedAt": "2026-12-18T10:45:06Z",
-  "audio": "audio/fascinating-festive-looking-creatures-and-brilli.mp3",
-  "image": {
-   "src": "img/fascinating-festive-looking-creatures-and-brilli.jpg",
-   "credit": "The Conversation",
-   "license": "© The Conversation, shown with credit",
-   "page": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
-   "from_url": "https://images.theconversation.com/files/779082/original/file-20261216-62-mgxopy.jpg?ixlib=rb-4.1.1&rect=0%2C224%2C1000%2C500&q=45&auto=format&w=1356&h=668&fit=crop"
-  }
- },
- {
-  "id": "anthropic-offers-millions-in-grants-to-test-ai-b",
-  "cat": "ai",
-  "tags": [
-   "ai",
-   "science",
-   "business"
-  ],
-  "title": "Anthropic offers millions in grants to test AI biological discoveries",
-  "snippet": "Anthropic has released AI-generated biological discoveries and is offering research grants to scientists who test them.",
-  "bullets": [
-   "Anthropic published potential biological discoveries generated by its AI model Claude [1].",
-   "The company is offering research grants including cash funding and Claude credits to external researchers [1].",
-   "Academic researchers can apply to investigate individual theories with reviews starting in January [1]."
-  ],
-  "report": [
-   {
-    "h": "AI biological discoveries",
-    "t": "Thousands of Claude agents analysed public genomic data over two months to identify potential discoveries [1]. These findings span biological research and include unusual genetic activity in animals [1]."
-   },
-   {
-    "h": "Research grants offered",
-    "t": "Anthropic is inviting external researchers to investigate these findings with funding opportunities [1]. Accepted projects receive cash funding and credits through the AI for Science programme [1]."
-   },
-   {
-    "h": "Testing the theories",
-    "t": "Anthropic scientists have begun testing theories in San Francisco laboratories with preliminary evidence supporting four findings [1]. The company noted that some theories will undoubtedly prove false [1]."
-   }
-  ],
-  "why": "This shows how AI agents are moving past simple chat into generating novel scientific hypotheses that you can leverage or study.",
-  "tryit": "Visit the Claude Conjectures catalogue to explore the published scientific theories and research grant applications.",
-  "qa": [
-   [
-    "What model generated the discoveries?",
-    "The discoveries were generated by Anthropic's AI model Claude [1]."
-   ],
-   [
-    "How much funding is available per accepted project?",
-    "Accepted projects receive $120,000 in cash funding and $100,000 in Claude credits [1]."
-   ],
-   [
-    "When will Anthropic begin reviewing applications?",
-    "Anthropic is set to begin reviewing applications in the first week of January [1]."
-   ],
-   [
-    "What is the name of the open catalogue?",
-    "The open catalogue is called Claude Conjectures [1]."
-   ]
-  ],
-  "sources": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-    "status": 200,
-    "title": "Anthropic offers $100m in grants to test AI-generated biology",
-    "domain": "bbc.co.uk"
-   }
-  ],
-  "date": "2026-12-18",
-  "publishedAt": "2026-12-18T07:06:04Z",
-  "addedAt": "2026-12-18T10:45:06Z",
-  "audio": "audio/anthropic-offers-millions-in-grants-to-test-ai-b.mp3",
-  "image": {
-   "src": "img/anthropic-offers-millions-in-grants-to-test-ai-b.jpg",
-   "credit": "BBC News",
-   "license": "© BBC News, shown with credit",
-   "page": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "from_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
   }
  },
  {
